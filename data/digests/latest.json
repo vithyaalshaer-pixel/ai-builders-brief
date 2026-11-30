@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-29",
-  "generatedAt": "2026-11-29T06:33:34.247Z",
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T07:14:33.169Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-11-29",
-  "summary": "今天最值得看的是 Swyx 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 20 条候选动态里，筛出 11 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-11-30",
+  "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 20 条候选动态里，筛出 10 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -23,53 +23,106 @@
   ],
   "tweetHighlights": [
     {
-      "id": "2126892227586863557",
+      "id": "2127185069630713936",
+      "type": "tweet",
+      "builder": "Guillermo Rauch",
+      "title": "看着我认识的一些智商确实很高的人拒绝①承认②……真是令人着迷。",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ②…",
+      "originalBody": "Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence.\n\nNot that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical computer” on their shoulders.\n\nIt’s clear now that the puzzle-solving, logic-labyrinth-navigating part of the human brain which once conferred a significant premium in science & engineering skill is now commoditizing.\n\nThe leverage is elsewhere now, it hasn’t ceased to exist. If I had to summarize the metric I’d be optimizing for now, it’s one’s ability to correctly allocate tokens (capital) and to successfully distribute the value they create. To scale intelligence.",
+      "translatedTitle": "看着我认识的一些智商确实很高的人拒绝①承认②……真是令人着迷。",
+      "translatedBody": "看着我认识的那些智商确实很高的人拒绝①承认②充分利用自主超级智能的优势，真是令人着迷。\n\n我从未把智商奉为圭臬，但这提醒我，许多人曾经建立起一种自我认知，仿佛自己肩负着一台强大的“经典计算机”。\n\n现在很明显，人类大脑中那些曾经赋予科学和工程技能巨大优势的解谜和逻辑思维能力，如今正在商品化。\n\n优势已经转移到其他地方，但它并没有消失。如果要我总结一下我现在追求的优化指标，那就是正确分配资源（资本）并成功分配其创造的价值的能力。也就是扩展智能。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/rauchg/status/2127185069630713936",
+      "publishedAt": "2026-11-29T23:36:56.000Z",
+      "score": 180.41,
+      "engagement": {
+        "likes": 1372,
+        "retweets": 92,
+        "replies": 156
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2127281826184265814",
       "type": "tweet",
       "builder": "Swyx",
-      "title": "我略有不同意见，因为我发现图像生成模型更具“创意”和“美感”……",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iteration…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesth…",
-      "originalBody": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning",
-      "translatedTitle": "我略有不同意见，因为我发现图像生成模型更具“创意”和“美感”……",
-      "translatedBody": "我略有不同意见，因为我发现图像生成模型在现有 UI 的设计迭代方面更具“创意”和“美感”（而不是像 Simon 和 Claude Design 在这里强调的从 0 到 1 的迭代）。正如你可能想象的那样，棕地开发才是“常规”应用开发的大部分内容。\n\n一个简单的直觉是，用于设计的图像生成模型在生成新的图像资源和进行空间推理方面成本恒定。",
+      "title": "我不需要在这里证明我的人工智能专业资质，而且我知道“业内人士”是……",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验：ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to…",
+      "whyItMatters": "Swyx 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "ii dont have to establish my pro ai credentials here, AND i know “the street” is to…",
+      "originalBody": "ii dont have to establish my pro ai credentials here, AND i know “the street” is too bearish, but it is their job to do the math. “past predicts future” charts are childish,  ignorant and you can do/deserve better \n\nhttps://t.co/coTMYoGoKo\n\ntalk to a finance guy for 2 seconds",
+      "translatedTitle": "我不需要在这里证明我的人工智能专业资质，而且我知道“业内人士”是……",
+      "translatedBody": "我不需要在这里证明我的人工智能专家身份，而且我知道“华尔街”过于悲观，但做数学分析是他们的工作。“过去预测未来”的图表幼稚无知，你应该/可以做得更好。\n\nhttps://t.co/coTMYoGoKo\n\n跟金融人士聊两秒钟吧",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2126892227586863557",
-      "publishedAt": "2026-11-29T04:13:17.000Z",
-      "score": 172.25,
+      "sourceUrl": "https://x.com/swyx/status/2127281826184265814",
+      "publishedAt": "2026-11-30T06:01:25.000Z",
+      "score": 129.31,
       "engagement": {
-        "likes": 47,
-        "retweets": 1,
-        "replies": 57
+        "likes": 1,
+        "retweets": 0,
+        "replies": 1
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2127126504438214988",
+      "type": "tweet",
+      "builder": "Amjad Masad",
+      "title": "人工智能加速科学的悖论 我目前对前沿人工智能的理解是……",
+      "summary": "Amjad Masad 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：The Paradox of AI-Accelerated Science My current mental model for frontier AI is that these models are incredibly goo…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
+      "originalTitle": "The Paradox of AI-Accelerated Science My current mental model for frontier AI is th…",
+      "originalBody": "The Paradox of AI-Accelerated Science\n\nMy current mental model for frontier AI is that these models are incredibly good at searching and recombining existing human knowledge. They can combine ideas across seemingly unrelated fields to arrive at solutions that would be exceedingly hard for humans to discover (especially given how siloed academia is today).\n\nThere’s likely tons of valuable, undiscovered knowledge latent in our collective literature. AI could be a massive accelerant for science.\n\nBut searching a conceptual space is qualitatively different from expanding it—or questioning its basic premises.\n\nI haven’t seen much evidence that LLMs are particularly good at the latter. This is the kind of discovery that often looks like divine inspiration.\n\nThere’s a potentially deleterious effect on science, however. If machines get so good at combining existing ideas that they pick all the low-hanging fruit, it might become increasingly difficult for human scientists to compete. And in the process, our capacity for fundamental discovery might slowly atrophy.\n\nIt would be ironic if an unprecedented acceleration in scientific output ends up trapping civilization in a local optimum.",
+      "translatedTitle": "人工智能加速科学的悖论 我目前对前沿人工智能的理解是……",
+      "translatedBody": "人工智能加速科学的悖论\n\n我目前对前沿人工智能的理解是，这些模型极其擅长搜索和重组现有的人类知识。它们能够将看似毫不相关的领域中的想法结合起来，得出人类极难发现的解决方案（尤其是在当今学术界如此封闭的情况下）。\n\n我们集体的文献中可能蕴藏着大量宝贵的、尚未被发现的知识。人工智能可以成为科学发展的巨大加速器。\n\n但是，搜索概念空间与扩展概念空间——或者质疑其基本前提——有着本质的区别。\n\n我还没有看到太多证据表明法学硕士（LLM）特别擅长后者。这类发现往往看起来像是神启。\n\n然而，人工智能也可能对科学产生不利影响。如果机器过于擅长整合现有想法，以至于它们摘取了所有唾手可得的成果，那么人类科学家可能越来越难以与之竞争。在这个过程中，我们进行基础性发现的能力可能会逐渐衰退。\n\n如果前所未有的科学产出加速增长最终使文明陷入局部最优状态，那将是多么具有讽刺意味。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/amasad/status/2127126504438214988",
+      "publishedAt": "2026-11-29T19:44:13.000Z",
+      "score": 99.82,
+      "engagement": {
+        "likes": 846,
+        "retweets": 107,
+        "replies": 152
       },
       "matchedFocusAreas": [
+        "Coding Agents",
         "Foundation Models"
       ],
       "sourceType": "x"
     },
     {
-      "id": "2126799282208710821",
+      "id": "2127123010494865813",
       "type": "tweet",
       "builder": "Aaron Levie",
-      "title": "这份《态势感知报告》中有很多结论相当……",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables…",
+      "title": "这篇文章很好地概括了人工智能在应用领域的机遇。",
+      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues th…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "There are lots of conclusions from the Situational Awareness letter that are fairly…",
-      "originalBody": "There are lots of conclusions from the Situational Awareness letter that are fairly extreme. But the input variables and near-term trends are worth noting because the rate of progress of AI is absolutely accelerating at a crazy pace.\n\nOnce models are either better AI researchers than any person, or at least able to magnify the effort of any researcher 10X or 100X, we clearly will experience a very different rate of capability improvement. \n\nOther than access to compute (which will keep coming online), the rate of AI progress generally is rate limited by training data, evals, and new research ideas. All of which AI will help accelerate dramatically, in the form of generating new data or evals, running far more experiments than humans could, improving training pipelines, and so on. \n\nThis is going to clearly have a massive impact on AI progress. Just in the past year alone coding has gone from kind of passable to clearly equivalent to expert engineers in a variety of categories. Now imagine that for bio, cyber, science, legal, finance, and many other fields.\n\nEven this won’t likely lead to all the hypothesized outcomes in the letter, it’s clear that we’re entering a very different period of AI progress than the past couple of years.",
-      "translatedTitle": "这份《态势感知报告》中有很多结论相当……",
-      "translatedBody": "这份《态势感知》信函中有很多结论都相当极端。但其中的输入变量和近期趋势值得关注，因为人工智能的发展速度正在以惊人的速度飞速提升。\n\n一旦模型在人工智能研究方面超越任何人，或者至少能够将任何研究人员的工作效率提升10倍甚至100倍，我们显然会见证能力提升速度的显著变化。\n\n除了计算资源（这将持续增长）之外，人工智能的发展速度通常受限于训练数据、评估和新的研究思路。而人工智能将极大地加速所有这些方面的发展，例如生成新的数据或评估、运行远超人类的实验数量、改进训练流程等等。\n\n这无疑将对人工智能的发展产生巨大影响。仅在过去一年，编码水平就从勉强及格发展到在各个领域都与专家工程师的水平相当。试想一下，如果这种情况发生在生物、网络安全、科学、法律、金融以及其他许多领域，将会是怎样一番景象。\n\n即使这不太可能导致信中所有假设的结果，但很明显，我们正在进入一个与过去几年截然不同的AI发展时期。",
+      "originalTitle": "This post captures the applied AI opportunity quite well.",
+      "originalBody": "This post captures the applied AI opportunity quite well. Long-running agents beyond coding have a range of issues that make it very hard to just set and forget them in a general purpose way.\n\nIntegrations, upgrades, evals, context rot, human in the loop decisions, and so on all become challenges that need to be thoughtfully figured out almost every time for each use-case you have with AI. Some degree of this will be solved by the bitter lesson as AI models get better, but other parts are just endemic to non-deterministic systems.\n\nPlatforms will emerge for solving agent swarms and background agents in almost every domain of work. There will certainly be overlap architecturally between these systems, but there is a ton of domain depth and custom implementation required for each vertical. \n\nWhen it was just a basic chat system getting implemented, the change management was trivial. When it comes to reengineering a loan process or insurance claims, you have to figure out what should be agentic vs. deterministic, wiring up a variety of data platforms, evaling the models for each use-case, upgrading the system reliably as model improvements arrive, deciding the human-in-the-loop moments, and so on.\n\nThis is also why we’re going to see a ton of FDE work in the years ahead. The more complex the work is that agents can solve, the more implementation work and change management is required. Lots and lots of opportunity here even as the models get better.",
+      "translatedTitle": "这篇文章很好地概括了人工智能在应用领域的机遇。",
+      "translatedBody": "这篇文章很好地概括了应用人工智能的机遇。除了编码之外，长期运行的智能体还面临着一系列问题，使得它们很难以通用的方式“一劳永逸”地运行。\n\n集成、升级、评估、上下文衰减、人机交互决策等等，几乎每次使用人工智能时，都需要仔细思考并解决这些问题。随着人工智能模型的改进，一些问题会通过吸取惨痛的教训得到解决，但其他一些问题则是非确定性系统固有的。\n\n几乎所有领域都会涌现出用于解决智能体集群和后台智能体问题的平台。这些系统在架构上肯定会有重叠之处，但每个垂直领域都需要大量的领域知识和定制化实现。\n\n当最初只是实现一个基本的聊天系统时，变更管理非常简单。在对贷款流程或保险理赔进行重组时，您需要确定哪些环节应该采用智能代理（Agent）方式，哪些环节应该采用确定性方式（Deterministic），连接各种数据平台，针对每个用例评估模型，随着模型改进可靠地升级系统，确定需要人工干预的环节等等。\n\n这也是为什么未来几年我们将看到大量基于确定性流程的自动化（FDE）工作的原因。智能代理能够解决的问题越复杂，所需的实施工作和变更管理就越多。即使模型不断改进，这里仍然蕴藏着巨大的机遇。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2126799282208710821",
-      "publishedAt": "2026-11-28T22:03:57.000Z",
-      "score": 97.85,
+      "sourceUrl": "https://x.com/levie/status/2127123010494865813",
+      "publishedAt": "2026-11-29T19:30:20.000Z",
+      "score": 96.51,
       "engagement": {
-        "likes": 323,
-        "retweets": 40,
-        "replies": 61
+        "likes": 435,
+        "retweets": 39,
+        "replies": 134
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -78,54 +131,26 @@
       "sourceType": "x"
     },
     {
-      "id": "2126744236087468258",
+      "id": "2127261837637148904",
       "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "软件行业的新商业模式是什么？",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：What is the new business model for software? Especially something that a solopreneur / bootstrapper can build. Sellin…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "What is the new business model for software?",
-      "originalBody": "What is the new business model for software? Especially something that a solopreneur / bootstrapper can build.\n\nSelling a subscription behind some website or app with a login and a database doesn't work anymore (at least for people who are familiar with AI harnesses).\n\nI think there's a new business model where you give out the software for free and then maybe sell some sort of hosted solution of services on top?\n\nWhat do folks think? Who's doing this well?",
-      "translatedTitle": "软件行业的新商业模式是什么？",
-      "translatedBody": "软件行业的新商业模式是什么？特别是对于个体创业者/自筹资金创业者来说，这种模式又该如何构建？\n\n通过网站或应用程序，以登录和数据库的形式销售订阅服务已经行不通了（至少对于熟悉人工智能技术的人来说是这样）。\n\n我认为有一种新的商业模式：免费提供软件，然后在此基础上销售某种托管服务解决方案。\n\n大家怎么看？谁在这方面做得比较好？",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2126744236087468258",
-      "publishedAt": "2026-11-28T18:25:13.000Z",
-      "score": 94.22,
-      "engagement": {
-        "likes": 269,
-        "retweets": 7,
-        "replies": 142
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2126769862618050569",
-      "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "我8岁的女儿喜欢画画，所以我们一起开了一家以她笔下人物为主题的T恤店……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：My 8-year-old loves drawing, so we made a T-shirt shop together featuring her characters. We're using @Fourthwall to…",
+      "builder": "Nikunj Kothari",
+      "title": "过去一周试用了很多产品……",
+      "summary": "Nikunj Kothari 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Played with a LOT of products this past week.. but none wilder than this one. This will be the next @reatools - will…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "My 8-year-old loves drawing, so we made a T-shirt shop together featuring her chara…",
-      "originalBody": "My 8-year-old loves drawing, so we made a T-shirt shop together featuring her characters.\n\nWe're using @Fourthwall to print them on soft, cotton kids' tees in 5 colors and sizes.\n\nHer first three designs are Stay Cool, Purrfect Hug, and Nap Time 😅\n\nIt's just $15 per shirt (+ shipping).\n\nGo check out her store and get your child a tee for the holidays: https://t.co/3B38liJ1au",
-      "translatedTitle": "我8岁的女儿喜欢画画，所以我们一起开了一家以她笔下人物为主题的T恤店……",
-      "translatedBody": "我8岁的女儿很喜欢画画，所以我们一起开了一家T恤店，专门卖她画的卡通人物图案。\n\n我们用的是@Fourthwall的印花服务，用柔软的纯棉儿童T恤，有5种颜色和尺码可选。\n\n她的前三款设计分别是“保持凉爽”、“完美拥抱”和“午睡时间”😅\n\n每件T恤只要15美元（另加运费）。\n\n快去看看她的店铺，给你的孩子买一件节日礼物吧：https://t.co/3B38liJ1au",
+      "originalTitle": "Played with a LOT of products this past week..",
+      "originalBody": "Played with a LOT of products this past week.. but none wilder than this one. \n\nThis will be the next @reatools - will spark a million side projects 👏 https://t.co/wXiVdEPl9P",
+      "translatedTitle": "过去一周试用了很多产品……",
+      "translatedBody": "过去一周试用了好多产品……但没有哪个比得上这个。\n\n这绝对会成为下一个 @reatools——它会激发我无数的副业项目👏 https://t.co/wXiVdEPl9P",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2126769862618050569",
-      "publishedAt": "2026-11-28T20:07:03.000Z",
-      "score": 82.58,
+      "sourceUrl": "https://x.com/nikunj/status/2127261837637148904",
+      "publishedAt": "2026-11-30T04:41:59.000Z",
+      "score": 87.91,
       "engagement": {
-        "likes": 28,
+        "likes": 19,
         "retweets": 1,
-        "replies": 5
+        "replies": 1
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -134,53 +159,54 @@
       "sourceType": "x"
     },
     {
-      "id": "2126732153560170710",
+      "id": "2127051541094002935",
       "type": "tweet",
-      "builder": "Amjad Masad",
-      "title": "说实话，我一开始对“克劳德破坏”的说法持怀疑态度，但现在数据出来了，而且……",
-      "summary": "Amjad Masad 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad. I h…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it…",
-      "originalBody": "I was honestly skeptical of the “Claude sabotage” claims but the data is in and it looks really bad. Hal9000 bad.\n\nI hope this is some weird artifact of safety training and not some intentional design decision.\n\nhttps://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy",
-      "translatedTitle": "说实话，我一开始对“克劳德破坏”的说法持怀疑态度，但现在数据出来了，而且……",
-      "translatedBody": "说实话，我对“克劳德蓄意破坏”的说法持怀疑态度，但现在数据出来了，情况非常糟糕。简直是HAL9000级别的灾难。\n\n我希望这只是安全培训中出现的某种奇怪现象，而不是什么故意的设计缺陷。\n\nhttps://t.co/j2lUdhhyhB https://t.co/6X07MYMrxd https://t.co/IIsdJuT6jy",
+      "builder": "Nikunj Kothari",
+      "title": "非常激动地宣布，本周三，@jeff_weinstein，这位杰出的产品专家将莅临 @stripe……",
+      "summary": "Nikunj Kothari 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday,…",
+      "originalBody": "Excited to have @jeff_weinstein, product extraordinaire at @stripe this Wednesday, Dec 2nd at noon for our next event! \n\nFor this session, we'll be chatting about all money.. agent payments, commerce, company formation, taxes and more. \n\nSame format as always:\n> 60 minute sessions (IRL only) in SF\n> For the first 45 mins, I get to ask the guest spicy questions about their expertise\n> For the last 15 mins, they get to ask me anything they want to learn about venture\n> All off the record, chatham house rules\n> Open to 15 guests who listen in and can ask some of their own questions\n\nRegister here if you want to join, and subscribe to the Luma for future guests: https://t.co/OHfESFHkBh sew",
+      "translatedTitle": "非常激动地宣布，本周三，@jeff_weinstein，这位杰出的产品专家将莅临 @stripe……",
+      "translatedBody": "非常激动地宣布，产品奇才 @jeff_weinstein 将于本周三（12月2日）中午莅临 @stripe，参加我们的下一场活动！\n\n本次活动我们将畅聊所有与资金相关的话题，包括代理佣金、电商、公司注册、税务等等。\n\n活动形式与以往相同：\n\n> 60分钟（仅限线下，地点：旧金山）\n\n> 前45分钟，我将向嘉宾提出一些关于其专业领域的尖锐问题\n\n> 后15分钟，嘉宾可以向我提问任何他们想了解的风险投资相关问题\n\n> 所有问题均不公开，遵守查塔姆研究所规则\n\n> 欢迎15位嘉宾旁听并提问\n\n如果您想参加，请在此注册，并订阅 Luma 以获取未来嘉宾信息：https://t.co/OHfESFHkBh sew",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/amasad/status/2126732153560170710",
-      "publishedAt": "2026-11-28T17:37:12.000Z",
-      "score": 82.5,
+      "sourceUrl": "https://x.com/nikunj/status/2127051541094002935",
+      "publishedAt": "2026-11-29T14:46:20.000Z",
+      "score": 76.95,
       "engagement": {
-        "likes": 5794,
-        "retweets": 614,
-        "replies": 258
+        "likes": 36,
+        "retweets": 0,
+        "replies": 3
       },
       "matchedFocusAreas": [
-        "Foundation Models"
+        "Coding Agents",
+        "Product Ships"
       ],
       "sourceType": "x"
     },
     {
-      "id": "2126714525894533192",
+      "id": "2127103998767579172",
       "type": "tweet",
-      "builder": "Thariq",
-      "title": "我们给予人工智能的误差范围比人类小100倍。",
-      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：The margin of error we give AIs is 100x less than that of a human. A single waymo crash will be in the news. A coding…",
+      "builder": "Peter Yang",
+      "title": "说实话，我很喜欢特朗普的账号（以及亿万富翁们给孩子们免费送钱），但是……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popu…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "The margin of error we give AIs is 100x less than that of a human.",
-      "originalBody": "The margin of error we give AIs is 100x less than that of a human.\n\nA single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over and over again.",
-      "translatedTitle": "我们给予人工智能的误差范围比人类小100倍。",
-      "translatedBody": "我们给予人工智能的误差范围比人类小100倍。\n\nWaymo无人机的一次坠机事故就会上新闻。而一个编码智能体却需要反复大声地询问你五次才能做出决定，即便你置之不理，也不愿阅读代码。",
+      "originalTitle": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but…",
+      "originalBody": "Honestly I love the Trump accounts (and billionaires giving free money to kids) but I bet they will be alot more popular if they weren't called Trump accounts",
+      "translatedTitle": "说实话，我很喜欢特朗普的账号（以及亿万富翁们给孩子们免费送钱），但是……",
+      "translatedBody": "说实话，我很喜欢特朗普的账号（以及亿万富翁们给孩子们捐钱），但我敢打赌，如果不叫“特朗普账号”，它们会更受欢迎。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/trq212/status/2126714525894533192",
-      "publishedAt": "2026-11-28T16:27:10.000Z",
-      "score": 81.33,
+      "sourceUrl": "https://x.com/petergyang/status/2127103998767579172",
+      "publishedAt": "2026-11-29T18:14:47.000Z",
+      "score": 69.85,
       "engagement": {
-        "likes": 6483,
-        "retweets": 209,
-        "replies": 334
+        "likes": 375,
+        "retweets": 6,
+        "replies": 182
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -188,53 +214,26 @@
       "sourceType": "x"
     },
     {
-      "id": "2126714527873991069",
+      "id": "2127090614806393265",
       "type": "tweet",
-      "builder": "Thariq",
-      "title": "这是情报爆炸的关键组成部分。",
-      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：This is a key part of the intelligence explosion. The models have been smarter than me for over a year, but they will…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "This is a key part of the intelligence explosion.",
-      "originalBody": "This is a key part of the intelligence explosion. The models have been smarter than me for over a year, but they will need to be much much smarter than me at everything to do all of my current job.",
-      "translatedTitle": "这是情报爆炸的关键组成部分。",
-      "translatedBody": "这是智能爆炸的关键部分。这些模型一年多来一直比我聪明，但要完成我目前的所有工作，它们需要在所有方面都比我聪明得多。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/trq212/status/2126714527873991069",
-      "publishedAt": "2026-11-28T16:27:10.000Z",
-      "score": 69.54,
-      "engagement": {
-        "likes": 729,
-        "retweets": 9,
-        "replies": 16
-      },
-      "matchedFocusAreas": [
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2126838891537944830",
-      "type": "tweet",
-      "builder": "Nan Yu",
-      "title": "每隔几个月，我都会在这个网站上显示“为你推荐”的标签页，然后就会有点头疼……",
-      "summary": "Nan Yu 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Every couple of months I unhide the \"for you\" tab on this site, get a minor brain hemorrhage, and go back to chronolo…",
+      "builder": "Zara Zhang",
+      "title": "好奇：有多少人想制作谈话视频，但却一直拖延至今……",
+      "summary": "Zara Zhang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Curious: how many people want to make talking videos but have procrastinated forever because - you’re self-conscious…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Every couple of months I unhide the \"for you\" tab on this site, get a minor brain h…",
-      "originalBody": "Every couple of months I unhide the \"for you\" tab on this site, get a minor brain hemorrhage, and go back to chronological following-only. \n\nIt was good once during @nikitabier's reign but sadly that time has ended",
-      "translatedTitle": "每隔几个月，我都会在这个网站上显示“为你推荐”的标签页，然后就会有点头疼……",
-      "translatedBody": "每隔几个月，我都会打开这个网站的“为你推荐”标签页，然后感觉脑子有点短路，最后还是会回到只按时间顺序关注的状态。\n\n@nikitabier 掌管这个标签页的时候确实不错，可惜好景不长。",
+      "originalTitle": "Curious: how many people want to make talking videos but have procrastinated foreve…",
+      "originalBody": "Curious: how many people want to make talking videos but have procrastinated forever because \n\n- you’re self-conscious about how you look on camera \n- you’re worried about not having a great environment/lighting to film in\n- you think it requires professional equipment that you don’t have",
+      "translatedTitle": "好奇：有多少人想制作谈话视频，但却一直拖延至今……",
+      "translatedBody": "好奇：有多少人想制作视频聊天节目却一直拖延，原因如下：\n\n- 你对自己在镜头前的样子不自信\n\n- 你担心没有合适的拍摄环境/光线\n\n- 你认为需要自己没有的专业设备",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/thenanyu/status/2126838891537944830",
-      "publishedAt": "2026-11-29T00:41:21.000Z",
-      "score": 65.38,
+      "sourceUrl": "https://x.com/zarazhangrui/status/2127090614806393265",
+      "publishedAt": "2026-11-29T17:21:36.000Z",
+      "score": 66.75,
       "engagement": {
-        "likes": 52,
-        "retweets": 1,
-        "replies": 11
+        "likes": 274,
+        "retweets": 6,
+        "replies": 97
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -243,9 +242,9 @@
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-11-29T06:28:12.954Z",
+    "upstreamGeneratedAt": "2026-11-30T06:40:33.384Z",
     "totalCandidates": 20,
-    "textQualifiedCandidates": 11,
+    "textQualifiedCandidates": 10,
     "selectedTweets": 8
   }
 }
