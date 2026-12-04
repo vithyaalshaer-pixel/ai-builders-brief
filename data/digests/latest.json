@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-02T20:53:00.067Z",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T00:31:49.242Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-03",
-  "summary": "今天最值得看的是 Swyx 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 32 条候选动态里，筛出 16 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-04",
+  "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 26 条候选动态里，筛出 15 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -23,26 +23,190 @@
   ],
   "tweetHighlights": [
     {
-      "id": "2127886875285463080",
+      "id": "2128193805446746423",
       "type": "tweet",
-      "builder": "Swyx",
-      "title": "导致应用运行缓慢的原因，尤其是在全栈 AI/媒体应用（特别是边缘/服务器应用）中……",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：reasons why your app is slow Across full-stack AI/media apps (especially edge/serverless ones like this), performance…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "reasons why your app is slow Across full-stack AI/media apps (especially edge/serve…",
-      "originalBody": "reasons why your app is slow\n\nAcross full-stack AI/media apps (especially edge/serverless ones like this), performance issues almost always fall into **8 recurring patterns**:\n\n### 1. Over-eager code splitting (\"click-time waterfalls\")\n- **Symptom:** Tiny dialogs or tabs (`4–10 KB`) wrapped in `React.lazy` with no preloading show a spinner on click. Worse, if the chunk imports CSS, the bundler gates JS evaluation on CSS load — turning a click into a multi-step network waterfall.\n- **Rule of thumb:** Only lazy-load genuinely heavy routes/libraries (editors, charts, PDF/canvas engines), and preload them on hover/focus. Bundle small interactive dialogs statically.\n\n### 2. Auth & DB middleware taxing every byte\n- **Symptom:** Putting Worker auth (`run_worker_first`), crypto JWT verification, and a DB lookup in front of every JS chunk, image, and MP4 `206 Range` scrub chunk multiplies latency 50× on media-heavy screens.\n- **Rule of thumb:** Cache verified JWT claims briefly in-isolate (clamped to `exp`), cache immutable `id → storageKey` lookups in an in-isolate LRU, and push static hashed assets to immutable browser caching.\n\n### 3. Treating immutable media as mutable\n- **Symptom:** Defaulting to `private, no-cache` out of security caution forces `304` revalidations on every reload, scroll, and video seek.\n- **Rule of thumb:** Separate *privacy* (`private`, `Vary: Cookie` — never shared-CDN cached) from *freshness* (`max-age=..., immutable` on completed outputs and `?v=<rev>` versioned URLs).\n\n### 4. Startup fan-out & accidental reactive polling loops\n- **Symptom:** Mounting a page fires 6–10 independent `useEffect` calls; active-item polling re-fetches entire list endpoints instead of just the active ID; derived hooks (like a badge count keyed on `items.length`) accidentally re-fire on every background page load.\n- **Rule of thumb:** Collapse initial boot into one batched `/api/bootstrap` call, poll only active IDs at higher frequency, and keep pagination state decoupled from live-delta watchers.\n\n### 5. Background traffic starving foreground interactions\n- **Symptom:** Eager full-history pagination, unbounded `for` loops of `fetch()`, or `<video preload=\"metadata\">` inside thumbnail strips saturate the same origin's connection pool and main thread right when the user clicks something.\n- **Rule of thumb:** Pause or throttle background sync while active jobs or modals are open, cap concurrency (e.g. 3–4) + batch state updates, never mount `<video>` for thumbnails, and use `content-visibility: auto` + `decoding=\"async\"` on long grids.\n\n### 6. Serial I/O & cold starts inside AI/inference pipelines\n- **Symptom:** Uploading inputs in a sequential `for` loop, awaiting DB writes on every stream progress tick, paying durable Workflow checkpoint overhead for no-op steps, and waiting until *Submit* to boot a cold browser/sandbox/model container.\n- **Rule of thumb:** Parallelize independent prep reads/uploads, batch DB writes, throttle non-critical progress writes, fold idempotent steps, and **pre-warm heavy infrastructure on user intent** (e.g. focusing the composer).\n\n### 7. Re-paying multimodal/extraction costs on the hot path\n- **Symptom:** Reading megabytes from object storage, base64-encoding, and sending full images to a vision model on every generation instead of once.\n- **Rule of thumb:** Extract structured text descriptors asynchronously on upload/import (`waitUntil`), so generation-time inference runs on a fast text-only path.\n\n### 8. Missing perceived-performance scaffolding\n- **Symptom:** Even a 300ms API feels slow if every reload shows a blank spinner, every toggle freezes until the server responds, images pop in with layout shift, and long AI jobs hide intermediate output until 100%.\n- **Rule of thumb:**\n  - **Stale-while-revalidate caches** (`localStorage` for boot, module memory for dialogs) → 0 ms repeat opens.\n  - **Optimistic UI** with rollback on toggles, deletes, and submits.\n  - **Progressive output** (surface 50% previews / streamed tokens immediately).\n  - **Known dimensions + skeletons + ±2 prefetching** in galleries, lightboxes, and swipe stacks.",
-      "translatedTitle": "导致应用运行缓慢的原因，尤其是在全栈 AI/媒体应用（特别是边缘/服务器应用）中……",
-      "translatedBody": "应用运行缓慢的原因\n\n在全栈 AI/媒体应用（尤其是像这样的边缘/无服务器应用）中，性能问题几乎总是归结为**8 种常见模式**：\n\n### 1. 过度频繁的代码分割（“点击瀑布”）\n\n- **症状：** 用 `React.lazy` 包裹的小型对话框或标签页（4-10 KB）如果没有预加载，点击时会显示加载指示器。更糟糕的是，如果代码块导入了 CSS，打包工具会在 CSS 加载完毕后才执行 JS，导致点击操作变成多步骤的网络瀑布。\n\n- **经验法则：** 只对真正占用资源较多的路由/库（编辑器、图表、PDF/Canvas 引擎）进行延迟加载，并在鼠标悬停/聚焦时进行预加载。小型交互式对话框应静态打包。\n\n### 2. 身份验证和数据库中间件占用大量字节\n\n- **症状：**在每个 JS 代码块、图像和 MP4 `206 Range` 滚动刷新块之前执行 Worker 身份验证（`run_worker_first`）、加密 JWT 验证和数据库查询，会导致媒体密集型屏幕上的延迟增加 50 倍。\n\n- **经验法则：**将已验证的 JWT 声明短暂地单独缓存（限制在 `exp` 范围内），将不可变的 `id → storageKey` 查询缓存在一个单独的 LRU 缓存中，并将静态哈希资源推送到不可变的浏览器缓存中。\n\n### 3. 将不可变媒体视为可变媒体\n\n- **症状：**出于安全考虑而默认使用 `private, no-cache` 会导致每次重新加载、滚动和视频跳转时都强制执行 `304` 重新验证。\n\n- **经验法则：** 将*隐私*（`private`，`Vary: Cookie` — 绝不使用共享 CDN 缓存）与*新鲜度*（已完成输出的`max-age=..., immutable`和`?v=<rev>`版本化 URL）分开。\n\n### 4. 启动扇出和意外的响应式轮询循环\n\n- **症状：** 挂载页面会触发 6-10 次独立的 `useEffect` 调用；活动项轮询会重新获取整个列表端点，而不仅仅是活动 ID；派生钩子（例如基于 `items.length` 的徽章计数）会在每次后台页面加载时意外重新触发。\n\n- **经验法则：** 将初始启动合并为一个批量的 `/api/bootstrap` 调用，仅以更高的频率轮询活动 ID，并将分页状态与实时增量监视器解耦。\n\n### 5. 后台流量导致前台交互资源不足\n\n- **症状：** 当用户点击某个元素时，过早启用完整历史记录分页、无限循环执行 `fetch()` 或缩略图条内的 `<video preload=\"metadata\">` 等操作会立即耗尽同源连接池和主线程的资源。\n\n- **经验法则：** 在活动任务或模态框打开时暂停或限制后台同步，限制并发数（例如 3-4）并批量更新状态，切勿为缩略图挂载 `<video>`，并在长网格中使用 `content-visibility: auto` 和 `decoding=\"async\"`。\n\n### 6. AI/推理流水线中的串行I/O和冷启动\n\n- **症状：** 使用顺序`for`循环上传输入，在每个流进度周期等待数据库写入，为无操作步骤支付持久工作流检查点开销，并等待*提交*事件才启动冷启动的浏览器/沙箱/模型容器。\n\n- **经验法则：** 并行化独立的准备读取/上传操作，批量写入数据库，限制非关键进度写入，折叠幂等步骤，并**根据用户意图预热繁重的基础设施**（例如，聚焦于Composer）。\n\n### 7. 在热路径上重新支付多模态/提取成本\n\n- **症状：** 从对象存储读取兆字节的数据，进行base64编码，并将完整图像发送到视觉模型，而不是只发送一次。\n\n- **经验法则：**在上传/导入时异步提取结构化文本描述符（使用 `waitUntil`），以便生成时推理能够以快速的纯文本路径运行。\n\n### 8. 缺少感知性能脚手架\n\n- **症状：**即使是 300 毫秒的 API，如果每次重新加载都显示空白的加载指示器，每次切换都会卡住直到服务器响应，图像会随着布局偏移而弹出，并且耗时的 AI 任务会隐藏中间输出直到 100% 完成，也会感觉很慢。\n\n- **经验法则：**\n\n- **缓存过期后重新验证**（启动时使用 `localStorage`，对话框使用模块内存）→ 重复打开速度为 0 毫秒。\n\n- **乐观的 UI**，在切换、删除和提交操作时回滚。\n\n- **渐进式输出**（立即显示 50% 的预览/流式传输的令牌）。\n\n- **图库、灯箱和滑动堆栈中的**已知尺寸 + 骨架 + ±2 预取**。",
+      "builder": "Guillermo Rauch",
+      "title": "🆒 我们在 Vercel MCP 中发布了 AI Gateway MCP 工具（例如：𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊�…",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 and 𝚐𝚎𝚗𝚎𝚛\ud835…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
+      "originalTitle": "🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊\ud835…",
+      "originalBody": "🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 and 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗).\n\nFor example, if your coding agent is connected to our MCP to read traces and logs, it can now also generate images.\n\nImagine how powerful this gets once MCP Events are widely deployed, getting callbacks on image/video generation, scheduling batch AI inference… 🤩",
+      "translatedTitle": "🆒 我们在 Vercel MCP 中发布了 AI Gateway MCP 工具（例如：𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊�…",
+      "translatedBody": "🆒 我们在 Vercel MCP 中发布了 AI Gateway MCP 工具（例如：𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 和 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗）。\n\n例如，如果您的编码代理已连接到我们的 MCP 以读取跟踪和日志，它现在还可以生成图像。\n\n想象一下，一旦 MCP 事件得到广泛部署，它将会多么强大：在图像/视频生成时收到回调，安排批量 AI 推理……🤩",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2127886875285463080",
-      "publishedAt": "2026-12-01T22:05:39.000Z",
-      "score": 163.21,
+      "sourceUrl": "https://x.com/rauchg/status/2128193805446746423",
+      "publishedAt": "2026-12-02T18:25:17.000Z",
+      "score": 203.67,
       "engagement": {
-        "likes": 6,
-        "retweets": 0,
-        "replies": 2
+        "likes": 166,
+        "retweets": 6,
+        "replies": 44
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Foundation Models",
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128148913991397700",
+      "type": "tweet",
+      "builder": "Claude",
+      "title": "带您走进悉尼的@garvaninstitute，看看科学家们是如何与克劳德·加文博士合作的……",
+      "summary": "Claude 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：A look inside Sydney’s @garvaninstitute, where scientists are working with Claude to understand what causes disease a…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "A look inside Sydney’s @garvaninstitute, where scientists are working with Claude t…",
+      "originalBody": "A look inside Sydney’s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines. https://t.co/ppSuzR7DvZ",
+      "translatedTitle": "带您走进悉尼的@garvaninstitute，看看科学家们是如何与克劳德·加文博士合作的……",
+      "translatedBody": "带您走进悉尼的加尔文研究所 (@garvaninstitute)，科学家们正与克劳德合作，研究疾病的成因并开发新药。https://t.co/ppSuzR7DvZ",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/claudeai/status/2128148913991397700",
+      "publishedAt": "2026-12-02T15:26:54.000Z",
+      "score": 169.46,
+      "engagement": {
+        "likes": 4191,
+        "retweets": 274,
+        "replies": 217
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128184275874746566",
+      "type": "tweet",
+      "builder": "Guillermo Rauch",
+      "title": "我们正在 @nextjs 中推出实验性的原生（Go）路由支持，以简化转换……",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and p…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
+      "originalTitle": "We’re shipping experimental native (Go) routes support in @nextjs to ease the trans…",
+      "originalBody": "We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and predictable world. And the compiler is now much faster! https://t.co/03pDGFRIuQ",
+      "translatedTitle": "我们正在 @nextjs 中推出实验性的原生（Go）路由支持，以简化转换……",
+      "translatedBody": "我们正在 @nextjs 中推出实验性的原生（Go）路由支持，以简化向更高性能、更可预测的环境的过渡。编译器现在也快了很多！https://t.co/03pDGFRIuQ",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/rauchg/status/2128184275874746566",
+      "publishedAt": "2026-12-02T17:47:25.000Z",
+      "score": 159.16,
+      "engagement": {
+        "likes": 575,
+        "retweets": 16,
+        "replies": 63
+      },
+      "matchedFocusAreas": [
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128229982975689048",
+      "type": "tweet",
+      "builder": "Josh Woodward",
+      "title": "Gemini 新增功能：您现在可以免费向 184 个国家/地区的 Gemini 发送任务！",
+      "summary": "Josh Woodward 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：New in Gemini: You can now give tasks to Gemini in 184 more countries for free! With the new Gemini models, we've bee…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
+      "originalTitle": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free!",
+      "originalBody": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free! \n\nWith the new Gemini models, we've been able to go from 6 to 184 countries/territories in the last 15 days.\n\nMost people still treat AI like a Q&A machine. Over the last couple of weeks, lots of people on @geminiapp have started learning a new habit. You can hand off tasks to Gemini, and it works as your personal assistant to save you time and money in the background.",
+      "translatedTitle": "Gemini 新增功能：您现在可以免费向 184 个国家/地区的 Gemini 发送任务！",
+      "translatedBody": "Gemini 新功能：现在您可以在 184 个国家/地区免费使用 Gemini 完成任务！\n\n借助全新的 Gemini 版本，我们在过去 15 天内已将服务覆盖范围从 6 个国家/地区扩展至 184 个国家/地区。\n\n大多数人仍然将人工智能视为问答工具。但在过去几周，@geminiapp 上的许多用户开始养成新的习惯。您可以将任务委托给 Gemini，它会像您的私人助理一样在后台为您节省时间和金钱。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/joshwoodward/status/2128229982975689048",
+      "publishedAt": "2026-12-02T20:49:03.000Z",
+      "score": 158.68,
+      "engagement": {
+        "likes": 482,
+        "retweets": 31,
+        "replies": 64
+      },
+      "matchedFocusAreas": [
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128280613883162826",
+      "type": "tweet",
+      "builder": "Claude",
+      "title": "Claude现已可通过AWS AI Factory在已批准的地区部署到本地……",
+      "summary": "Claude 的最新观点聚焦在可执行的一线经验：Claude is now available on premises through AWS AI Factories in approved geographies. Organizations can run Claude in…",
+      "whyItMatters": "Claude 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "Claude is now available on premises through AWS AI Factories in approved geographie…",
+      "originalBody": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt",
+      "translatedTitle": "Claude现已可通过AWS AI Factory在已批准的地区部署到本地……",
+      "translatedBody": "Claude 现已可通过 AWS AI Factory 在已批准的地区部署在企业内部。\n\n企业可以在自己的数据中心运行 Claude，因此提示和输出都保留在数据中心内。AWS 负责构建和运行基础设施。https://t.co/kIU2FmeAFt",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/claudeai/status/2128280613883162826",
+      "publishedAt": "2026-12-03T00:10:14.000Z",
+      "score": 145.56,
+      "engagement": {
+        "likes": 5000,
+        "retweets": 458,
+        "replies": 233
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128176755274113260",
+      "type": "tweet",
+      "builder": "Dan Shipper",
+      "title": "Andrew Ambrosino (@ajambrosino) 参与了 Codex 应用的开发，他是第一个……",
+      "summary": "Dan Shipper 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to admit it has too much stuff in it.…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
+      "originalTitle": "Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to a…",
+      "originalBody": "Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to admit it has too much stuff in it.\n\nThat’s partly the cost of how @OpenAI builds: it ships the minute clicks internally, and because the next model can make a polished feature obsolete, Andrew says you have to hold everything loosely. Now, he says, they’re “teetering on the edge of needing to delete some stuff.”\nAndrew and I talked at Thesis: 2027, @every's conference on what great human work looks like after automation. Here’s what we covered:\n\n• Why certain features are a crutch. Features like plan mode and goal mode exist  to address a gap that a model struggles to cover on its own. But newer models don't need the help. Andrew says one of the hardest parts of the job is building for the  40 million people use Codex and ChatGPT Work, knowing the next model might make the  form factor outdated.\n\n• Why Dot is skeuomorphic on purpose. Like the leather-and-paper Notes app on the 2007 iPhone, an agent that acts like a coworker makes something new feel familiar. Instead of an empty box that waits for you to know what to ask, it comes to you with suggestions. (Mine reads meeting transcripts and flags the 50/50 decisions I should weigh in on.)\n\n• Getting back to fast. Because of OpenAI’s bottom-up culture, no single person approves every feature, so Andrew sometimes opens the app in production and finds a tab he's never seen. Now he wants to get the app back to being simple and fast, with  every click under 100 milliseconds and the toggles out of the way.\n\nThis is a must-listen for anyone building products on models that change every three months.\n\nListen to the full conversation on The Every Podcast!\n\n00:00 Introduction\n02:00 Why the next model can make today's product decisions obsolete\n04:06 Why OpenAI shipped Dot inside ChatGPT instead of as a standalone app\n08:05 Why agents that act like coworkers are easier to use \n10:30 How the Codex team uses a Dot to run desktop app releases\n13:47 What happens to third-party agents if everyone uses Dot\n15:29 Reducing app clutter and getting back to a fast, simple product \n17:34 The trade-offs of OpenAI's bottoms-up culture\n21:39 Why Andrew still spends time listening to users on X\n24:16 How to keep your workflows from breaking every time a new model drops https://t.co/0hbUeVNwl6",
+      "translatedTitle": "Andrew Ambrosino (@ajambrosino) 参与了 Codex 应用的开发，他是第一个……",
+      "translatedBody": "Andrew Ambrosino (@ajambrosino) 参与了 Codex 应用的开发，他坦言这款应用的功能过于繁杂。\n\n这部分原因在于 @OpenAI 的开发模式：它会在内部用户点击的瞬间发布，而由于下一代模型可能会让精心打造的功能过时，Andrew 表示，他们必须对所有功能都保持一定的灵活性。现在，他说，他们“正处于不得不删除一些功能的边缘”。\n\n我和 Andrew 在 @every 举办的 Thesis: 2027 大会上探讨了自动化之后人类的伟大工作会是什么样子。以下是我们讨论的内容：\n\n• 为什么某些功能是拐杖。像计划模式和目标模式这样的功能是为了弥补模型自身难以覆盖的空白而存在的。但新模型并不需要这些帮助。Andrew 表示，这项工作最难的部分之一是为使用 Codex 和 ChatGPT Work 的 4000 万用户构建应用，因为我们知道下一代模型可能会让现有功能过时。\n\n• Dot 为何刻意采用拟物化设计？就像 2007 年 iPhone 上那款皮革质感的纸质备忘录应用一样，一个像同事一样的智能助手能让新事物显得亲切熟悉。它不会像一个空盒子那样等着你问问题，而是会主动提供建议。（我的 Dot 会阅读会议记录，并标记出那些需要我参与的五五开决策。）\n\n• 回归极致速度。由于 OpenAI 的自下而上的文化，并非每个功能都由一个人审批，所以 Andrew 有时会在生产环境中打开应用，发现一些他从未见过的标签页。现在，他希望让应用回归简洁快速的本质，每次点击的响应时间都控制在 100 毫秒以内，并且移除所有繁琐的切换按钮。\n\n对于任何基于每三个月更新一次的模型来构建产品的人来说，这期节目都值得一听。\n\n在 The Every Podcast 上收听完整对话！\n\n00:00 引言\n\n02:00 为什么下一代模型会让今天的产品决策过时\n\n04:06 为什么 OpenAI 将 Dot 集成到 ChatGPT 中，而不是作为独立应用发布\n\n08:05 为什么像同事一样工作的智能体更容易使用\n\n10:30 Codex 团队如何使用 Dot 来运行桌面应用版本发布\n\n13:47 如果大家都使用 Dot，第三方智能体会怎样？\n\n15:29 减少应用冗余，回归快速简洁的产品\n\n17:34 OpenAI 自下而上文化的权衡取舍\n\n21:39 为什么 Andrew 仍然花时间倾听 X 上的用户反馈\n\n24:16 如何避免每次新模型发布都导致工作流程中断 https://t.co/0hbUeVNwl6",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/danshipper/status/2128176755274113260",
+      "publishedAt": "2026-12-02T17:17:32.000Z",
+      "score": 103.71,
+      "engagement": {
+        "likes": 169,
+        "retweets": 10,
+        "replies": 38
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Foundation Models",
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128294166715380114",
+      "type": "tweet",
+      "builder": "Thariq",
+      "title": "这似乎是个好主意。",
+      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than publi…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
+      "originalTitle": "this seems like a good idea.",
+      "originalBody": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance\n\nthough there are still tricky questions to work out with pricing and classifiers https://t.co/S6vJDApjbW",
+      "translatedTitle": "这似乎是个好主意。",
+      "translatedBody": "这似乎是个好主意。除了RSI训练节奏的优势之外，拥有比公共模型更强大的内部模型，一直以来都让人感觉违背了公平和普惠的精神。\n\n尽管在定价和分类方面仍然存在一些棘手的问题需要解决。https://t.co/S6vJDApjbW",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/trq212/status/2128294166715380114",
+      "publishedAt": "2026-12-03T01:04:05.000Z",
+      "score": 85.99,
+      "engagement": {
+        "likes": 785,
+        "retweets": 23,
+        "replies": 45
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -51,190 +215,26 @@
       "sourceType": "x"
     },
     {
-      "id": "2127953419788865985",
-      "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "友情提示：您应该在您的代码库中运行此命令。",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验：PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will imme…",
-      "whyItMatters": "Guillermo Rauch 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "PSA: You should run this in your code bases.",
-      "originalBody": "PSA: You should run this in your code bases. You will most likely be shocked about what it reveals, and you will immediately make security the top priority for your company https://t.co/z1RoSVqoNk",
-      "translatedTitle": "友情提示：您应该在您的代码库中运行此命令。",
-      "translatedBody": "友情提示：你应该在你的代码库中运行这个程序。它揭示的内容很可能会让你震惊，你会立即将安全放在公司首要位置。https://t.co/z1RoSVqoNk",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2127953419788865985",
-      "publishedAt": "2026-12-02T02:30:05.000Z",
-      "score": 136.62,
-      "engagement": {
-        "likes": 307,
-        "retweets": 12,
-        "replies": 34
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2127851987467444559",
-      "type": "tweet",
-      "builder": "Swyx",
-      "title": "好吧，我知道我有点后知后觉，但是天哪，双子座霓虹灯真的太棒了……",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验：ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen.…",
-      "whyItMatters": "Swyx 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best pe…",
-      "originalBody": "ok i know im kind of late to the bandwagon but holy shit gemini neon is the best performance engineer i've ever seen. fast, knowledgeable, comprehensive.\n\n2 prompts:\n- \"find speed issues\"\n- \"fix for perf and perceived perf\"\n\nand its basically unlimited for $200/mo lol.\n\nonly gripe i have is CUA is still kinda ass compared to Codex",
-      "translatedTitle": "好吧，我知道我有点后知后觉，但是天哪，双子座霓虹灯真的太棒了……",
-      "translatedBody": "好吧，我知道我有点后知后觉，但天哪，Gemini Neon 是我见过最棒的性能工程师。速度快、知识渊博、全面。\n\n两个提示：\n\n- “查找速度问题”\n\n- “修复性能和感知性能问题”\n\n而且基本上无限量使用，每月才 200 美元，哈哈。\n\n我唯一不满的是，CUA 和 Codex 比起来还是有点逊色。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2127851987467444559",
-      "publishedAt": "2026-12-01T19:47:02.000Z",
-      "score": 133.45,
-      "engagement": {
-        "likes": 374,
-        "retweets": 11,
-        "replies": 144
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2127974157589860732",
-      "type": "tweet",
-      "builder": "Aaron Levie",
-      "title": "Box刚刚公布了第三季度财报，营收达到3.33亿美元……",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "We just announced our Q3 earnings at Box, coming in at $333 million in revenue for…",
-      "originalBody": "We just announced our Q3 earnings at Box, coming in at $333 million in revenue for the quarter, reaching $1.7 billion in RPO, and guiding to $1.3 billion in revenue for the year. Huge thanks to all our customers, partners, and Boxers for these results!\n\nWhat’s clear is that AI is going to transform the majority of work in the future across every industry, including legal, finance, manufacturing, life sciences, and more.\n\nDue to the model progress that we have seen over the past year, AI agents today are far better at reasoning, using computers, generating code on the fly to solve problems, and have been trained on a greater array of vertical domain expertise. And the rate of improvement is only accelerating as we've seen recent examples of recursive self-improvement showing up in AI labs, all but guaranteeing that this progress sustains. \n\nThis means that we increasingly can deploy AI agents at harder and harder problems inside of enterprises. We're moving from an era where we just chat back and forth with AI assistants to get a quick answer, to now, an era where we can deploy agents at any kind of problem in an organization.\n\nWe’ll have agent swarms targeting complex goals, and agents deployed in the background of almost every business process in an enterprise, reviewing every piece of data, conversation, document, and code to help inform better decisions, advance research, drive insights, reduce risks, or automate processes.\n\nFor agents to be effective, they need secure access to the information inside of an enterprise. A company's unique product roadmap, financial decisions that were made in a planning process, contractual terms that they signed with clients, research breakthroughs that are happening somewhere in the organization, and all of the other elements that are living inside of our enterprise data. Critically, a large portion of that information lives inside of our unstructured data, which represents 90% of the corporate data.\n\nAt Box, we're building the platform to help enterprises manage, secure, govern, and work with all of their content, connected to all their agents. And we’ve been aggressively building out the next generation of capabilities to extract insights from content, automate content-centric workflows with agents, connect content to any external AI agent, and protect data in a world where this information is accessed by vastly more agents than people.\n\nIn the early days of Box, we believed that enterprise content would be some of the most valuable data in organizations, and that we needed all new ways to work with it. It’s the core way we build products, close deals, make movies, launch marketing campaigns, onboard customers, drive supply chains, and more. But our ability to get value out of this data was always limited by a person’s ability to create, edit, and consume this information.\n\nAgents change this forever. Now, we can finally process and work through this information at machine speed, and it's clear agents will process and create 100X more data than people ever did. We’re incredibly excited about building for this future, and enabling enterprises to tap into all of this unstructured data in new ways.",
-      "translatedTitle": "Box刚刚公布了第三季度财报，营收达到3.33亿美元……",
-      "translatedBody": "Box刚刚公布了第三季度财报，当季营收达3.33亿美元，RPO（收入点目标）达到17亿美元，并预计全年营收将达到13亿美元。衷心感谢所有客户、合作伙伴和Boxers（Boxers的昵称）的支持，正是他们的支持成就了这些佳绩！\n\n显而易见，人工智能将在未来彻底改变各行各业的大部分工作，包括法律、金融、制造、生命科学等等。\n\n由于过去一年模型技术的进步，如今的人工智能代理在推理、利用计算机、即时生成代码解决问题等方面都表现得更加出色，并且已经接受过更广泛的垂直领域专业知识的训练。而且，随着我们在人工智能实验室中看到递归式自我改进的案例，改进的速度还在不断加快，这几乎可以保证这一进步能够持续下去。\n\n这意味着我们可以越来越多地在企业内部部署人工智能代理，以应对越来越复杂的问题。我们正从一个只能与人工智能助手进行简单对话以获得快速答案的时代，迈向一个可以部署智能体来解决组织中各种问题的时代。\n\n我们将拥有能够应对复杂目标的智能体集群，以及部署在企业几乎所有业务流程后台的智能体，它们会审查每一条数据、对话、文档和代码，从而帮助企业做出更明智的决策、推进研究、挖掘洞察、降低风险或实现流程自动化。\n\n为了使智能体能够有效发挥作用，它们需要安全地访问企业内部的信息。这些信息包括公司独特的产品路线图、规划过程中做出的财务决策、与客户签署的合同条款、组织内部正在进行的研究突破，以及所有其他存在于企业数据中的要素。至关重要的是，这些信息中很大一部分存在于非结构化数据中，而非结构化数据占企业数据的 90%。\n\n在 Box，我们致力于构建一个平台，帮助企业管理、保护、治理和使用其所有内容，并将其与所有代理连接起来。我们一直在积极开发下一代功能，以从内容中提取洞察，利用代理实现以内容为中心的工作流程自动化，将内容连接到任何外部 AI 代理，并在信息被远超人类访问的代理访问的世界中保护数据。\n\n在 Box 的早期，我们相信企业内容将是组织中最有价值的数据之一，我们需要全新的方式来处理它。它是我们构建产品、达成交易、制作电影、开展营销活动、引导客户、驱动供应链等等的核心方式。但是，我们从这些数据中获取价值的能力始终受限于人创建、编辑和使用这些信息的能力。\n\n代理的出现彻底改变了这一切。现在，我们终于可以以机器的速度处理和处理这些信息，而且很明显，代理处理和创建的数据量将是人类的 100 倍。我们对构建这样的未来感到无比兴奋，并希望能够让企业以全新的方式利用所有这些非结构化数据。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2127974157589860732",
-      "publishedAt": "2026-12-02T03:52:29.000Z",
-      "score": 109.58,
-      "engagement": {
-        "likes": 130,
-        "retweets": 10,
-        "replies": 32
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Foundation Models",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2127875894249480476",
-      "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "大胆预测：人工智能领域最差的实验室每隔几个月或几周就会轮换一次。",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks. I still remember just a few mont…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks.",
-      "originalBody": "Hot take: Whatever lab is in the worst spot in AI rotates every few months or weeks.\n\nI still remember just a few months ago people were saying Gemini was over.\n\nOpenAI's 6.2 models aren't my favorite but they still have the best browser/computer use and a big opportunity to figure out relevant ads and shopping products for free users.",
-      "translatedTitle": "大胆预测：人工智能领域最差的实验室每隔几个月或几周就会轮换一次。",
-      "translatedBody": "个人观点：人工智能领域最差的实验室每隔几个月甚至几周就会轮换一次。\n\n我还记得几个月前人们还在说Gemini项目已经结束了。\n\nOpenAI的6.2模型虽然不是我的最爱，但它们在浏览器/电脑端的使用体验仍然最佳，并且有很大的机会为免费用户找到相关的广告和购物产品。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2127875894249480476",
-      "publishedAt": "2026-12-01T21:22:01.000Z",
-      "score": 104.54,
-      "engagement": {
-        "likes": 193,
-        "retweets": 5,
-        "replies": 40
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Foundation Models",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2127942629627404612",
-      "type": "tweet",
-      "builder": "Ryo Lu",
-      "title": "软件作为一种媒介，我们发布的每一项功能都会过时。",
-      "summary": "Ryo Lu 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：software as a medium every feature we ship becomes obsolete. versions get replaced in days. rewrites happen in weeks.…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "software as a medium every feature we ship becomes obsolete.",
-      "originalBody": "software as a medium\n\nevery feature we ship becomes obsolete. versions get replaced in days. rewrites happen in weeks. even the name on the icon eventually changes.\n\nbut the ideas stay.\n\na way of organizing information. a gesture that becomes second nature. a new relationship between a person and a computer. these things outlive the software that introduced them. they become part of how we think, what we expect, and what we can imagine making next.\n\nsoftware is a kind of mind virus. a bundle of concepts stitched together, compiled into code, and distributed to the world. the code gets it onto your computer. using it gets it into your mind.\n\ni used to hate when people copied my work. it felt like someone was stealing something in my mind. now it feels good to see an idea somewhere else, especially when someone has taken it somewhere i never would have. the original product can disappear, but something of it is still alive.\n\nsoftware evolves through this kind of inheritance. borrowing, mutation, recombination. an idea finds a new context, meets another idea, becomes something neither creator anticipated.\n\npushing the boundaries of software takes more than reproducing what already exists. it takes exploration. but that doesn't mean the old ideas were wrong. often they need fresh blood, new skin, a different relationship with the world we live in now. something that was impossible, inaccessible, or simply overlooked can suddenly have a place.\n\nthe work is knowing what to carry forward and having the imagination to discover what it could become.\n\nthis is why i think software belongs as much to the humanities as to engineering. science helps us understand what is possible. engineering helps us make it work. neither alone tells us what is worth making, or what kind of life it invites us to live.\n\ni want to approach software like writing a play or composing a score that plays on forever. something people can inhabit, interpret, and carry forward. something that leaves room for performances its author will never see.\n\nthe version we ship is temporary. the medium is how an idea keeps finding new life in other people's hands.",
-      "translatedTitle": "软件作为一种媒介，我们发布的每一项功能都会过时。",
-      "translatedBody": "软件作为一种媒介\n\n我们发布的每个功能都会过时。版本更新只需几天，重写只需几周。甚至连图标上的名称最终都会改变。\n\n但理念却会留存。\n\n一种组织信息的方式。一种成为本能的手势。一种人与计算机之间的新关系。这些事物比引入它们的软件本身更加长久。它们融入我们的思维方式、我们的期望以及我们对未来创作的想象。\n\n软件就像一种思维病毒。它将一系列概念缝合在一起，编译成代码，并分发到世界各地。代码将它带到你的电脑上。使用它，它就进入你的大脑。\n\n我过去很讨厌别人抄袭我的作品。感觉就像有人偷走了我脑子里的东西。现在，看到别人的想法出现在其他地方，感觉很棒，尤其是当有人把它带到我从未想过的地方时。最初的产品可能会消失，但它的某些部分仍然鲜活。\n\n软件正是通过这种继承而演进的。借鉴、变异、重组。一个想法找到了新的语境，与另一个想法相遇，最终演变成两位创造者都始料未及的事物。\n\n突破软件的边界，需要的不仅仅是复制已有的东西，更需要探索。但这并不意味着旧的想法是错误的。它们往往需要注入新鲜血液，焕然一新，与我们当下所处的世界建立一种不同的联系。那些曾经不可能、难以企及或被忽视的事物，或许会突然找到立足之地。\n\n关键在于知道哪些东西应该传承下去，并拥有足够的想象力去发现它们最终会变成什么样子。\n\n这就是为什么我认为软件既属于人文领域，也属于工程领域。科学帮助我们理解什么是可能的，工程帮助我们实现它。但两者都无法单独告诉我们什么值得创造，或者它会引领我们走向怎样的生活。\n\n我希望像创作戏剧或谱写乐曲那样来开发软件，让它能够永世流传。它应该成为人们可以栖居、诠释和传承的对象，为那些它的创造者永远无法看到的表演留下空间。\n\n我们发布的版本只是暂时的。媒介才是让一个想法在其他人手中不断获得新生的途径。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/ryolu_/status/2127942629627404612",
-      "publishedAt": "2026-12-02T01:47:12.000Z",
-      "score": 87.11,
-      "engagement": {
-        "likes": 395,
-        "retweets": 30,
-        "replies": 18
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2127804890743193701",
-      "type": "tweet",
-      "builder": "Thariq",
-      "title": "这也是人工智能开发面临挑战的原因之一。",
-      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：This is also what makes building with AI hard. You need to make sure the agent is also aligned with your continually…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "This is also what makes building with AI hard.",
-      "originalBody": "This is also what makes building with AI hard. You need to  make sure the agent is also aligned with your continually evolving thinking, or you will end up with a product with a bunch of conflicting ideas in it.\n\n(though this is also what made building products with a team hard)",
-      "translatedTitle": "这也是人工智能开发面临挑战的原因之一。",
-      "translatedBody": "这也是人工智能开发难点所在。你需要确保智能体与你不断演进的思维保持一致，否则最终的产品会充斥着各种相互矛盾的想法。\n\n（当然，这也正是团队协作开发产品难点所在。）",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/trq212/status/2127804890743193701",
-      "publishedAt": "2026-12-01T16:39:53.000Z",
-      "score": 81.24,
-      "engagement": {
-        "likes": 351,
-        "retweets": 12,
-        "replies": 17
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2127922763222622336",
+      "id": "2128295393352200618",
       "type": "tweet",
       "builder": "Garry Tan",
-      "title": "我在 2022 年创造了“小科技”这个词，而现在它比以往任何时候都更加重要……",
-      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：I coined the term Little Tech in 2022 and it's more important now than ever that we keep innovation and new startups…",
+      "title": "是的，Codex 或其他任何代码框架……",
+      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several generation…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "I coined the term Little Tech in 2022 and it's more important now than ever that we…",
-      "originalBody": "I coined the term Little Tech in 2022 and it's more important now than ever that we keep innovation and new startups *possible* \n\nHow? Fair access to: \nfrontier models\napp stores\nad networks\nsearch engines\nagent recommendations https://t.co/h4CW3zdewo",
-      "translatedTitle": "我在 2022 年创造了“小科技”这个词，而现在它比以往任何时候都更加重要……",
-      "translatedBody": "我在 2022 年创造了“小科技”（Little Tech）这个词，而现在，保持创新和新创企业*成为可能*比以往任何时候都更加重要。\n\n如何做到？公平地获取以下资源：\n\n前沿模式\n\n应用商店\n\n广告网络\n搜索引擎\n代理商推荐 https://t.co/h4CW3zdewo",
+      "originalTitle": "Yes, Codex or whatever code harness...",
+      "originalBody": "Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several generations farther along https://t.co/CX1jXim4jE",
+      "translatedTitle": "是的，Codex 或其他任何代码框架……",
+      "translatedBody": "是的，Codex 或其他任何代码框架……但目前市面上还没有公开的、技术领先好几代的前沿模型 https://t.co/CX1jXim4jE",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/garrytan/status/2127922763222622336",
-      "publishedAt": "2026-12-02T00:28:16.000Z",
-      "score": 79.13,
+      "sourceUrl": "https://x.com/garrytan/status/2128295393352200618",
+      "publishedAt": "2026-12-03T01:08:58.000Z",
+      "score": 73.22,
       "engagement": {
-        "likes": 81,
-        "retweets": 12,
-        "replies": 19
+        "likes": 50,
+        "retweets": 0,
+        "replies": 17
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -244,9 +244,9 @@
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-02T06:39:27.833Z",
-    "totalCandidates": 32,
-    "textQualifiedCandidates": 16,
+    "upstreamGeneratedAt": "2026-12-03T06:41:17.053Z",
+    "totalCandidates": 26,
+    "textQualifiedCandidates": 15,
     "selectedTweets": 8
   }
 }
