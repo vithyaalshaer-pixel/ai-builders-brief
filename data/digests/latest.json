@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-04",
-  "generatedAt": "2026-12-04T00:31:49.242Z",
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T06:53:32.884Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-04",
-  "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 26 条候选动态里，筛出 15 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-05",
+  "summary": "今天最值得看的是 Swyx 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 25 条候选动态里，筛出 12 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -23,55 +23,166 @@
   ],
   "tweetHighlights": [
     {
-      "id": "2128193805446746423",
+      "id": "2128964891298144590",
       "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "🆒 我们在 Vercel MCP 中发布了 AI Gateway MCP 工具（例如：𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊�…",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 and 𝚐𝚎𝚗𝚎𝚛\ud835…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊\ud835…",
-      "originalBody": "🆒 We shipped AI Gateway MCP tools in Vercel MCP (e.g.: 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 and 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗).\n\nFor example, if your coding agent is connected to our MCP to read traces and logs, it can now also generate images.\n\nImagine how powerful this gets once MCP Events are widely deployed, getting callbacks on image/video generation, scheduling batch AI inference… 🤩",
-      "translatedTitle": "🆒 我们在 Vercel MCP 中发布了 AI Gateway MCP 工具（例如：𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊�…",
-      "translatedBody": "🆒 我们在 Vercel MCP 中发布了 AI Gateway MCP 工具（例如：𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚝𝚎𝚡𝚝 和 𝚐𝚎𝚗𝚎𝚛𝚊𝚝𝚎_𝚊𝚒_𝚐𝚊𝚝𝚎𝚠𝚊𝚢_𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗）。\n\n例如，如果您的编码代理已连接到我们的 MCP 以读取跟踪和日志，它现在还可以生成图像。\n\n想象一下，一旦 MCP 事件得到广泛部署，它将会多么强大：在图像/视频生成时收到回调，安排批量 AI 推理……🤩",
+      "builder": "Swyx",
+      "title": "根据@l…的说法，前沿部署工程是增长最快的技术就业领域。",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models / Product Ships：Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to lau…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models、Product Ships。",
+      "originalTitle": "Forward Deployed Engineering is the fastest growing tech job sector according to @l…",
+      "originalBody": "Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to launch our new FDE @latentspacepod!\n\nThis is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman & Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable. \n\nstay a while and listen! and subscribe ofc",
+      "translatedTitle": "根据@l…的说法，前沿部署工程是增长最快的技术就业领域。",
+      "translatedBody": "据 @lennysan 称，前沿部署工程 (FDE) 是增长最快的科技行业领域——我们非常激动地推出全新的 FDE 播客 @latentspacepod！\n\n这是 @OdeDevs 与 Anthropic 合作推出的首个播客节目——完整讲述了他们从创立到从一支约 100 人的团队为一家服务型企业筹集 15 亿美元资金（投资方包括蚂蚁集团、黑石集团、Hellman & Friedman、高盛等）的完整故事——并解释了为什么高质量的 FDE 既如此艰难又如此宝贵。\n\n欢迎收听！当然，别忘了订阅哦！",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2128193805446746423",
-      "publishedAt": "2026-12-02T18:25:17.000Z",
-      "score": 203.67,
+      "sourceUrl": "https://x.com/swyx/status/2128964891298144590",
+      "publishedAt": "2026-12-04T21:29:18.000Z",
+      "score": 191,
       "engagement": {
-        "likes": 166,
-        "retweets": 6,
-        "replies": 44
+        "likes": 59,
+        "retweets": 8,
+        "replies": 55
       },
       "matchedFocusAreas": [
-        "Coding Agents",
         "Foundation Models",
         "Product Ships"
       ],
       "sourceType": "x"
     },
     {
-      "id": "2128148913991397700",
+      "id": "2129092696388354389",
       "type": "tweet",
-      "builder": "Claude",
-      "title": "带您走进悉尼的@garvaninstitute，看看科学家们是如何与克劳德·加文博士合作的……",
-      "summary": "Claude 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：A look inside Sydney’s @garvaninstitute, where scientists are working with Claude to understand what causes disease a…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "A look inside Sydney’s @garvaninstitute, where scientists are working with Claude t…",
-      "originalBody": "A look inside Sydney’s @garvaninstitute, where scientists are working with Claude to understand what causes disease and develop new medicines. https://t.co/ppSuzR7DvZ",
-      "translatedTitle": "带您走进悉尼的@garvaninstitute，看看科学家们是如何与克劳德·加文博士合作的……",
-      "translatedBody": "带您走进悉尼的加尔文研究所 (@garvaninstitute)，科学家们正与克劳德合作，研究疾病的成因并开发新药。https://t.co/ppSuzR7DvZ",
+      "builder": "Aaron Levie",
+      "title": "这种情况越来越普遍。",
+      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：This is increasingly true. Companies that are primarily focused on knowledge work - software, IT, consulting, design,…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "This is increasingly true.",
+      "originalBody": "This is increasingly true. Companies that are primarily focused on knowledge work - software, IT, consulting, design, trading, and so on - that get started today easily have a major leg up on any traditional enterprise in their space.\n\nThe way you drive workflows when agents are executing in most of the work, how you manage information so agents and people can easily work together, and even how you think about outputs and goals changes dramatically when you design a company with agents as the central driver of productivity. \n\nThis today lets 10 person companies increasingly act like 100 person companies. And 1,000 person companies eventually will operate with the output of 10,000 person companies. And so on.\n\nAs a result, this will change the competitive dynamics in many industries. Lots of industries will have new startups that start their companies from scratch this way, and deliver for more customers, higher quality, or at lower prices. But also you’ll see adjacent players enter new categories as a result of AI allowing companies to increase their ambitions and get into spaces next to them.\n\nGoing to be a very dynamic period in the coming years, but companies if they choose can totally get ahead of this. This is the work ahead for most organizations.",
+      "translatedTitle": "这种情况越来越普遍。",
+      "translatedBody": "这一点越来越明显。那些主要专注于知识型工作的公司——例如软件、IT、咨询、设计、贸易等等——如果今天起步，就能比同领域的任何传统企业都拥有巨大的优势。\n\n当大部分工作都由智能体执行时，工作流程的驱动方式、信息管理方式（以便智能体和员工能够轻松协作），甚至对产出和目标的思考方式都会发生翻天覆地的变化。当你以智能体作为生产力核心驱动力来设计公司时，这些变化将带来巨大的改变。\n\n如今，这使得10人规模的公司能够像100人规模的公司一样运作。而1000人规模的公司最终将拥有10000人规模公司的产出。以此类推。\n\n因此，这将改变许多行业的竞争格局。许多行业将涌现出许多从零开始的初创公司，它们能够以更低的价格为更多客户提供更高质量的产品和服务。同时，由于人工智能的出现，一些相邻领域的企业也将进入新的市场，人工智能使这些公司能够拓展业务范围，进入与其业务相邻的领域。\n\n未来几年将是一个充满变数的时期，但企业如果愿意，完全可以提前做好准备。这是大多数组织未来需要完成的工作。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/claudeai/status/2128148913991397700",
-      "publishedAt": "2026-12-02T15:26:54.000Z",
-      "score": 169.46,
+      "sourceUrl": "https://x.com/levie/status/2129092696388354389",
+      "publishedAt": "2026-12-05T05:57:10.000Z",
+      "score": 95.53,
       "engagement": {
-        "likes": 4191,
-        "retweets": 274,
-        "replies": 217
+        "likes": 47,
+        "retweets": 5,
+        "replies": 11
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128932460205388143",
+      "type": "tweet",
+      "builder": "Dan Shipper",
+      "title": "如果你每次推出新模型都要手动重写提示语，不妨试试 DSPy……",
+      "summary": "Dan Shipper 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：if you're rewriting your prompts by hand every time a new model comes out, try DSPy you give it examples and a way to…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
+      "originalTitle": "if you're rewriting your prompts by hand every time a new model comes out, try DSPy…",
+      "originalBody": "if you're rewriting your prompts by hand every time a new model comes out, try DSPy\n\nyou give it examples and a way to score the results and it writes the prompts for you\n\n@hammer_mt who runs evals at @every wrote the ultimate guide:\nhttps://t.co/JBIM53mxyN",
+      "translatedTitle": "如果你每次推出新模型都要手动重写提示语，不妨试试 DSPy……",
+      "translatedBody": "如果你每次新模型发布都要手动重写题目，不妨试试 DSPy\n\n你只需提供示例和评分方法，它就能自动生成题目。\n\n@hammer_mt 在 @every 负责评估工作，他撰写了这篇终极指南：\n\nhttps://t.co/JBIM53mxyN",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/danshipper/status/2128932460205388143",
+      "publishedAt": "2026-12-04T19:20:26.000Z",
+      "score": 90.21,
+      "engagement": {
+        "likes": 153,
+        "retweets": 11,
+        "replies": 20
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128939130004570338",
+      "type": "tweet",
+      "builder": "Zara Zhang",
+      "title": "下周六我将在旧金山举办一场快闪咖啡馆活动！",
+      "summary": "Zara Zhang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：I'm hosting a pop-up cafe in SF next sat! This is for people who want their digital stuff to look good but aren't pro…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "I'm hosting a pop-up cafe in SF next sat!",
+      "originalBody": "I'm hosting a pop-up cafe in SF next sat! This is for people who want their digital stuff to look good but aren't pro designers. Come give a makeover using a product I've been working on.\n\nNo design skills required! We will provide the pastries, the coffee, and the vibes 🥐 Drop in any time from 10am to 1:30pm\n\nRSVP: https://t.co/Hmlf9yMDEI",
+      "translatedTitle": "下周六我将在旧金山举办一场快闪咖啡馆活动！",
+      "translatedBody": "下周六我在旧金山举办快闪咖啡馆活动！专为那些想让自己的数码作品看起来更美观，但又不是专业设计师的朋友们准备。来体验一下我正在研发的产品，为你的作品来个大改造吧！\n\n无需任何设计技能！我们会提供糕点、咖啡和轻松愉悦的氛围🥐 上午10点至下午1点半，随时欢迎光临！\n\n请回复：https://t.co/Hmlf9yMDEI",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/zarazhangrui/status/2128939130004570338",
+      "publishedAt": "2026-12-04T19:46:57.000Z",
+      "score": 88.3,
+      "engagement": {
+        "likes": 97,
+        "retweets": 6,
+        "replies": 14
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128905274945872095",
+      "type": "tweet",
+      "builder": "Dan Shipper",
+      "title": "在一个任何人都能用 Vibe 代码快速搭建粗略版本的世界里，Basecamp 的未来会怎样？",
+      "summary": "Dan Shipper 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：What is the future of Basecamp in a world where anyone can vibe code a rough version over a weekend? I put that quest…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "What is the future of Basecamp in a world where anyone can vibe code a rough versio…",
+      "originalBody": "What is the future of Basecamp in a world where anyone can vibe code a rough version over a weekend?\n\nI put that question to Jason Fried (@jasonfried), cofounder and CEO of Basecamp. For 20+ years, Basecamp and his product methodology, Shape Up, have defined how great software gets built. Now agents are making code cheap, and projects that used to take his team six weeks can take six days. In the process, it’s upending both how his team builds products and the traditional SaaS playbook itself.\n\nIn this episode of the @Every Podcast we discuss:\n\n• How one of the OG SaaS companies went all in on AI. A year ago, his team wasn’t using AI to write code. Now they’re rebuilding HEY from scratch as six native apps at the same time in about 10 weeks, which would have taken a year plus before. People on the support team are submitting PRs for the first time ever.\n\n• Why the SaaSpocalypse is “too broad a term.” Price point matters: if you’re paying $79 a month for Basecamp, there’s a lot less incentive to build your own. And group software is a very different challenge, because making something for yourself is “a thousand times easier” than making something that 60 people rely on to run their business.\n\n• Why it’s harder than ever to start a software company. Jason thinks his career couldn’t happen today. If you already have momentum, customers and a reputation, you’re in good shape, but “it’s a lot harder to merge onto the highway these days.”\n\n• What Shape Up looks like with agents. Appetites are a lot smaller, but the discipline needs to stay. Otherwise you end up with “suburban sprawl” in your product, when Jason wants products that feel like “tight city packages.”\n\n• Moving from “what if” to “let’s find out.” Exploring is so cheap now that if someone at 37signals has an idea, they don’t write a pitch. Jason tells them to “just go make it. And then we can look at it together.”\n\n• Designing for two species. Agents in Basecamp are so fast and prolific that they drown out the humans in the activity view. In Jason’s words: “It’s almost like we’re just two species working together now in the same space, and one just runs faster than the other.”\n\nThis is a must-watch for anyone building software right now, and for anyone wondering whether SaaS is really over. Watch below!\n\n00:00 Why Jason Fried changed his mind about AI\n05:41 How AI changed the way 37signals builds\n13:54 Designing products for humans and agents\n25:45 Building with AI—and knowing what to change\n37:30 Is the SaaSpocalypse real?\n45:42 Why group software is harder to replace\n52:04 What comes next for AI and work",
+      "translatedTitle": "在一个任何人都能用 Vibe 代码快速搭建粗略版本的世界里，Basecamp 的未来会怎样？",
+      "translatedBody": "在如今任何人都能利用周末时间快速编写出粗略版本的世界里，Basecamp 的未来会是怎样的？\n\n我向 Basecamp 的联合创始人兼 CEO Jason Fried (@jasonfried) 提出了这个问题。20 多年来，Basecamp 及其产品方法论 Shape Up 定义了优秀软件的构建方式。如今，人工智能让代码编写变得廉价，过去需要六周才能完成的项目，现在只需六天就能完成。这不仅颠覆了他团队的产品开发方式，也颠覆了传统的 SaaS 模式。\n\n在本期 @Every Podcast 节目中，我们将讨论：\n\n• 一家早期 SaaS 公司如何全力投入人工智能。一年前，他的团队还没有使用人工智能编写代码。现在，他们正在用大约 10 周的时间，同时从零开始重建 HEY，将其打造为六个原生应用，而这在以前需要一年多的时间。支持团队的成员也首次提交了 PR（Pull Request，拉取请求）。\n\n• 为什么“SaaS 末日”这个词“过于宽泛”。价格很重要：如果你每月要花 79 美元使用 Basecamp，那么自己开发软件的动力就小了很多。而团队软件的挑战则截然不同，因为为自己开发软件比开发一款供 60 人运营业务的工具“容易一千倍”。\n\n• 为什么现在创办软件公司比以往任何时候都更难？Jason 认为，如果放在今天，他的事业就无法实现了。如果你已经拥有了一定的势头、客户和声誉，那你就处于有利地位，但“如今想要并入主流市场要难得多”。\n\n• Shape Up 与经纪人合作的模式。经纪人的需求量大大减少，但自律性仍然至关重要。否则，你的产品最终会像“郊区蔓延”一样，而 Jason 希望的是像“紧凑的城市套餐”一样的产品。\n\n• 从“如果……会怎样”到“让我们来探索”。如今探索的成本如此之低，以至于如果 37signals 的某位员工有了想法，他们甚至不需要撰写提案。 Jason 告诉他们“放手去做吧。然后我们再一起看看。”\n\n• 为两种物种设计。Basecamp 中的智能体速度极快、活动量巨大，以至于在活动视图中淹没了人类。用 Jason 的话说：“这就像我们现在是两个物种在同一个空间里一起工作，其中一个比另一个跑得更快。”\n\n对于任何正在开发软件的人，以及任何想知道 SaaS 是否真的已经过时的人来说，这都是必看的。请观看下方视频！\n\n00:00 Jason Fried 为什么改变了他对 AI 的看法\n\n05:41 AI 如何改变了 37signals 的构建方式\n\n13:54 为人类和智能体设计产品\n\n25:45 使用 AI 构建——以及知道需要改变什么\n\n37:30 SaaS 末日真的存在吗？\n\n45:42 为什么群组软件更难被取代\n\n52:04 AI 和工作的未来走向",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/danshipper/status/2128905274945872095",
+      "publishedAt": "2026-12-04T17:32:25.000Z",
+      "score": 87.85,
+      "engagement": {
+        "likes": 116,
+        "retweets": 10,
+        "replies": 32
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2128937977393095009",
+      "type": "tweet",
+      "builder": "Google Labs",
+      "title": "在开发 Genie 4 的过程中，我们与 Anand Gandhi (@…) 等电影制作人和艺术家合作。",
+      "summary": "Google Labs 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：While building Genie 4, we partnered with filmmakers & artists like Anand Gandhi (@Memewala) and Will (@BLVCKLIGHTai)…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "While building Genie 4, we partnered with filmmakers & artists like Anand Gandhi (@…",
+      "originalBody": "While building Genie 4, we partnered with filmmakers & artists like Anand Gandhi (@Memewala) and Will (@BLVCKLIGHTai) to push Project Genie on real creative ideas and build a tool that works the way storytellers think.\n\nSee behind-the-scenes here: https://t.co/ARf0adjQvI",
+      "translatedTitle": "在开发 Genie 4 的过程中，我们与 Anand Gandhi (@…) 等电影制作人和艺术家合作。",
+      "translatedBody": "在开发 Genie 4 的过程中，我们与 Anand Gandhi (@Memewala) 和 Will (@BLVCKLIGHTai) 等电影制作人和艺术家合作，将 Project Genie 的创意理念融入实际工作，打造出一款真正符合故事讲述者思维方式的工具。\n\n点击此处查看幕后花絮：https://t.co/ARf0adjQvI",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/GoogleLabs/status/2128937977393095009",
+      "publishedAt": "2026-12-04T19:42:22.000Z",
+      "score": 68.07,
+      "engagement": {
+        "likes": 245,
+        "retweets": 19,
+        "replies": 32
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -79,174 +190,64 @@
       "sourceType": "x"
     },
     {
-      "id": "2128184275874746566",
-      "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "我们正在 @nextjs 中推出实验性的原生（Go）路由支持，以简化转换……",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and p…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
-      "originalTitle": "We’re shipping experimental native (Go) routes support in @nextjs to ease the trans…",
-      "originalBody": "We’re shipping experimental native (Go) routes support in @nextjs to ease the transition into a more performant and predictable world. And the compiler is now much faster! https://t.co/03pDGFRIuQ",
-      "translatedTitle": "我们正在 @nextjs 中推出实验性的原生（Go）路由支持，以简化转换……",
-      "translatedBody": "我们正在 @nextjs 中推出实验性的原生（Go）路由支持，以简化向更高性能、更可预测的环境的过渡。编译器现在也快了很多！https://t.co/03pDGFRIuQ",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2128184275874746566",
-      "publishedAt": "2026-12-02T17:47:25.000Z",
-      "score": 159.16,
-      "engagement": {
-        "likes": 575,
-        "retweets": 16,
-        "replies": 63
-      },
-      "matchedFocusAreas": [
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2128229982975689048",
-      "type": "tweet",
-      "builder": "Josh Woodward",
-      "title": "Gemini 新增功能：您现在可以免费向 184 个国家/地区的 Gemini 发送任务！",
-      "summary": "Josh Woodward 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：New in Gemini: You can now give tasks to Gemini in 184 more countries for free! With the new Gemini models, we've bee…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free!",
-      "originalBody": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free! \n\nWith the new Gemini models, we've been able to go from 6 to 184 countries/territories in the last 15 days.\n\nMost people still treat AI like a Q&A machine. Over the last couple of weeks, lots of people on @geminiapp have started learning a new habit. You can hand off tasks to Gemini, and it works as your personal assistant to save you time and money in the background.",
-      "translatedTitle": "Gemini 新增功能：您现在可以免费向 184 个国家/地区的 Gemini 发送任务！",
-      "translatedBody": "Gemini 新功能：现在您可以在 184 个国家/地区免费使用 Gemini 完成任务！\n\n借助全新的 Gemini 版本，我们在过去 15 天内已将服务覆盖范围从 6 个国家/地区扩展至 184 个国家/地区。\n\n大多数人仍然将人工智能视为问答工具。但在过去几周，@geminiapp 上的许多用户开始养成新的习惯。您可以将任务委托给 Gemini，它会像您的私人助理一样在后台为您节省时间和金钱。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/joshwoodward/status/2128229982975689048",
-      "publishedAt": "2026-12-02T20:49:03.000Z",
-      "score": 158.68,
-      "engagement": {
-        "likes": 482,
-        "retweets": 31,
-        "replies": 64
-      },
-      "matchedFocusAreas": [
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2128280613883162826",
-      "type": "tweet",
-      "builder": "Claude",
-      "title": "Claude现已可通过AWS AI Factory在已批准的地区部署到本地……",
-      "summary": "Claude 的最新观点聚焦在可执行的一线经验：Claude is now available on premises through AWS AI Factories in approved geographies. Organizations can run Claude in…",
-      "whyItMatters": "Claude 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "Claude is now available on premises through AWS AI Factories in approved geographie…",
-      "originalBody": "Claude is now available on premises through AWS AI Factories in approved geographies.\n\nOrganizations can run Claude in their own data centers, so prompts and outputs stay in their data centers. AWS builds and runs the infrastructure. https://t.co/kIU2FmeAFt",
-      "translatedTitle": "Claude现已可通过AWS AI Factory在已批准的地区部署到本地……",
-      "translatedBody": "Claude 现已可通过 AWS AI Factory 在已批准的地区部署在企业内部。\n\n企业可以在自己的数据中心运行 Claude，因此提示和输出都保留在数据中心内。AWS 负责构建和运行基础设施。https://t.co/kIU2FmeAFt",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/claudeai/status/2128280613883162826",
-      "publishedAt": "2026-12-03T00:10:14.000Z",
-      "score": 145.56,
-      "engagement": {
-        "likes": 5000,
-        "retweets": 458,
-        "replies": 233
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2128176755274113260",
-      "type": "tweet",
-      "builder": "Dan Shipper",
-      "title": "Andrew Ambrosino (@ajambrosino) 参与了 Codex 应用的开发，他是第一个……",
-      "summary": "Dan Shipper 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to admit it has too much stuff in it.…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to a…",
-      "originalBody": "Andrew Ambrosino (@ajambrosino) helped build the Codex app, and he’s the first to admit it has too much stuff in it.\n\nThat’s partly the cost of how @OpenAI builds: it ships the minute clicks internally, and because the next model can make a polished feature obsolete, Andrew says you have to hold everything loosely. Now, he says, they’re “teetering on the edge of needing to delete some stuff.”\nAndrew and I talked at Thesis: 2027, @every's conference on what great human work looks like after automation. Here’s what we covered:\n\n• Why certain features are a crutch. Features like plan mode and goal mode exist  to address a gap that a model struggles to cover on its own. But newer models don't need the help. Andrew says one of the hardest parts of the job is building for the  40 million people use Codex and ChatGPT Work, knowing the next model might make the  form factor outdated.\n\n• Why Dot is skeuomorphic on purpose. Like the leather-and-paper Notes app on the 2007 iPhone, an agent that acts like a coworker makes something new feel familiar. Instead of an empty box that waits for you to know what to ask, it comes to you with suggestions. (Mine reads meeting transcripts and flags the 50/50 decisions I should weigh in on.)\n\n• Getting back to fast. Because of OpenAI’s bottom-up culture, no single person approves every feature, so Andrew sometimes opens the app in production and finds a tab he's never seen. Now he wants to get the app back to being simple and fast, with  every click under 100 milliseconds and the toggles out of the way.\n\nThis is a must-listen for anyone building products on models that change every three months.\n\nListen to the full conversation on The Every Podcast!\n\n00:00 Introduction\n02:00 Why the next model can make today's product decisions obsolete\n04:06 Why OpenAI shipped Dot inside ChatGPT instead of as a standalone app\n08:05 Why agents that act like coworkers are easier to use \n10:30 How the Codex team uses a Dot to run desktop app releases\n13:47 What happens to third-party agents if everyone uses Dot\n15:29 Reducing app clutter and getting back to a fast, simple product \n17:34 The trade-offs of OpenAI's bottoms-up culture\n21:39 Why Andrew still spends time listening to users on X\n24:16 How to keep your workflows from breaking every time a new model drops https://t.co/0hbUeVNwl6",
-      "translatedTitle": "Andrew Ambrosino (@ajambrosino) 参与了 Codex 应用的开发，他是第一个……",
-      "translatedBody": "Andrew Ambrosino (@ajambrosino) 参与了 Codex 应用的开发，他坦言这款应用的功能过于繁杂。\n\n这部分原因在于 @OpenAI 的开发模式：它会在内部用户点击的瞬间发布，而由于下一代模型可能会让精心打造的功能过时，Andrew 表示，他们必须对所有功能都保持一定的灵活性。现在，他说，他们“正处于不得不删除一些功能的边缘”。\n\n我和 Andrew 在 @every 举办的 Thesis: 2027 大会上探讨了自动化之后人类的伟大工作会是什么样子。以下是我们讨论的内容：\n\n• 为什么某些功能是拐杖。像计划模式和目标模式这样的功能是为了弥补模型自身难以覆盖的空白而存在的。但新模型并不需要这些帮助。Andrew 表示，这项工作最难的部分之一是为使用 Codex 和 ChatGPT Work 的 4000 万用户构建应用，因为我们知道下一代模型可能会让现有功能过时。\n\n• Dot 为何刻意采用拟物化设计？就像 2007 年 iPhone 上那款皮革质感的纸质备忘录应用一样，一个像同事一样的智能助手能让新事物显得亲切熟悉。它不会像一个空盒子那样等着你问问题，而是会主动提供建议。（我的 Dot 会阅读会议记录，并标记出那些需要我参与的五五开决策。）\n\n• 回归极致速度。由于 OpenAI 的自下而上的文化，并非每个功能都由一个人审批，所以 Andrew 有时会在生产环境中打开应用，发现一些他从未见过的标签页。现在，他希望让应用回归简洁快速的本质，每次点击的响应时间都控制在 100 毫秒以内，并且移除所有繁琐的切换按钮。\n\n对于任何基于每三个月更新一次的模型来构建产品的人来说，这期节目都值得一听。\n\n在 The Every Podcast 上收听完整对话！\n\n00:00 引言\n\n02:00 为什么下一代模型会让今天的产品决策过时\n\n04:06 为什么 OpenAI 将 Dot 集成到 ChatGPT 中，而不是作为独立应用发布\n\n08:05 为什么像同事一样工作的智能体更容易使用\n\n10:30 Codex 团队如何使用 Dot 来运行桌面应用版本发布\n\n13:47 如果大家都使用 Dot，第三方智能体会怎样？\n\n15:29 减少应用冗余，回归快速简洁的产品\n\n17:34 OpenAI 自下而上文化的权衡取舍\n\n21:39 为什么 Andrew 仍然花时间倾听 X 上的用户反馈\n\n24:16 如何避免每次新模型发布都导致工作流程中断 https://t.co/0hbUeVNwl6",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/danshipper/status/2128176755274113260",
-      "publishedAt": "2026-12-02T17:17:32.000Z",
-      "score": 103.71,
-      "engagement": {
-        "likes": 169,
-        "retweets": 10,
-        "replies": 38
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Foundation Models",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2128294166715380114",
+      "id": "2128900569637208571",
       "type": "tweet",
       "builder": "Thariq",
-      "title": "这似乎是个好主意。",
-      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than publi…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "this seems like a good idea.",
-      "originalBody": "this seems like a good idea. beyond the RSI pacing benefits, having internal models that are more powerful than public ones has always felt against the spirit of fairness and abundance\n\nthough there are still tricky questions to work out with pricing and classifiers https://t.co/S6vJDApjbW",
-      "translatedTitle": "这似乎是个好主意。",
-      "translatedBody": "这似乎是个好主意。除了RSI训练节奏的优势之外，拥有比公共模型更强大的内部模型，一直以来都让人感觉违背了公平和普惠的精神。\n\n尽管在定价和分类方面仍然存在一些棘手的问题需要解决。https://t.co/S6vJDApjbW",
+      "title": "我和swyx讨论了为什么那么多优秀的预训练和RL领队曾经都是公会成员……",
+      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：swyx and I talk about why so many cracked pretraining and RL leads used to be guild leaders and games as proxies for…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
+      "originalTitle": "swyx and I talk about why so many cracked pretraining and RL leads used to be guild…",
+      "originalBody": "swyx and I talk about why so many cracked pretraining and RL leads used to be guild leaders and games as proxies for achievement https://t.co/2QiFMC0JsC",
+      "translatedTitle": "我和swyx讨论了为什么那么多优秀的预训练和RL领队曾经都是公会成员……",
+      "translatedBody": "我和swyx讨论了为什么那么多破解版预训练和RL（现实生活）的领导者曾经是公会会长，以及为什么游戏被用作成就的替代品 https://t.co/2QiFMC0JsC",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/trq212/status/2128294166715380114",
-      "publishedAt": "2026-12-03T01:04:05.000Z",
-      "score": 85.99,
+      "sourceUrl": "https://x.com/trq212/status/2128900569637208571",
+      "publishedAt": "2026-12-04T17:13:43.000Z",
+      "score": 67.1,
       "engagement": {
-        "likes": 785,
-        "retweets": 23,
-        "replies": 45
+        "likes": 376,
+        "retweets": 13,
+        "replies": 27
       },
       "matchedFocusAreas": [
-        "Coding Agents",
         "Foundation Models"
       ],
       "sourceType": "x"
     },
     {
-      "id": "2128295393352200618",
+      "id": "2128900038587998660",
       "type": "tweet",
-      "builder": "Garry Tan",
-      "title": "是的，Codex 或其他任何代码框架……",
-      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several generation…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "Yes, Codex or whatever code harness...",
-      "originalBody": "Yes, Codex or whatever code harness... but with frontier models unavailable to the public that are several generations farther along https://t.co/CX1jXim4jE",
-      "translatedTitle": "是的，Codex 或其他任何代码框架……",
-      "translatedBody": "是的，Codex 或其他任何代码框架……但目前市面上还没有公开的、技术领先好几代的前沿模型 https://t.co/CX1jXim4jE",
+      "builder": "Peter Yang",
+      "title": "也许我是个老古董，但我真的不明白为什么日常使用云线程会这么火……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Maybe I'm a dinosaur, but I don't get the hype around cloud threads for everyday knowledge work. 1. They can't use my…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Maybe I'm a dinosaur, but I don't get the hype around cloud threads for everyday kn…",
+      "originalBody": "Maybe I'm a dinosaur, but I don't get the hype around cloud threads for everyday knowledge work.\n\n1. They can't use my main browser or computer, so they struggle to work with any site I need to stay signed in to. Yes, I can sign in on a VM, but it logs me out too often.\n\n2. For video editing and content work, I don't want to upload multiple GB to the cloud just to make edits.\n\nI get how cloud threads are great for coding though. \n\nAm I missing something?",
+      "translatedTitle": "也许我是个老古董，但我真的不明白为什么日常使用云线程会这么火……",
+      "translatedBody": "也许我有点老派，但我实在不明白为什么大家对云线程在日常知识工作中如此推崇。\n\n1. 他们无法使用我的主浏览器或电脑，所以很难访问我需要保持登录状态的网站。没错，我可以在虚拟机上登录，但那样会频繁地把我登出。\n\n2. 对于视频剪辑和内容创作，我不想为了剪辑而上传好几个GB的文件到云端。\n\n不过，我明白云线程在编程方面的优势。\n\n是不是我忽略了什么？",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/garrytan/status/2128295393352200618",
-      "publishedAt": "2026-12-03T01:08:58.000Z",
-      "score": 73.22,
+      "sourceUrl": "https://x.com/petergyang/status/2128900038587998660",
+      "publishedAt": "2026-12-04T17:11:36.000Z",
+      "score": 66.29,
       "engagement": {
-        "likes": 50,
-        "retweets": 0,
-        "replies": 17
+        "likes": 206,
+        "retweets": 3,
+        "replies": 113
       },
       "matchedFocusAreas": [
-        "Coding Agents",
-        "Foundation Models"
+        "Coding Agents"
       ],
       "sourceType": "x"
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-03T06:41:17.053Z",
-    "totalCandidates": 26,
-    "textQualifiedCandidates": 15,
+    "upstreamGeneratedAt": "2026-12-05T06:27:45.077Z",
+    "totalCandidates": 25,
+    "textQualifiedCandidates": 12,
     "selectedTweets": 8
   }
 }
