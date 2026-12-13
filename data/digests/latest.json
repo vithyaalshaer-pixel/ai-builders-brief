@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-12",
-  "generatedAt": "2026-12-12T14:13:04.028Z",
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T12:34:16.337Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-12",
-  "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 38 条候选动态里，筛出 20 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-13",
+  "summary": "今天最值得看的是 Sam Altman 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 28 条候选动态里，筛出 13 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -23,79 +23,78 @@
   ],
   "tweetHighlights": [
     {
-      "id": "2131440812827525386",
+      "id": "2131870791688175710",
       "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "Vercel的航运速度确实令人惊叹。",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "The shipping acceleration at Vercel is genuinely astonishing.",
-      "originalBody": "The shipping acceleration at Vercel is genuinely astonishing. And the more we use Vercel to build Vercel, the faster we get. Remember when people questioned whether AI for coding was was worth it? 😁 Pepperidge farm remembers…",
-      "translatedTitle": "Vercel的航运速度确实令人惊叹。",
-      "translatedBody": "Vercel 的交付速度真的令人惊叹。而且我们越是用 Vercel 来构建 Vercel，速度就越快。还记得当初人们质疑人工智能编程是否值得吗？😁 Pepperidge Farm 可记得……",
+      "builder": "Sam Altman",
+      "title": "6.3 Astra 可以创建复杂的软件系统，发现新的数学，自动化大型计算……",
+      "summary": "Sam Altman 的最新观点聚焦在可执行的一线经验：6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots,…",
+      "whyItMatters": "Sam Altman 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "6.3 Astra can create complex software systems, discover new math, automate big chun…",
+      "originalBody": "6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and\n\nit can even order you a lobster salad",
+      "translatedTitle": "6.3 Astra 可以创建复杂的软件系统，发现新的数学，自动化大型计算……",
+      "translatedBody": "6.3 Astra 可以创建复杂的软件系统，发现新的数学原理，自动化处理大量枯燥乏味的工作，控制机器人，\n\n而且它甚至可以帮你点一份龙虾沙拉。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2131440812827525386",
-      "publishedAt": "2026-12-11T17:27:44.000Z",
-      "score": 186.49,
+      "sourceUrl": "https://x.com/sama/status/2131870791688175710",
+      "publishedAt": "2026-12-12T21:56:19.000Z",
+      "score": 161.3,
       "engagement": {
-        "likes": 426,
-        "retweets": 10,
-        "replies": 95
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2131560563985756662",
-      "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "基于@nvidia 和 D… 的神经可变形优化器 (NeDO) 制作了一个 Vercel 商店演示。",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验：Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & Dalian University. https://t.co/Fhp…",
-      "whyItMatters": "Guillermo Rauch 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & D…",
-      "originalBody": "Made a Vercel store demo based on Neural Deformable Optimizer (NeDO) by @nvidia & Dalian University.\n\nhttps://t.co/FhpF4YRGre\n\nAbsolutely incredible open research contribution by @AnkaHeChen. Not only did she \"solve\" (get it?!) cloth physics, it runs beautifully in the browser. https://t.co/cAQONFDYM6",
-      "translatedTitle": "基于@nvidia 和 D… 的神经可变形优化器 (NeDO) 制作了一个 Vercel 商店演示。",
-      "translatedBody": "基于英伟达和大连大学的神经可变形优化器 (NeDO)，我制作了一个 Vercel 商店演示。\n\nhttps://t.co/FhpF4YRGre\n\n@AnkaHeChen 的开源研究贡献令人惊叹。她不仅“解决”（明白我的意思吗？！）了布料物理问题，而且在浏览器中运行得非常流畅。https://t.co/cAQONFDYM6",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2131560563985756662",
-      "publishedAt": "2026-12-12T01:23:35.000Z",
-      "score": 143.35,
-      "engagement": {
-        "likes": 376,
-        "retweets": 20,
-        "replies": 42
+        "likes": 17777,
+        "retweets": 737,
+        "replies": 1355
       },
       "matchedFocusAreas": [],
       "sourceType": "x"
     },
     {
-      "id": "2131605029044044078",
+      "id": "2131796260906803644",
       "type": "tweet",
-      "builder": "Aaron Levie",
-      "title": "随着每个季度过去，你会发现自己删除了越来越多的东西……",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：As each quarter goes by, you find yourself removing more and more things that you built up to make agents even barely…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "As each quarter goes by, you find yourself removing more and more things that you b…",
-      "originalBody": "As each quarter goes by, you find yourself removing more and more things that you built up to make agents even barely effective, and simultaneously expanding the surrounding systems that agents can safely work with to do far more than before.\n\nTo do even the most basic tasks before, you had to bubble wrap the AI models a ton, and give highly precise workflows and rules for them to follow. Now all of that is in the way of having agents do their best work as models are substantially better at staying on track, thinking of better ways to handle a task than you could have described.\n\nThe work now of agent product management is spent heavily on figuring out how to safely support a growing set of skills that the agent can handle, enabling sandboxes, broader tool use, and then hill climbing on tasks with evals. It’s no longer about constraining the AI to a specific task so it can be successful, but instead safely enabling the AI to do much bigger work.\n\nWe’re not there yet, but the final end state may be just letting the model handle almost everything, and the work largely is about defining the domain, UX, and working on security, compute, data access, tools, and so on.",
-      "translatedTitle": "随着每个季度过去，你会发现自己删除了越来越多的东西……",
-      "translatedBody": "随着每个季度的过去，你会发现自己不得不移除越来越多为了让智能体勉强发挥作用而构建的东西，同时扩展智能体可以安全协作的周边系统，使其能够完成比以往更多的工作。\n\n以前，即使是最基本的任务，你也必须对人工智能模型进行大量的保护，并为它们提供极其精确的工作流程和规则。现在，所有这些都阻碍了智能体发挥其最佳性能，因为模型在保持方向方面已经显著提升，它们能够想到比你描述的更好的任务处理方法。\n\n如今，智能体产品管理的重心在于如何安全地支持智能体能够处理的日益增长的技能，包括启用沙箱、更广泛的工具使用，以及通过评估来逐步提升任务能力。这不再是将人工智能限制在特定任务上以确保其成功，而是安全地赋能人工智能完成更复杂的工作。\n\n我们还没有达到目标，但最终状态可能就是让模型处理几乎所有事情，而工作主要集中在定义领域、用户体验，以及处理安全、计算、数据访问、工具等方面。",
+      "builder": "Josh Woodward",
+      "title": "有趣的事实：一些热衷于点击/轻敲的玩家已经在墙上生成了 5 亿根香蕉……",
+      "summary": "Josh Woodward 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday! But not…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the ho…",
+      "originalBody": "Fun fact: some eager clickers/tappers out there have spawned 500M bananas on the home screen as of yesterday! But not sure I've seen anyone post a video (yet) of how to clean them all up! Have you found it? https://t.co/4eGcC4UeHq",
+      "translatedTitle": "有趣的事实：一些热衷于点击/轻敲的玩家已经在墙上生成了 5 亿根香蕉……",
+      "translatedBody": "有趣的是：一些热衷点击游戏的玩家昨天已经在主屏幕上生成了 5 亿根香蕉！但我好像还没看到有人发视频教大家怎么清理它们！你找到了吗？https://t.co/4eGcC4UeHq",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2131605029044044078",
-      "publishedAt": "2026-12-12T04:20:16.000Z",
-      "score": 115.55,
+      "sourceUrl": "https://x.com/joshwoodward/status/2131796260906803644",
+      "publishedAt": "2026-12-12T17:00:10.000Z",
+      "score": 159.5,
       "engagement": {
-        "likes": 93,
-        "retweets": 5,
-        "replies": 37
+        "likes": 258,
+        "retweets": 15,
+        "replies": 21
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2131805294619676965",
+      "type": "tweet",
+      "builder": "Aaron Levie",
+      "title": "这些模特肯定都疯了。",
+      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acc…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
+      "originalTitle": "The models are definitely getting insane.",
+      "originalBody": "The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. \n\nBecause we’ve spent the past few decades building digital tools for major areas of knowledge work, and because models can write code and use computers effectively now, agents are getting increasingly good at leveraging these same tools. And for any field where a tool doesn’t exist, we can generally expect them to come.\n\nAs a result, the leverage you’re seeing in software engineering will flow into gaming, film production, manufacturing, robotics, life sciences, finance, and many other fields that are heavily driven by how much information you can process or create to produce value. Crazy times.",
+      "translatedTitle": "这些模特肯定都疯了。",
+      "translatedBody": "这些模型的发展速度绝对令人惊叹。任何纯代码或与代码相关的领域都将因人工智能而获得巨大的加速。\n\n过去几十年，我们一直在为各个知识领域构建数字化工具，而如今模型能够编写代码并高效地使用计算机，因此智能体也越来越擅长利用这些工具。对于任何目前尚无相应工具的领域，我们通常都可以期待它们的出现。\n\n因此，你在软件工程领域看到的这种加速效应将会扩展到游戏、电影制作、制造业、机器人、生命科学、金融以及许多其他高度依赖信息处理或创造能力以创造价值的领域。真是个疯狂的时代。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/levie/status/2131805294619676965",
+      "publishedAt": "2026-12-12T17:36:03.000Z",
+      "score": 112.33,
+      "engagement": {
+        "likes": 370,
+        "retweets": 25,
+        "replies": 47
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -105,26 +104,82 @@
       "sourceType": "x"
     },
     {
-      "id": "2131487204321202420",
+      "id": "2131856665037418497",
       "type": "tweet",
-      "builder": "Aaron Levie",
-      "title": "GPT-6.3 Astra 在各个领域都实现了模型进步的又一次惊人飞跃。",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：GPT-6.3 Astra is another insane jump in model progress across a variety of domains. The biggest implication from Astr…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "GPT-6.3 Astra is another insane jump in model progress across a variety of domains.",
-      "originalBody": "GPT-6.3 Astra is another insane jump in model progress across a variety of domains. \n\nThe biggest implication from Astra (and the latest class of models) is that anything adjacent to coding is going to be in for a major step up in acceleration. \n\nWe tend to think of progress in code as just being related to software engineering tasks. But in reality, coding bleeds directly into a number of other domains like design, cyber, manufacturing, life sciences, architecture, and tons of other fields.\n\nAs agents can use computers, leverage any tool, or write code to solve any problem, they can bring automation to a wider variety of tasks.",
-      "translatedTitle": "GPT-6.3 Astra 在各个领域都实现了模型进步的又一次惊人飞跃。",
-      "translatedBody": "GPT-6.3 Astra 的出现，标志着模型在各个领域取得了又一次惊人的飞跃。\n\nAstra（以及最新一代的模型）带来的最大启示是，任何与编程相关的领域都将迎来速度的飞跃。\n\n我们往往认为代码的进步仅仅局限于软件工程任务。但实际上，编程直接渗透到许多其他领域，例如设计、网络安全、制造、生命科学、建筑等等。\n\n由于智能体可以使用计算机、利用任何工具或编写代码来解决任何问题，它们可以将自动化应用于更广泛的任务。",
+      "builder": "Peter Yang",
+      "title": "我让 GPT-6.3 Astra 和 Gemini 4 Neon 生成一篇关于人工智能影响的讽刺文章……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launc…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
+      "originalTitle": "I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI infl…",
+      "originalBody": "I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch.\n\nCan you guess which one is Neon and which one is Astra?\n\n📌 Watch my video to find out: https://t.co/GP7mmodBwX https://t.co/UKvR2NtBEJ https://t.co/hCOQOX0k2X",
+      "translatedTitle": "我让 GPT-6.3 Astra 和 Gemini 4 Neon 生成一篇关于人工智能影响的讽刺文章……",
+      "translatedBody": "我让 GPT-6.3 Astra 和 Gemini 4 Neon 生成一篇讽刺文章，内容是一位 AI 网红在为一款新车型的发布造势。\n\n你能猜出哪个是 Neon，哪个是 Astra 吗？\n\n📌 观看我的视频揭晓答案：https://t.co/GP7mmodBwX https://t.co/UKvR2NtBEJ https://t.co/hCOQOX0k2X",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2131487204321202420",
-      "publishedAt": "2026-12-11T20:32:05.000Z",
-      "score": 87.32,
+      "sourceUrl": "https://x.com/petergyang/status/2131856665037418497",
+      "publishedAt": "2026-12-12T21:00:11.000Z",
+      "score": 99.54,
       "engagement": {
-        "likes": 262,
-        "retweets": 19,
-        "replies": 55
+        "likes": 12,
+        "retweets": 0,
+        "replies": 6
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Foundation Models",
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2131944016975696273",
+      "type": "tweet",
+      "builder": "Thibault Sottiaux",
+      "title": "请 Astra 从帖子中挑选 10 件事进行编辑。",
+      "summary": "Thibault Sottiaux 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Asked Astra to pick 10 things from the thread and make an edit. \"Look through https://t.co/V4ec9oRSxo and find 10 imp…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Asked Astra to pick 10 things from the thread and make an edit.",
+      "originalBody": "Asked Astra to pick 10 things from the thread and make an edit.\n\n\"Look through https://t.co/V4ec9oRSxo and find 10 impressive and diverse examples and make a video with music to post back on x. Visual, but don't make the underlying examples about games or animation, people have seen a lot of it and understand it's super good at it already.\"",
+      "translatedTitle": "请 Astra 从帖子中挑选 10 件事进行编辑。",
+      "translatedBody": "请Astra从帖子中挑选10个例子并进行编辑。\n\n“浏览https://t.co/V4ec9oRSxo，找到10个令人印象深刻且风格各异的例子，并制作一个配乐视频发布到x上。视频内容要视觉化，但不要选择游戏或动画相关的例子，因为大家已经看过很多这类作品，也知道x在这方面已经非常出色了。”",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/thsottiaux/status/2131944016975696273",
+      "publishedAt": "2026-12-13T02:47:17.000Z",
+      "score": 79.26,
+      "engagement": {
+        "likes": 1579,
+        "retweets": 110,
+        "replies": 247
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2131862450823905352",
+      "type": "tweet",
+      "builder": "Garry Tan",
+      "title": "值得考虑。",
+      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：Something worth considering. The model itself is just the core engine of superintelligence. There is still magic in w…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
+      "originalTitle": "Something worth considering.",
+      "originalBody": "Something worth considering. The model itself is just the core engine of superintelligence. \n\nThere is still magic in wiring up the mechanisms around it https://t.co/QO6hRBU6v4",
+      "translatedTitle": "值得考虑。",
+      "translatedBody": "值得思考的是，模型本身只是超级智能的核心引擎。\n\n围绕它构建各种机制仍然充满奥妙。https://t.co/QO6hRBU6v4",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/garrytan/status/2131862450823905352",
+      "publishedAt": "2026-12-12T21:23:11.000Z",
+      "score": 73.73,
+      "engagement": {
+        "likes": 6,
+        "retweets": 0,
+        "replies": 7
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -133,107 +188,51 @@
       "sourceType": "x"
     },
     {
-      "id": "2131582821026369825",
+      "id": "2131982894872789205",
+      "type": "tweet",
+      "builder": "Thibault Sottiaux",
+      "title": "如果你害怕错过什么，并且觉得自己订阅错了服务，那就私信我，我会……",
+      "summary": "Thibault Sottiaux 的最新观点聚焦在可执行的一线经验：If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 10…",
+      "whyItMatters": "Thibault Sottiaux 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "If you have FOMO and feel that you are on the wrong subscription, then DM me and wi…",
+      "originalBody": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+      "translatedTitle": "如果你害怕错过什么，并且觉得自己订阅错了服务，那就私信我，我会……",
+      "translatedBody": "如果你害怕错过什么，并且觉得自己的订阅方案不合适，那就私信我，我会送你一个月免费的 Pro 100 会员资格，让你体验 GPT-6.3 Astra。\n\n我有 500 个兑换码可以送出。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/thsottiaux/status/2131982894872789205",
+      "publishedAt": "2026-12-13T05:21:47.000Z",
+      "score": 66.22,
+      "engagement": {
+        "likes": 6404,
+        "retweets": 365,
+        "replies": 4020
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2131891791440019772",
       "type": "tweet",
       "builder": "Peter Yang",
-      "title": "既然大家都说 Astra 6.3 是 AGI（通用人工智能），我就让它重现了以下四个场景……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS a…",
+      "title": "我花了 70 小时通关 GTA 6 后的评价：1.",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：My review of GTA 6 after beating the game in 70 hours: 1. Jason and Lucia's banter is the heart of the game. I played…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from…",
-      "originalBody": "Since everyone is saying how Astra 6.3 is AGI, I asked it to recreate 4 scenes from the GTA 6 trailer using threeJS and Blender. \n\nI pointed it to the video trailer itself, set it to extra high, and gave it 5 revision attempts.\n\nHere's a side by side collage. It's decent but I was expecting better.\n\nAny tips? Am I doing something wrong?",
-      "translatedTitle": "既然大家都说 Astra 6.3 是 AGI（通用人工智能），我就让它重现了以下四个场景……",
-      "translatedBody": "既然大家都说 Astra 6.3 是通用人工智能（AGI），我就让它用 threeJS 和 Blender 重现 GTA 6 预告片里的四个场景。\n\n我直接用预告片视频播放，把画质调到最高，给了它五次修改机会。\n\n这是对比图。效果还行，但我本来期待更好。\n\n有什么建议吗？我哪里做错了吗？",
+      "originalTitle": "My review of GTA 6 after beating the game in 70 hours: 1.",
+      "originalBody": "My review of GTA 6 after beating the game in 70 hours:\n\n1. Jason and Lucia's banter is the heart of the game. I played them together whenever I could. I love how the characters are motivated to start a new life beyond crime and how that forces you to choose where to spend your money (e.g., on family savings or new cars and guns).\n\n2. Planning a bank heist is always thrilling. I loved how some prep helped you rob the bank vaults easier (e.g., stashing a car in a nearby garage for a quick change) but I also love how crazy things can get when a robbery goes wrong. For example, I escaped a 4-star wanted level as Lucia by fleeing into the swamp and then almost got eaten by an alligator. Had to wait with almost 0 health for Jason to come save me.\n\n3. The best moments are the final missions of each chapter. A tip is to ask AI for a spoiler-free list of chapters so you can save right before them and replay them. My favorites are the end of chapter 1 for how surprising it is and the end of chapter 3 for the skill it takes to pull off the heist perfectly. These missions are more thrilling than 99% of blockbuster movies.\n\n4. The story isn't perfect. The main villains could've had more presence throughout instead of barely getting any screen time. Chapter 5 also semi-jumps the shark with new characters I couldn't care less about and outlandish missions. But the ending was poignant and even surprising, maybe because I got the best ending 🙂 Lucia's voice actress, Manni, deserves all the flowers.\n\n5. The music from Justice is incredible. The original songs are straight bangers and play at the right moments. I love Go Easy by Dua Lipa,  it's my go-to workout song now :)\n\n6. I have no self-control with games, so I only jump in for masterpieces like Baldur's Gate 3, Cyberpunk 2077, and now GTA 6. This and Cyberpunk's Phantom Liberty are the best story-driven open world games I've played. I have no regrets spending 70 hours and plan to finish the rest of the side missions.\n\n7. It's clear that every corner of this game was handcrafted because someone cared about every NPC line, random event, and little detail. I don't think any AI is capable of generating anything close to this without human guidance. I'm looking forward to more masterpieces from game devs who care about craft AND can wield the best AI tools to make their dreams a reality VS one-shot slop.\n\ntl;dr It's the best open world love story ever made, go play it.",
+      "translatedTitle": "我花了 70 小时通关 GTA 6 后的评价：1.",
+      "translatedBody": "玩了70个小时通关GTA 6后的感想：\n\n1. 杰森和露西亚的插科打诨是游戏的精髓。只要有机会，我都会让他们一起玩。我喜欢他们想要摆脱犯罪生涯，开始新生活的动力，以及这种动力如何迫使你选择如何支配你的钱（例如，存钱给家人还是买新车和枪）。\n\n2. 策划银行抢劫总是令人兴奋。我喜欢一些准备工作能让你更轻松地抢劫银行金库（例如，把车停在附近的车库以便快速换装），但我也喜欢抢劫失败后那种疯狂的场面。举个例子，我扮演露西亚，逃进沼泽逃脱了四星通缉，结果差点被鳄鱼吃掉。我几乎血量归零，只能等着杰森来救我。\n\n3. 每个章节的最终任务是最精彩的部分。一个小技巧是，你可以向AI询问一个不剧透的章节列表，这样你就可以在章节开始前存档，然后重玩。我最喜欢的是第一章结尾，因为它非常出人意料；还有第三章结尾，因为完美完成抢劫需要高超的技巧。这些任务比99%的大片都刺激。\n\n4. 故事并非完美。主要反派本可以贯穿始终，而不是几乎没有出场时间。第五章也有些跑题，出现了一些我完全不在乎的新角色和莫名其妙的任务。但结局令人感动，甚至有些出人意料，也许是因为我玩到了最好的结局吧🙂 露西亚的配音演员曼尼值得所有赞誉。\n\n5. 《正义》的音乐非常棒。原创歌曲首首都是劲爆金曲，而且在关键时刻响起。我超爱Dua Lipa的《Go Easy》，现在它成了我健身时的必备歌曲 :)\n\n6. 我玩游戏完全没有自制力，所以只玩像《博德之门3》、《赛博朋克2077》以及现在的《GTA 6》这样的大作。这款游戏和《赛博朋克2077：幻影自由》是我玩过的剧情驱动型开放世界游戏中最好的。我一点也不后悔花了70个小时，而且打算把剩下的支线任务都做完。\n\n7. 很明显，这款游戏的每个角落都是精心打造的，因为有人在意每一个NPC的台词、每一个随机事件以及每一个小细节。我认为任何人工智能都无法在没有人类指导的情况下生成如此精美的作品。我期待更多像我这样既注重游戏制作又能运用最先进的人工智能工具将梦想变为现实的游戏开发者，而不是那些粗制滥造的一次性作品。\n\n总结：这是有史以来最棒的开放世界爱情故事，快去玩吧！",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2131582821026369825",
-      "publishedAt": "2026-12-12T02:52:02.000Z",
-      "score": 67.2,
+      "sourceUrl": "https://x.com/petergyang/status/2131891791440019772",
+      "publishedAt": "2026-12-12T23:19:46.000Z",
+      "score": 64.04,
       "engagement": {
-        "likes": 171,
-        "retweets": 2,
-        "replies": 76
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2131534965041205721",
-      "type": "tweet",
-      "builder": "Amjad Masad",
-      "title": "我的机器学习项目遇到了瓶颈，最近三代的模型……",
-      "summary": "Amjad Masad 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra f…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "I have an ML project that hit a plateau, and the models from the last 3 generations…",
-      "originalBody": "I have an ML project that hit a plateau, and the models from the last 3 generations made no progress, but 6.3 Astra finally broke through! https://t.co/g9HCBcEMLM",
-      "translatedTitle": "我的机器学习项目遇到了瓶颈，最近三代的模型……",
-      "translatedBody": "我的机器学习项目遇到了瓶颈，过去三代的模型都没有取得任何进展，但 6.3 Astra 终于突破了瓶颈！https://t.co/g9HCBcEMLM",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/amasad/status/2131534965041205721",
-      "publishedAt": "2026-12-11T23:41:52.000Z",
-      "score": 65.1,
-      "engagement": {
-        "likes": 279,
-        "retweets": 8,
-        "replies": 40
-      },
-      "matchedFocusAreas": [
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2131563954426290339",
-      "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "奇怪的是，这些世代的程序99%都无法变成真正可玩的游戏……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：The weird thing is 99% of these generations don't turn into any real playable games or things that last. If \"OMGZZZ I…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "The weird thing is 99% of these generations don't turn into any real playable games…",
-      "originalBody": "The weird thing is 99% of these generations don't turn into any real playable games or things that last.\n\nIf \"OMGZZZ I made GTA 7\" was real then why don't people actually continue to invest in making the game good? Publish it in the App Store or Steam and make it fun?\n\nOr is that too much effort beyond a 20s twitter tech demo?",
-      "translatedTitle": "奇怪的是，这些世代的程序99%都无法变成真正可玩的游戏……",
-      "translatedBody": "奇怪的是，这些所谓的“世代”游戏，99% 最终都没能变成真正好玩的游戏，或者说，没能长久流传下去的东西。\n\n如果“天哪！我做出了 GTA 7！”这种想法是真的，那为什么人们不继续投入精力把游戏做好呢？为什么不把它发布到 App Store 或 Steam 上，好好做一款好玩的游戏呢？\n\n还是说，这比在推特上做一个 20 秒的技术演示要费劲太多了？",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2131563954426290339",
-      "publishedAt": "2026-12-12T01:37:03.000Z",
-      "score": 64.46,
-      "engagement": {
-        "likes": 133,
-        "retweets": 3,
-        "replies": 52
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2131598959835853265",
-      "type": "tweet",
-      "builder": "Garry Tan",
-      "title": "Capy Captains 彻底改变了我对软件工厂运作方式的理解……",
-      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Capy Captains changed the way I even understand how my software factory can work It is almost certainly SOTA for what…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Capy Captains changed the way I even understand how my software factory can work It…",
-      "originalBody": "Capy Captains changed the way I even understand how my software factory can work\n\nIt is almost certainly SOTA for what it can do for your agentic coding https://t.co/a9NpWXuh6R",
-      "translatedTitle": "Capy Captains 彻底改变了我对软件工厂运作方式的理解……",
-      "translatedBody": "Capy Captains 彻底改变了我对软件工厂运作方式的理解。\n\n它对智能体编码的提升几乎可以肯定达到了最先进的水平。https://t.co/a9NpWXuh6R",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/garrytan/status/2131598959835853265",
-      "publishedAt": "2026-12-12T03:56:09.000Z",
-      "score": 64.05,
-      "engagement": {
-        "likes": 94,
-        "retweets": 8,
-        "replies": 12
+        "likes": 185,
+        "retweets": 5,
+        "replies": 21
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -242,9 +241,9 @@
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-12T06:32:30.036Z",
-    "totalCandidates": 38,
-    "textQualifiedCandidates": 20,
+    "upstreamGeneratedAt": "2026-12-13T06:32:37.244Z",
+    "totalCandidates": 28,
+    "textQualifiedCandidates": 13,
     "selectedTweets": 8
   }
 }
