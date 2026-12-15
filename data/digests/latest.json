@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-14",
-  "generatedAt": "2026-12-14T13:16:22.076Z",
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T19:01:06.466Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-14",
-  "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 28 条候选动态里，筛出 10 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-16",
+  "summary": "今天最值得看的是 Josh Woodward 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 36 条候选动态里，筛出 18 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -13,113 +13,36 @@
       "label": "Coding Agents"
     },
     {
+      "slug": "foundation-models",
+      "label": "Foundation Models"
+    },
+    {
       "slug": "product-ships",
       "label": "Product Ships"
     }
   ],
   "tweetHighlights": [
     {
-      "id": "2132268668138688620",
+      "id": "2132521071551402326",
       "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "自动翻译功能真是太棒了。",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original con…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
-      "originalTitle": "𝕏 auto-translate feature is genius.",
-      "originalBody": "𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original content from eg: Japanese and Chinese posters I would have been oblivious to in the past.",
-      "translatedTitle": "自动翻译功能真是太棒了。",
-      "translatedBody": "自动翻译功能简直太棒了！它让世界连接起来。我发现了许多真正优秀且原创的内容，例如，以前我根本不会注意到的日本和中国海报。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2132268668138688620",
-      "publishedAt": "2026-12-14T00:17:20.000Z",
-      "score": 174.57,
-      "engagement": {
-        "likes": 1394,
-        "retweets": 41,
-        "replies": 104
-      },
-      "matchedFocusAreas": [
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2132198167341109454",
-      "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "我们已经看到一些从未接触过代码的人创造出了令人惊叹的作品……",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：We're already seeing people who have never touched code build mind-blowing things, and we will see many more of them…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
-      "originalTitle": "We're already seeing people who have never touched code build mind-blowing things,…",
-      "originalBody": "We're already seeing people who have never touched code build mind-blowing things, and we will see many more of them over time. This will make some \"experts\" extremely mad.\n\nMany of those outspoken people never \"got it\" anyways. Steve Jobs built the iPhone by focusing on the end-user experience and working backwards to the engineering.\n\nAs a parallel, engineers always debated what kind of \"testing\" was more effective. You had the engineers who focused on \"the end to end system works and delivers what the customer wants\" and that informed their testing methodology, and then you had the people writing a test that 𝚊𝚍𝚍(𝟸, 𝟸) is still 𝟺. Forest or trees.\n\nEngineering has always been about delivering delight to customers at scale. I've called the era we're going through now the true birth of software engineering. If you know absolutely nothing about what happened in the past 50 years, don't feel timid or diminished. Focus on shipping.",
-      "translatedTitle": "我们已经看到一些从未接触过代码的人创造出了令人惊叹的作品……",
-      "translatedBody": "我们已经看到一些从未接触过代码的人创造出了令人惊叹的产品，而且随着时间的推移，这样的人还会越来越多。这会让一些“专家”非常恼火。\n\n很多那些高谈阔论的人其实根本就没“理解”过。史蒂夫·乔布斯打造iPhone的秘诀在于，他专注于最终用户体验，然后反向推导工程实现。\n\n与之类似，工程师们也一直在争论哪种“测试”更有效。有些工程师关注的是“端到端系统能否正常运行并满足客户需求”，并以此为测试方法；而另一些工程师则编写测试，确保 𝚊𝚍𝚍(𝟸, 𝟸) 仍然等于 4。这是本末倒置吗？\n\n工程的本质始终在于大规模地为客户带来愉悦体验。我称我们现在所处的时代是软件工程的真正诞生。如果你对过去50年发生的事情一无所知，也不要感到畏缩或自卑。专注于交付产品。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2132198167341109454",
-      "publishedAt": "2026-12-13T19:37:12.000Z",
-      "score": 171.52,
-      "engagement": {
-        "likes": 1677,
-        "retweets": 139,
-        "replies": 181
-      },
-      "matchedFocusAreas": [
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2132179190464340183",
-      "type": "tweet",
-      "builder": "Swyx",
-      "title": "六年前我写@coding_career这个账号时，没想到有一天我竟然意外地……",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect book about…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "something i didn't expect with writing @coding_career 6 years ago is that I acciden…",
-      "originalBody": "something i didn't expect with writing @coding_career 6 years ago is that I accidentally wrote the perfect book about what still remains if you assume that coding is solved.\n\nit mattered before, but it REALLY matters more now.\n\nbook + audiobook is entirely free + human written + narrated online, and print versions available at cost on Amazon (synced, ported and formatted by GPT6 Astra, but otherwise it's all me)",
-      "translatedTitle": "六年前我写@coding_career这个账号时，没想到有一天我竟然意外地……",
-      "translatedBody": "六年前写@coding_career时，我没想到自己竟然意外地写出了一本完美的书，探讨了即使假设编程问题已经解决，仍然存在哪些挑战。\n\n以前这个问题很重要，但现在它变得更加重要了。\n\n本书和有声书完全免费，由真人撰写并朗读，可在亚马逊购买纸质版（由GPT6 Astra同步、移植和格式化，其他部分均由我完成）。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2132179190464340183",
-      "publishedAt": "2026-12-13T18:21:47.000Z",
-      "score": 162.41,
-      "engagement": {
-        "likes": 331,
-        "retweets": 18,
-        "replies": 84
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2132346105824502059",
-      "type": "tweet",
-      "builder": "Aaron Levie",
-      "title": "游戏、动画、电影、建筑、实体产品设计、市场营销等等……",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Gaming, animation, film, architecture, physical product design, marketing, and many other creative industries are abo…",
+      "builder": "Josh Woodward",
+      "title": "🎉 上线日！全新的 Gemini 代理程序就像一条连续不断的短信，就像和信任的人聊天一样……",
+      "summary": "Josh Woodward 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "Gaming, animation, film, architecture, physical product design, marketing, and many…",
-      "originalBody": "Gaming, animation, film, architecture, physical product design, marketing, and many other creative industries are about to undergo massive transformation because of what agents can now do. We now have the ability to get the highest quality content, produced at a fraction of the cost, and in a fraction of the time.\n\nWhile some of these categories don’t have the same non-zero sum aspects of software (people can only consume so much media or products per day), there are many lessons from software that will likely emerge in these categories as well:\n\n* The creative process will be changed forever. Every inkling of an idea will be prototyped instantly, and hundreds of variants will be iterated on to produce the best possible content. The storyboarding process on anything will be 10X faster and 10X richer in quality.\n\n* The quality levels will go up dramatically. Every decision about products is a trade-off on time and resources. Every shot in a film. Every scene in a game. And so on. Quality can now afford to go up 10X trivially. \n\n* Fantastic time to be an indie producer (assuming you can get distribution). Usually you have few advantages when you’re small in any of these industries because any project may take 10s or 100s of people. But now it may take just a couple, and being small means you can leverage the tools faster and burn any past processes much more easily. \n\n* Many new genres of media and content and products will be produced. Lots of niche ideas that could not have been explored before are now possible. Some will remain niches, but others will become mainstream where that would’ve been impossible before.\n\n* Experts with taste will always still get ahead the most. There will be tons of slop, but most of that will go away once the novelty subsides. People who make this their profession will still do most of the production, just far more of it now. The great thing is the people will amazing ideas and technical skills can do most of the stack, which means they have far more leverage than before.\n\nLots of implications of dramatically lowering the cost of the production of creative content with AI, and clearly there will be major industry changes as a result.",
-      "translatedTitle": "游戏、动画、电影、建筑、实体产品设计、市场营销等等……",
-      "translatedBody": "游戏、动画、电影、建筑、实体产品设计、营销以及许多其他创意产业即将迎来翻天覆地的变化，这都得益于经纪人如今所能做到的。我们现在能够以极低的成本和极短的时间，获得最高质量的内容。\n\n虽然其中一些领域不像软件那样具有非零和博弈的性质（人们每天能够消费的媒体或产品数量有限），但软件领域的许多经验教训很可能也会在这些领域得到应用：\n\n* 创意流程将发生永久性的改变。每一个灵感的萌芽都将立即被制作成原型，并经过数百次迭代，最终打造出最佳内容。任何项目的分镜流程都将比以往快10倍，质量也将提升10倍。\n\n* 质量水平将大幅提升。每一个产品决策都涉及时间和资源的权衡。电影中的每一个镜头，游戏中的每一个场景，等等。如今，质量提升10倍已不再是问题。\n\n* 对于独立制片人来说，现在是绝佳的时代（前提是你能找到发行渠道）。通常来说，在任何行业，规模小的公司都没什么优势，因为一个项目可能就需要几十甚至上百人。但现在，可能只需要几个人，规模小意味着你可以更快地利用各种工具，更容易地摒弃过去的流程。\n\n* 许多新的媒体类型、内容和产品将会涌现。许多以前无法探索的小众创意现在都成为可能。有些会保持小众，但有些会成为主流，这在以前是不可能实现的。\n\n* 真正有品味的专家永远都会脱颖而出。虽然会充斥着大量粗制滥造的作品，但随着新鲜感的消退，大部分都会消失。以制作为职业的人仍然会承担大部分的制作工作，只是现在的工作量更大了。最棒的是，那些拥有绝妙创意和技术技能的人可以包揽大部分工作，这意味着他们比以前拥有更大的话语权。\n\n人工智能大幅降低创意内容制作成本，这将带来诸多影响，显然也会给行业带来重大变革。",
+      "originalTitle": "🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted…",
+      "originalBody": "🎉 LAUNCH DAY\n\nThe new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and South Korea.\n\nWe’ve been using it for a while internally and with trusted testers, and it crossed an important threshold last week: when we temporarily turned it off, people complained and wanted it back. :)\n\nYour normal chats aren't going anywhere. They're still the best place for writing, coding, and deep work. And we’re already testing an upgraded chat harness internally that will match today's new agentic harness.\n\nEnjoy today’s big update!",
+      "translatedTitle": "🎉 上线日！全新的 Gemini 代理程序就像一条连续不断的短信，就像和信任的人聊天一样……",
+      "translatedBody": "🎉 正式上线！\n\n全新的 Gemini 智能助手采用连续对话模式，就像给一位值得信赖的助理发短信一样，可以快速解答疑问或处理一些琐事。它完全免费，今天起在美国、加拿大、澳大利亚和韩国全面上线。\n\n我们已经在内部和受信任的测试人员中试用了一段时间，上周它达到了一个重要的里程碑：当我们暂时关闭它时，大家都很抱怨，希望它能重新上线。:)\n\n您常用的聊天功能不会消失。它们仍然是写作、编码和深度工作的最佳场所。我们已经在内部测试一个升级版的聊天框架，它将与今天推出的全新智能助手框架完美兼容。\n\n尽情享受今天的重大更新吧！",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2132346105824502059",
-      "publishedAt": "2026-12-14T05:25:03.000Z",
-      "score": 92.85,
+      "sourceUrl": "https://x.com/joshwoodward/status/2132521071551402326",
+      "publishedAt": "2026-12-14T17:00:18.000Z",
+      "score": 195.19,
       "engagement": {
-        "likes": 89,
-        "retweets": 12,
-        "replies": 36
+        "likes": 4321,
+        "retweets": 379,
+        "replies": 504
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -128,26 +51,26 @@
       "sourceType": "x"
     },
     {
-      "id": "2132279447936254228",
+      "id": "2132615010811851148",
       "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "“人们运营着很多代理商，但最终他们还是感到困惑……”",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：“People are running a lot of agents, but at the end of the day they feel confused and wonder, ‘What did I actually ac…",
+      "builder": "Guillermo Rauch",
+      "title": "最佳代理界面 @bot，现已由最佳部署基础设施提供支持……",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. A team of @bot⁠s can no…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "“People are running a lot of agents, but at the end of the day they feel confused a…",
-      "originalBody": "“People are running a lot of agents, but at the end of the day they feel confused and wonder, ‘What did I actually accomplish?’”\n\nFrom @karrisaarinen (Linear CEO):\n\n“One of the reasons people love to-do apps so much is that you have a list of things and at the end of the day you’ve checked some things off. You feel like you actually did something today.\n\nWhat helps me is taking the project we’re working on and adding it to my workbench. All the context, now and in the future, will influence the work I do with agents.\n\nSo today I’m building a feature. Maybe tomorrow I get some user feedback. That feedback can funnel into the project and then into my workbench.\n\nIt also creates issues and collects the work you’re doing. So you have a better sense of what you accomplished.”\n\n📌 Watch our full interview here: https://t.co/uxfLgd0UDd",
-      "translatedTitle": "“人们运营着很多代理商，但最终他们还是感到困惑……”",
-      "translatedBody": "“人们运行着很多代理，但一天下来，他们却感到困惑，不禁会问：‘我到底完成了什么？’”\n\n来自 @karrisaarinen（Linear CEO）：\n\n“人们如此喜爱待办事项应用的原因之一是，你可以列出待办事项清单，并在一天结束时勾选完成的项目。你会感觉自己今天确实做了些什么。\n\n对我来说，将我们正在进行的项目添加到我的工作台很有帮助。所有相关的背景信息，无论现在还是将来，都会影响我使用代理的工作。\n\n比如，今天我在开发一个功能。也许明天我会收到一些用户反馈。这些反馈可以融入到项目中，然后再添加到我的工作台中。\n\n它还会创建问题并记录你正在进行的工作。这样你就能更清楚地了解自己完成了什么。”\n\n📌 点击此处观看完整采访：https://t.co/uxfLgd0UDd",
+      "originalTitle": "The best agent interface, @bot, now supported by the best deployment infrastructure…",
+      "originalBody": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. \n\nA team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to billions. https://t.co/JoCRFSY7Q9",
+      "translatedTitle": "最佳代理界面 @bot，现已由最佳部署基础设施提供支持……",
+      "translatedBody": "最佳代理界面 @bot，现已由最佳部署基础设施 @vercel 提供支持。\n\n一支 @bot 团队现在可以构建和运营任何类型、任何规模的端到端在线业务。从单个访客到数十亿访客，我们都能轻松应对。https://t.co/JoCRFSY7Q9",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2132279447936254228",
-      "publishedAt": "2026-12-14T01:00:10.000Z",
-      "score": 80.82,
+      "sourceUrl": "https://x.com/rauchg/status/2132615010811851148",
+      "publishedAt": "2026-12-14T23:13:35.000Z",
+      "score": 193.79,
       "engagement": {
-        "likes": 17,
-        "retweets": 0,
-        "replies": 14
+        "likes": 1520,
+        "retweets": 132,
+        "replies": 136
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -156,89 +79,165 @@
       "sourceType": "x"
     },
     {
-      "id": "2132175412239483178",
+      "id": "2132534213522149429",
       "type": "tweet",
-      "builder": "Garry Tan",
-      "title": "这是真的，而且……",
-      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：This is a real thing And also... you still have moats. Your taste. Your agency. Your personal and company brain. Your…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "This is a real thing And also...",
-      "originalBody": "This is a real thing\n\nAnd also... you still have moats. Your taste. Your agency. Your personal and company brain. Your own skill files. Your own deterministic tests for agent output. \n\nYou really should be making your own gstack. You should be using gbrain. https://t.co/eiWLn16vv2",
-      "translatedTitle": "这是真的，而且……",
-      "translatedBody": "这是真的\n\n而且……你仍然拥有护城河。你的品味。你的自主性。你个人和公司的智慧。你自己的技能库。你自己的智能体输出确定性测试。\n\n你真的应该构建自己的 gstack。你应该使用 gbrain。https://t.co/eiWLn16vv2",
+      "builder": "Claude",
+      "title": "使用 Claude 创建您自己的主屏幕小部件。",
+      "summary": "Claude 的最新观点聚焦在可执行的一线经验：Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a p…",
+      "whyItMatters": "Claude 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "Make your own Home Screen widgets with Claude.",
+      "originalBody": "Make your own Home Screen widgets with Claude.\n\nDescribe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date.\n\nNow in beta on iOS and Android. https://t.co/4WcUa8cwRC",
+      "translatedTitle": "使用 Claude 创建您自己的主屏幕小部件。",
+      "translatedBody": "使用 Claude 创建您自己的主屏幕小部件。\n\n描述您想要显示的内容，例如下次会议的笔记或匹克球比分板，Claude 即可为您创建。小部件可以从您连接的应用获取信息并保持更新。\n\n现已在 iOS 和 Android 平台推出 Beta 版。https://t.co/4WcUa8cwRC",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/garrytan/status/2132175412239483178",
-      "publishedAt": "2026-12-13T18:06:46.000Z",
-      "score": 71.33,
+      "sourceUrl": "https://x.com/claudeai/status/2132534213522149429",
+      "publishedAt": "2026-12-14T17:52:31.000Z",
+      "score": 158.97,
       "engagement": {
-        "likes": 2400,
-        "retweets": 98,
-        "replies": 180
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2132254033054498842",
-      "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "好的，这次我运行了 GPT-6.3 Astra Ultra 的持久模式来重现这 4 个……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Alright, this time I ran GPT-6.3 Astra Ultra in persistent mode to recreate these 4 shots from the GTA 6 trailer. Her…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Alright, this time I ran GPT-6.3 Astra Ultra in persistent mode to recreate these 4…",
-      "originalBody": "Alright, this time I ran GPT-6.3 Astra Ultra in persistent mode to recreate these 4 shots from the GTA 6 trailer.\n\nHere's the original trailer on the top and Astra's version on the bottom. I think it did way better this time. The people in the car still look a little stiff, but pretty good for an hour of work.\n\nAlso it used only 3% of my Pro limit.\n\n📌 Full Astra vs. Neon comparison here: https://t.co/T8ugXfIwEx",
-      "translatedTitle": "好的，这次我运行了 GPT-6.3 Astra Ultra 的持久模式来重现这 4 个……",
-      "translatedBody": "这次我用 GPT-6.3 Astra Ultra 的持久模式重现了 GTA 6 预告片中的这四个镜头。\n\n上面是原版预告片，下面是 Astra 的版本。我觉得这次效果好多了。车里的人看起来还是有点僵硬，但考虑到只花了一个小时，已经很不错了。\n\n而且只用了我 Pro 版 3% 的资源。\n\n📌 Astra 与 Neon 的完整对比在这里：https://t.co/T8ugXfIwEx",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2132254033054498842",
-      "publishedAt": "2026-12-13T23:19:11.000Z",
-      "score": 55.38,
-      "engagement": {
-        "likes": 27,
-        "retweets": 1,
-        "replies": 13
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2132319249083588905",
-      "type": "tweet",
-      "builder": "Zara Zhang",
-      "title": "哇，哈佛大学计算机科学专业的学生人数在2025年之前下降了25%……",
-      "summary": "Zara Zhang 的最新观点聚焦在可执行的一线经验：Wow the number of computer science majors at Harvard has dropped 25% between 2025 and 2026 Whereas the number of phil…",
-      "whyItMatters": "Zara Zhang 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "Wow the number of computer science majors at Harvard has dropped 25% between 2025 a…",
-      "originalBody": "Wow the number of computer science majors at Harvard has dropped 25% between 2025 and 2026\n\nWhereas the number of philosophy majors is growing\n\n(From Harvard Magazine) https://t.co/SzpDxyUHrw",
-      "translatedTitle": "哇，哈佛大学计算机科学专业的学生人数在2025年之前下降了25%……",
-      "translatedBody": "哇！哈佛大学计算机科学专业的学生人数在2025年至2026年间下降了25%。\n\n而哲学专业的学生人数却在增长。\n\n（摘自《哈佛杂志》）https://t.co/SzpDxyUHrw",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/zarazhangrui/status/2132319249083588905",
-      "publishedAt": "2026-12-14T03:38:20.000Z",
-      "score": 37.82,
-      "engagement": {
-        "likes": 73,
-        "retweets": 2,
-        "replies": 8
+        "likes": 71925,
+        "retweets": 4192,
+        "replies": 1220
       },
       "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2132570430586376613",
+      "type": "tweet",
+      "builder": "Sam Altman",
+      "title": "跳伞速度非常快，如果一切顺利，你会感觉自己像个超级英雄。",
+      "summary": "Sam Altman 的最新观点聚焦在可执行的一线经验：Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better tech…",
+      "whyItMatters": "Sam Altman 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "Skydive is very fast and when it works well you feel like a superhero.",
+      "originalBody": "Skydive is very fast and when it works well you feel like a superhero.\n\nIt is a small reminder of how much better technology can get.",
+      "translatedTitle": "跳伞速度非常快，如果一切顺利，你会感觉自己像个超级英雄。",
+      "translatedBody": "跳伞速度非常快，如果一切顺利，你会感觉自己像个超级英雄。\n\n它也提醒我们，科技还能发展到多么先进的程度。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/sama/status/2132570430586376613",
+      "publishedAt": "2026-12-14T20:16:26.000Z",
+      "score": 152.58,
+      "engagement": {
+        "likes": 16328,
+        "retweets": 523,
+        "replies": 1025
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2132534216324006208",
+      "type": "tweet",
+      "builder": "Claude",
+      "title": "在 Android 系统上，您还可以滚动浏览并输入您使用 Cla… 创建的小部件。",
+      "summary": "Claude 的最新观点聚焦在可执行的一线经验：On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through y…",
+      "whyItMatters": "Claude 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "On Android, you can also scroll through and type into the widgets you make with Cla…",
+      "originalBody": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through your upcoming meetings, or type in your groceries and have them sorted by aisle. https://t.co/9TGiyy4JWA",
+      "translatedTitle": "在 Android 系统上，您还可以滚动浏览并输入您使用 Cla… 创建的小部件。",
+      "translatedBody": "在安卓系统上，你还可以滚动浏览并输入你用 Claude 创建的小部件。例如，滚动浏览你即将参加的会议，或者输入你要购买的商品，然后按货架分类。https://t.co/9TGiyy4JWA",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/claudeai/status/2132534216324006208",
+      "publishedAt": "2026-12-14T17:52:32.000Z",
+      "score": 139.46,
+      "engagement": {
+        "likes": 1773,
+        "retweets": 64,
+        "replies": 26
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2132534218920202273",
+      "type": "tweet",
+      "builder": "Claude",
+      "title": "小部件功能目前在 Pro、Max 和 Ultra 套餐中处于测试阶段，支持 iOS 26.4 或更高版本以及 Android 系统……",
+      "summary": "Claude 的最新观点聚焦在可执行的一线经验：Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later. Update the Claude ap…",
+      "whyItMatters": "Claude 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android…",
+      "originalBody": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later.\n\nUpdate the Claude app and ask for a Home Screen widget to get started: https://t.co/mTkBzw4rqE",
+      "translatedTitle": "小部件功能目前在 Pro、Max 和 Ultra 套餐中处于测试阶段，支持 iOS 26.4 或更高版本以及 Android 系统……",
+      "translatedBody": "小部件功能目前在 Pro、Max 和 Ultra 套餐中处于测试阶段，支持 iOS 26.4 或更高版本以及 Android 12 或更高版本。\n\n更新 Claude 应用并申请添加主屏幕小部件即可开始使用：https://t.co/mTkBzw4rqE",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/claudeai/status/2132534218920202273",
+      "publishedAt": "2026-12-14T17:52:33.000Z",
+      "score": 137.42,
+      "engagement": {
+        "likes": 1246,
+        "retweets": 18,
+        "replies": 20
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2132699950538805428",
+      "type": "tweet",
+      "builder": "Peter Yang",
+      "title": "好的，所以让跳伞电脑运行速度更快的原因是那些能够理解视频的型号……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
+      "originalTitle": "Ok so what unlocked Skydive's faster computer use are models that understand video…",
+      "originalBody": "Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have https://t.co/e09RCsbprJ",
+      "translatedTitle": "好的，所以让跳伞电脑运行速度更快的原因是那些能够理解视频的型号……",
+      "translatedBody": "好的，Skydive之所以能更快地使用计算机，是因为其模型能够理解视频和音频，据我所知，OpenAI和Gemini现在都拥有这种模型。https://t.co/e09RCsbprJ",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/petergyang/status/2132699950538805428",
+      "publishedAt": "2026-12-15T04:51:06.000Z",
+      "score": 76.5,
+      "engagement": {
+        "likes": 19,
+        "retweets": 0,
+        "replies": 3
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2132570587646365909",
+      "type": "tweet",
+      "builder": "Peter Steinberger",
+      "title": "许多应用场景都得到了显著的改进、加速和降低成本……",
+      "summary": "Peter Steinberger 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio a…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "There are so many use cases that just got significantly better, faster and cheaper…",
+      "originalBody": "There are so many use cases that just got significantly better, faster and cheaper now that Astra understands audio and video natively, instead of relying on tricks or transcription. This is just the start. https://t.co/nCqPrhoBtv",
+      "translatedTitle": "许多应用场景都得到了显著的改进、加速和降低成本……",
+      "translatedBody": "现在Astra能够原生处理音频和视频，无需依赖技巧或转录，许多应用场景都得到了显著提升，速度更快，成本更低。这仅仅是个开始。https://t.co/nCqPrhoBtv",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/steipete/status/2132570587646365909",
+      "publishedAt": "2026-12-14T20:17:03.000Z",
+      "score": 67.57,
+      "engagement": {
+        "likes": 2407,
+        "retweets": 87,
+        "replies": 122
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
       "sourceType": "x"
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-14T06:46:08.295Z",
-    "totalCandidates": 28,
-    "textQualifiedCandidates": 10,
+    "upstreamGeneratedAt": "2026-12-15T06:35:40.457Z",
+    "totalCandidates": 36,
+    "textQualifiedCandidates": 18,
     "selectedTweets": 8
   }
 }
