@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T11:26:25.947Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T05:14:21.904Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-16",
+  "title": "AI Builders Daily | 2026-12-17",
   "summary": "今天最值得看的是 Claude 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
   "intro": "已从 30 条候选动态里，筛出 16 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
@@ -38,7 +38,7 @@
       "sourcePreviewType": "full_text",
       "sourceUrl": "https://x.com/claudeai/status/2132915468659052919",
       "publishedAt": "2026-12-15T19:07:30.000Z",
-      "score": 202.2,
+      "score": 194.51,
       "engagement": {
         "likes": 4247,
         "retweets": 242,
@@ -66,7 +66,7 @@
       "sourcePreviewType": "full_text",
       "sourceUrl": "https://x.com/claudeai/status/2132962348159676551",
       "publishedAt": "2026-12-15T22:13:46.000Z",
-      "score": 177.06,
+      "score": 166.28,
       "engagement": {
         "likes": 2232,
         "retweets": 147,
@@ -74,33 +74,6 @@
       },
       "matchedFocusAreas": [
         "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2132967719947633087",
-      "type": "tweet",
-      "builder": "Josh Woodward",
-      "title": "🎉 现已推出：Gemini Decision 2 不要再用胶带勉强拼凑自定义分类器，也不要拖慢 L…",
-      "summary": "Josh Woodward 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow L…",
-      "originalBody": "🎉 Now rolling out: Gemini Decision 2\n\nDon’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2.\n\nWhat’s new:\n- SOTA decision model\n- much faster (143 ms median)\n- better accuracy",
-      "translatedTitle": "🎉 现已推出：Gemini Decision 2 不要再用胶带勉强拼凑自定义分类器，也不要拖慢 L…",
-      "translatedBody": "🎉 现已推出：Gemini Decision 2\n\n无需再费力地拼凑自定义分类器和缓慢的 LLM 来对文本、音频或 PDF 进行评分。Gemini Decision 2 只需一次扫描即可处理 256K 多模态上下文，目前在人工智能分析决策指数中排名第一，输入费用仅为 0.10 美元，输出费用为 0 美元。使用 Gemini API 构建应用，请查找 gemini-decision-2。\n\n新增功能：\n\n- 最先进的决策模型\n\n- 速度更快（中位数 143 毫秒）\n\n- 准确率更高",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/joshwoodward/status/2132967719947633087",
-      "publishedAt": "2026-12-15T22:35:07.000Z",
-      "score": 168.44,
-      "engagement": {
-        "likes": 427,
-        "retweets": 15,
-        "replies": 22
-      },
-      "matchedFocusAreas": [
-        "Foundation Models"
       ],
       "sourceType": "x"
     },
@@ -120,7 +93,7 @@
       "sourcePreviewType": "full_text",
       "sourceUrl": "https://x.com/joshwoodward/status/2132899782121365980",
       "publishedAt": "2026-12-15T18:05:10.000Z",
-      "score": 168.42,
+      "score": 161.78,
       "engagement": {
         "likes": 928,
         "retweets": 85,
@@ -128,6 +101,33 @@
       },
       "matchedFocusAreas": [
         "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2132967719947633087",
+      "type": "tweet",
+      "builder": "Josh Woodward",
+      "title": "🎉 现已推出：Gemini Decision 2 不要再用胶带勉强拼凑自定义分类器，也不要拖慢 L…",
+      "summary": "Josh Woodward 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
+      "originalTitle": "🎉 Now rolling out: Gemini Decision 2 Don’t duct-tape custom classifiers and slow L…",
+      "originalBody": "🎉 Now rolling out: Gemini Decision 2\n\nDon’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2.\n\nWhat’s new:\n- SOTA decision model\n- much faster (143 ms median)\n- better accuracy",
+      "translatedTitle": "🎉 现已推出：Gemini Decision 2 不要再用胶带勉强拼凑自定义分类器，也不要拖慢 L…",
+      "translatedBody": "🎉 现已推出：Gemini Decision 2\n\n无需再费力地拼凑自定义分类器和缓慢的 LLM 来对文本、音频或 PDF 进行评分。Gemini Decision 2 只需一次扫描即可处理 256K 多模态上下文，目前在人工智能分析决策指数中排名第一，输入费用仅为 0.10 美元，输出费用为 0 美元。使用 Gemini API 构建应用，请查找 gemini-decision-2。\n\n新增功能：\n\n- 最先进的决策模型\n\n- 速度更快（中位数 143 毫秒）\n\n- 准确率更高",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/joshwoodward/status/2132967719947633087",
+      "publishedAt": "2026-12-15T22:35:07.000Z",
+      "score": 157.29,
+      "engagement": {
+        "likes": 427,
+        "retweets": 15,
+        "replies": 22
+      },
+      "matchedFocusAreas": [
+        "Foundation Models"
       ],
       "sourceType": "x"
     },
@@ -147,7 +147,7 @@
       "sourcePreviewType": "full_text",
       "sourceUrl": "https://x.com/claudeai/status/2132933995763511721",
       "publishedAt": "2026-12-15T20:21:07.000Z",
-      "score": 154.05,
+      "score": 145.14,
       "engagement": {
         "likes": 4946,
         "retweets": 189,
@@ -172,7 +172,7 @@
       "sourcePreviewType": "full_text",
       "sourceUrl": "https://x.com/levie/status/2133084083085312409",
       "publishedAt": "2026-12-16T06:17:30.000Z",
-      "score": 109.33,
+      "score": 91.53,
       "engagement": {
         "likes": 11,
         "retweets": 0,
@@ -201,7 +201,7 @@
       "sourcePreviewType": "full_text",
       "sourceUrl": "https://x.com/petergyang/status/2132996647269605812",
       "publishedAt": "2026-12-16T00:30:04.000Z",
-      "score": 68.82,
+      "score": 55.75,
       "engagement": {
         "likes": 295,
         "retweets": 13,
@@ -228,7 +228,7 @@
       "sourcePreviewType": "full_text",
       "sourceUrl": "https://x.com/petergyang/status/2133026644139106697",
       "publishedAt": "2026-12-16T02:29:16.000Z",
-      "score": 68.39,
+      "score": 53.34,
       "engagement": {
         "likes": 163,
         "retweets": 6,
