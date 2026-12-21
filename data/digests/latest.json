@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-20",
-  "generatedAt": "2026-12-20T04:20:36.555Z",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T04:48:26.843Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-20",
-  "summary": "今天最值得看的是 Josh Woodward 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 29 条候选动态里，筛出 11 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-21",
+  "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 29 条候选动态里，筛出 13 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -15,30 +15,196 @@
     {
       "slug": "foundation-models",
       "label": "Foundation Models"
+    },
+    {
+      "slug": "product-ships",
+      "label": "Product Ships"
     }
   ],
   "tweetHighlights": [
     {
-      "id": "2133966794465632637",
+      "id": "2134495279487549595",
       "type": "tweet",
-      "builder": "Josh Woodward",
-      "title": "🎉 Gemini 新品：Gemini Helium 我们非常喜欢这款模型在多目标上的快速和精准度……",
-      "summary": "Josh Woodward 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：🎉 New in Gemini: Gemini Helium We love how fast and accurate this model is on multi-step and multi-turn tasks. Enjoy…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "🎉 New in Gemini: Gemini Helium We love how fast and accurate this model is on mult…",
-      "originalBody": "🎉 New in Gemini: Gemini Helium\n\nWe love how fast and accurate this model is on multi-step and multi-turn tasks. Enjoy! https://t.co/REv9GFsW1N",
-      "translatedTitle": "🎉 Gemini 新品：Gemini Helium 我们非常喜欢这款模型在多目标上的快速和精准度……",
-      "translatedBody": "🎉 Gemini 新品：Gemini Helium\n\n我们非常喜欢这款模型在处理多步骤和多回合任务时的速度和精准度。快来体验吧！https://t.co/REv9GFsW1N",
+      "builder": "Guillermo Rauch",
+      "title": "我们已在 Vercel 上修复了 19 个区域的所有 Node.js 26.x 函数。",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed. Very thankful to the Verce…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
+      "originalTitle": "We've patched all Node.js 26.x Functions on Vercel, across 19 regions.",
+      "originalBody": "We've patched all Node.js 26.x Functions on Vercel, across 19 regions. No redeploy needed.\n\nVery thankful to the Vercel teams keeping the platform safe 24x7.\n\nRead on for Sandbox, Builds, Containers (𝙳𝚘𝚌𝚔𝚎𝚛𝚏𝚒𝚕𝚎) mitigation details ↓ https://t.co/k1DJN4QN1a",
+      "translatedTitle": "我们已在 Vercel 上修复了 19 个区域的所有 Node.js 26.x 函数。",
+      "translatedBody": "我们已在 Vercel 平台上的 19 个区域中修复了所有 Node.js 26.x 版本的函数。无需重新部署。\n\n非常感谢 Vercel 团队 24 小时全天候维护平台安全。\n\n请继续阅读有关沙箱、构建和容器（Vercel）缓解措施的详细信息 ↓ https://t.co/k1DJN4QN1a",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/joshwoodward/status/2133966794465632637",
-      "publishedAt": "2026-12-18T16:45:05.000Z",
-      "score": 164.05,
+      "sourceUrl": "https://x.com/rauchg/status/2134495279487549595",
+      "publishedAt": "2026-12-20T03:45:06.000Z",
+      "score": 151.86,
       "engagement": {
-        "likes": 1488,
-        "retweets": 81,
-        "replies": 97
+        "likes": 121,
+        "retweets": 3,
+        "replies": 30
+      },
+      "matchedFocusAreas": [
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2134489649657852221",
+      "type": "tweet",
+      "builder": "Guillermo Rauch",
+      "title": "我会把其中一些送给回复中的人。",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验：I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month. Tell me what you want…",
+      "whyItMatters": "Guillermo Rauch 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "I will give a bunch of these away for people in the replies.",
+      "originalBody": "I will give a bunch of these away for people in the replies. Free Pro + Token Pass for a month.\n\nTell me what you want to ship ↓ https://t.co/OM6VjcHMAw",
+      "translatedTitle": "我会把其中一些送给回复中的人。",
+      "translatedBody": "我会在回复中抽取一些幸运儿送出这些：一个月免费的专业版 + Token Pass。\n\n告诉我你想寄送什么 ↓ https://t.co/OM6VjcHMAw",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/rauchg/status/2134489649657852221",
+      "publishedAt": "2026-12-20T03:22:44.000Z",
+      "score": 137.15,
+      "engagement": {
+        "likes": 473,
+        "retweets": 15,
+        "replies": 495
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2134336007386583532",
+      "type": "tweet",
+      "builder": "Swyx",
+      "title": "感谢所有到场的朋友，我们的工作人员仍在进行节目的专业拍摄工作……",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验：thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition son…",
+      "whyItMatters": "Swyx 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "thanks to everyone who came, our guy is still working on the proshot of the show bu…",
+      "originalBody": "thanks to everyone who came, our guy is still working on the proshot of the show but excited to share my audition song. \n\nbeen roughly 1 year since i joined BOW and it’s the best thing i’ve done since moving back to SF. if you sing or play (especially brass, woodwinds), please dm, we are recruiting for 2027. shows every 6 months",
+      "translatedTitle": "感谢所有到场的朋友，我们的工作人员仍在进行节目的专业拍摄工作……",
+      "translatedBody": "感谢所有到场的朋友，我们的工作人员还在忙着录制演出视频，不过很高兴能和大家分享我的试镜歌曲。\n\n加入BOW已经大约一年了，这是我搬回旧金山后做的最棒的事情。如果你会唱歌或演奏乐器（特别是铜管乐器和木管乐器），请私信我们，我们正在招募2027年的成员。每六个月演出一次。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/swyx/status/2134336007386583532",
+      "publishedAt": "2026-12-19T17:12:12.000Z",
+      "score": 124.47,
+      "engagement": {
+        "likes": 89,
+        "retweets": 0,
+        "replies": 13
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2134492217263935788",
+      "type": "tweet",
+      "builder": "Aaron Levie",
+      "title": "看到一个接受过人工智能训练的团队或初创公司对人工智能的接受程度存在如此大的差异，真是令人震惊……",
+      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows fro…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
+      "originalTitle": "It’s pretty wild seeing the delta between how an AI-pilled team or startup can adop…",
+      "originalBody": "It’s pretty wild seeing the delta between how an AI-pilled team or startup can adopt and design agentic workflows from scratch compared to the work of changing complex workflows in existing enterprises. So much of the delta we’re seeing in impact of AI is singularly driven by this difference. \n\nWhen AI didn’t require any change in the workflow, and adoption just meant asking some questions of a chat tool, this difference in productivity was negligible. But in a world where an agent or swarm of agents can go off and do a bunch of work in the background, this is a markedly different amount of leverage. \n\nMaybe a cracked team using AI 2-3 years ago vs. a team using AI in an average way meant a 10-20% difference in productivity. That difference is probably closer to 10-20X today. This is causing a widening gap between those that can design from the ground up with AI vs. everyone else. \n\nYou can see this most clearly in startups with no existing baggage. One of the biggest differences between small and large companies adopting AI is that large companies’ workflows necessarily span multiple departments and teams, whereas startups can design these workflows from scratch with agents at the center. \n\nWhen you design the workflow from scratch, you get to decide at the start what people (or lack thereof) are accountable for which parts of a process, and how to drive as much automation in the process as possible. When you graft agents onto an existing workflow (especially one spanning many orgs), you often keep all the same people and steps in place, just accelerating each one individually. You also have to deal with the fact that no one org fully owns the process and can drive it end-to-end, further causing difficulty in throwing agents into the mix.\n\nThe latter approach could lead to a 2X gain in output, but it’s unlikely going to 10X the workflow. And most importantly, it may not be able to compound in improvement at the same rate of AI progress overall, because the bottlenecks in the flows ultimately don’t improve with model improvements. Whereas the AI-native workflow or team gets to capture almost all the upside of AI progress. When computer use or domain specific intelligence gets better, the whole process can be improved. \n\nThis is going to drive a greater divide between AI-native teams vs. slower-adopting companies over time, and it will become stark how different the outputs can be. Going to be wild next few years.",
+      "translatedTitle": "看到一个接受过人工智能训练的团队或初创公司对人工智能的接受程度存在如此大的差异，真是令人震惊……",
+      "translatedBody": "人工智能团队或初创公司从零开始设计智能工作流程的能力，与现有企业改造复杂工作流程所需的工作量相比，差异之大令人震惊。人工智能带来的巨大影响，很大程度上源于这种差异。\n\n当人工智能无需改变工作流程，只需通过聊天工具提出几个问题即可应用时，这种生产力差异微乎其微。但如今，智能体或智能体群可以在后台执行大量工作，其带来的杠杆效应截然不同。\n\n或许两三年前，一支精锐团队运用人工智能与一支普通团队运用人工智能相比，生产力差异仅为 10-20%。而如今，这种差异可能接近 10-20 倍。这导致能够从零开始运用人工智能进行设计的人与其他人之间的差距日益扩大。\n\n这一点在没有任何既有包袱的初创公司中体现得尤为明显。小型公司和大型公司采用人工智能的最大区别之一在于，大型公司的工作流程必然跨越多个部门和团队，而初创公司可以从零开始设计以智能体为核心的工作流程。\n\n从零开始设计工作流程时，您可以从一开始就决定哪些人（或无需人）负责流程的哪些部分，以及如何尽可能地实现流程自动化。而将智能体嫁接到现有工作流程（尤其是跨多个组织的工作流程）上时，通常需要保留所有相同的人员和步骤，只是分别加速每个步骤。此外，您还必须面对这样一个事实：没有哪个组织能够完全拥有并端到端地驱动整个流程，这进一步增加了将智能体融入其中的难度。\n\n后一种方法可能会使产出翻倍，但不太可能使工作流程效率提升十倍。更重要的是，它可能无法以与人工智能整体发展速度相同的速度实现持续改进，因为流程中的瓶颈最终不会随着模型的改进而得到改善。而那些采用人工智能原生工作流程或团队则几乎能独享人工智能进步带来的所有益处。随着计算机应用或特定领域智能的提升，整个流程都能得到改进。\n\n随着时间的推移，这将加剧人工智能原生团队与那些采用速度较慢的公司之间的差距，最终产出差异之大也将变得显而易见。未来几年将会非常精彩。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/levie/status/2134492217263935788",
+      "publishedAt": "2026-12-20T03:32:56.000Z",
+      "score": 106.77,
+      "engagement": {
+        "likes": 291,
+        "retweets": 17,
+        "replies": 79
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Foundation Models",
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2134383291226787907",
+      "type": "tweet",
+      "builder": "Thariq",
+      "title": "直播模式已开启！",
+      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive informat…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
+      "originalTitle": "streamer mode is live!",
+      "originalBody": "streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\n\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide https://t.co/JPjyVvcrI5 https://t.co/QxfQtv9378",
+      "translatedTitle": "直播模式已开启！",
+      "translatedBody": "主播模式已上线！不过我们发现，要让模型输出敏感信息其实相当困难，所以您可能看不到什么明显效果。\n\n我觉得主播模式下的侧边栏还可以做得更好，但目前还不清楚应该隐藏哪些内容。https://t.co/JPjyVvcrI5 https://t.co/QxfQtv9378",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/trq212/status/2134383291226787907",
+      "publishedAt": "2026-12-19T20:20:06.000Z",
+      "score": 91.35,
+      "engagement": {
+        "likes": 2421,
+        "retweets": 77,
+        "replies": 142
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2134193749857042681",
+      "type": "tweet",
+      "builder": "Aaron Levie",
+      "title": "市场显然低估了发展到今天所需的人才数量……",
+      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises. The d…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
+      "originalTitle": "The market is for sure under-appreciating how much talent will be necessary to go e…",
+      "originalBody": "The market is for sure under-appreciating how much talent will be necessary to go enable agents in enterprises. \n\nThe diffusion of agents into real workflows beyond coding won’t be able to happen without highly technical folks out there that are super AI-pilled and have an ability to drive change in organizations. \n\nAlmost every enterprise right now is constrained in some form in how they can keep up with AI, adopt the latest best practices, reengineer their workflows with AI, implement and maintain evals, let alone consider adding agent swarms, deal with cyber issues, post train models, and on and on. \n\nThis comes up in nearly every enterprise conversation I have. Companies of all sizes are going to need a ton of support to go and drive this change in general. You have to understand the tech, where it’s going, how to implement it, and understand the processes and change management necessary to get it adopted.\n\nGenerationally opportunity right now for those starting companies to do this, and for the folks getting trained up on being able to do this work. Definitely the era of the FDE right now.",
+      "translatedTitle": "市场显然低估了发展到今天所需的人才数量……",
+      "translatedBody": "市场显然低估了在企业中推广智能体所需的人才数量。\n\n如果没有那些精通人工智能技术、能够推动组织变革的高技能人才，智能体就无法渗透到编码之外的实际工作流程中。\n\n几乎所有企业目前都面临着某种程度的限制，难以跟上人工智能的发展步伐，难以采用最新的最佳实践，难以利用人工智能重构工作流程，难以实施和维护评估，更不用说考虑添加智能体集群、应对网络安全问题、发布训练模型等等了。\n\n这几乎是我与企业进行的所有对话中都会提到的问题。各种规模的公司都需要大量的支持才能推动这场变革。你必须了解这项技术，了解它的发展方向，了解如何实施它，以及了解推广应用所需的流程和变革管理。\n\n对于那些正在创业并接受相关培训的人来说，现在正是千载难逢的机会。现在绝对是全沙色涂装的时代。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/levie/status/2134193749857042681",
+      "publishedAt": "2026-12-19T07:46:56.000Z",
+      "score": 90.49,
+      "engagement": {
+        "likes": 1632,
+        "retweets": 152,
+        "replies": 288
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2134173987920113918",
+      "type": "tweet",
+      "builder": "Amjad Masad",
+      "title": "从字里行间来看，人工智能似乎即将使预训练变得至关重要……",
+      "summary": "Amjad Masad 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lo…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
+      "originalTitle": "Reading between the lines it seems like AI is about to make pretraining significant…",
+      "originalBody": "Reading between the lines it seems like AI is about to make pretraining significantly more efficient (cheaper) and lower barriers to entry.\n\nWhich is exciting, even if it’s gate-kept for now. https://t.co/NNMv3JMR7g",
+      "translatedTitle": "从字里行间来看，人工智能似乎即将使预训练变得至关重要……",
+      "translatedBody": "言外之意，人工智能似乎即将大幅提升预训练的效率（降低成本），并降低准入门槛。\n\n这令人兴奋，即便目前这项技术仍受到一些限制。https://t.co/NNMv3JMR7g",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/amasad/status/2134173987920113918",
+      "publishedAt": "2026-12-19T06:28:24.000Z",
+      "score": 64.33,
+      "engagement": {
+        "likes": 1533,
+        "retweets": 73,
+        "replies": 142
       },
       "matchedFocusAreas": [
         "Foundation Models"
@@ -46,182 +212,26 @@
       "sourceType": "x"
     },
     {
-      "id": "2133952036786110841",
+      "id": "2134383293135200449",
       "type": "tweet",
-      "builder": "Swyx",
-      "title": "我与 Atlassian 的渊源可以追溯到 2015 年的 IPO，当时我写了我的……",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis f…",
+      "builder": "Thariq",
+      "title": "我们提出的一个建议是，在 st… 中隐藏您置顶的聊天记录和自定义版块。",
+      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：one proposal we have is that is to hide your pinned chats and custom sections in streamer mode, or do what discord do…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my th…",
-      "originalBody": "My history with Atlassian goes all the way back to the 2015 IPO, when I wrote my then biggest-ever bull case thesis for why $TEAM was one of the most enduring SaaS businesses of all time, with an unstoppable revenue engine at $300m and growing.\n\nNow with $7.8B ARR in sight, their AI story is both new and surprisingly timeless — Context is king, Collaboration is still the solution, Teamwork (between humans and agents) is how we orchestrate, plan, and deliver the most important work of our lives. \n\none of my favorite learnings is how deeply they are dogfooding the entire AI native engineering process internally —* @eduardo_sonnino built a Story Factory that runs all of Atlassian's content creation, including a COMPLETE VIBE CLONE of @loom just for presentation purposes (because you can just do that now)\n\nThe problems are the same, but the solutions are new: @Jira now connects specs and team decisions to Claude Code/Codex/Cursor and tracks every session and loop, Teamwork Graph helps pull in context for 44% better quality with 48% fewer tokens, Rovo agents turn all that context into search and chat available on every surface.\n\nI'm honored to finally have @mcannonbrookes on the pod and to have him cosign @dexhorthy's No AI Slop manifesto for a better approach to AI Engineering, software quality, and teamwork between humans and agents!\n\n*yes, that's a human written emdash, screw the haters, i used it before it was slop and i will use it in defiance... with disclaimers",
-      "translatedTitle": "我与 Atlassian 的渊源可以追溯到 2015 年的 IPO，当时我写了我的……",
-      "translatedBody": "我与 Atlassian 的渊源可以追溯到 2015 年的 IPO。当时，我撰写了迄今为止最详尽的看涨报告，阐述了 $TEAM 为何能成为史上最具生命力的 SaaS 企业之一，其营收已达 3 亿美元且持续增长，势不可挡。\n\n如今，Atlassian 的年度经常性收入 (ARR) 已接近 78 亿美元，其人工智能发展历程既充满新意，又出人意料地经久不衰——情境至关重要，协作依然是关键，团队合作（人与智能体之间的合作）是我们组织、规划和完成人生中最重要工作的方式。\n\n我最喜欢的收获之一是他们内部对整个 AI 原生工程流程的深入实践——* @eduardo_sonnino 构建了一个故事工厂，用于运行 Atlassian 的所有内容创作，包括一个完全复刻 @loom 的 Vibe 版本，仅用于演示（因为现在完全可以这么做了）。\n\n问题依旧存在，但解决方案却焕然一新：@Jira 现在将规范和团队决策与 Claude Code/Codex/Cursor 连接起来，并跟踪每个会话和循环；Teamwork Graph 有助于提取上下文信息，从而在减少 48% 的标记的情况下，将质量提升 44%；Rovo 智能体将所有这些上下文信息转化为可在所有界面上使用的搜索和聊天功能。\n\n我很荣幸终于邀请到 @mcannonbrookes 做客播客，并让他共同签署 @dexhorthy 的“拒绝 AI 垃圾”宣言，以期找到更好的 AI 工程、软件质量以及人机协作的方法！\n\n*没错，这是人手写的破折号，管他什么喷子，我以前就用它，现在依然用，以此表达我的不满……但需加上免责声明。",
+      "originalTitle": "one proposal we have is that is to hide your pinned chats and custom sections in st…",
+      "originalBody": "one proposal we have is that is to hide your pinned chats and custom sections in streamer mode, or do what discord does and change the chat titles to only start with the first letter e.g. \"f...\"\n\nwhat do you guys think?",
+      "translatedTitle": "我们提出的一个建议是，在 st… 中隐藏您置顶的聊天记录和自定义版块。",
+      "translatedBody": "我们提出的一个方案是，在主播模式下隐藏置顶聊天和自定义版块，或者像 Discord 那样，将聊天标题改为仅以首字母开头，例如“f...”。\n\n你们觉得怎么样？",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2133952036786110841",
-      "publishedAt": "2026-12-18T15:46:27.000Z",
-      "score": 152.63,
+      "sourceUrl": "https://x.com/trq212/status/2134383293135200449",
+      "publishedAt": "2026-12-19T20:20:06.000Z",
+      "score": 52.96,
       "engagement": {
-        "likes": 86,
-        "retweets": 8,
-        "replies": 65
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2133949120301912506",
-      "type": "tweet",
-      "builder": "Claude",
-      "title": "EINDER 是 Boris Acket 的连载系列作品，探讨了控制与屈服之间的拉锯战。",
-      "summary": "Claude 的最新观点聚焦在可执行的一线经验：EINDER is Boris Acket’s ongoing series about the pull between control and surrender. For this edition, Boris used Cla…",
-      "whyItMatters": "Claude 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "EINDER is Boris Acket’s ongoing series about the pull between control and surrender.",
-      "originalBody": "EINDER is Boris Acket’s ongoing series about the pull between control and surrender. For this edition, Boris used Claude Code to build a 3D simulation, so he could sketch how the fabric might move before it was ever hung. https://t.co/69VvARK85O",
-      "translatedTitle": "EINDER 是 Boris Acket 的连载系列作品，探讨了控制与屈服之间的拉锯战。",
-      "translatedBody": "《EINDER》是鲍里斯·阿克特（Boris Acket）的系列作品，探讨控制与臣服之间的拉锯。在这一期中，鲍里斯使用Claude Code软件构建了一个3D模拟模型，以便在织物悬挂之前就能绘制出其动态效果。https://t.co/69VvARK85O",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/claudeai/status/2133949120301912506",
-      "publishedAt": "2026-12-18T15:34:51.000Z",
-      "score": 144.53,
-      "engagement": {
-        "likes": 4293,
-        "retweets": 201,
-        "replies": 292
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2133975780048937262",
-      "type": "tweet",
-      "builder": "Josh Woodward",
-      "title": "✅ Papercut 问题已修复：调整 Gemini 的语速。您现在可以设置语速……",
-      "summary": "Josh Woodward 的最新观点聚焦在可执行的一线经验：✅ Papercut fixed: adjust how fast Gemini talks You can now set the speaking speed between 0.75x and 2x in Settings >…",
-      "whyItMatters": "Josh Woodward 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "✅ Papercut fixed: adjust how fast Gemini talks You can now set the speaking speed b…",
-      "originalBody": "✅ Papercut fixed: adjust how fast Gemini talks\n\nYou can now set the speaking speed between 0.75x and 2x in Settings > Voice on Android and iOS. The speed applies to Gemini Live and anything Gemini reads aloud. Any 2x’ers out there? https://t.co/F3p55nSljz",
-      "translatedTitle": "✅ Papercut 问题已修复：调整 Gemini 的语速。您现在可以设置语速……",
-      "translatedBody": "✅ Papercut 问题已修复：Gemini 语速可调\n\n现在您可以在 Android 和 iOS 系统的“设置”>“语音”中设置 Gemini 的语速，范围为 0.75 倍至 2 倍。此语速设置适用于 Gemini Live 以及 Gemini 朗读的所有内容。有人喜欢 2 倍速吗？https://t.co/F3p55nSljz",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/joshwoodward/status/2133975780048937262",
-      "publishedAt": "2026-12-18T17:20:47.000Z",
-      "score": 132.17,
-      "engagement": {
-        "likes": 379,
-        "retweets": 20,
-        "replies": 40
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134027907999887617",
-      "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "Vercel Security Review 在上线后的前 6 周内，已修复了 110,000 多个漏洞。",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验：In its first 6 weeks, Vercel Security Review has fixed 110,000+ vulnerabilities. Of which 27,000 were critical or hig…",
-      "whyItMatters": "Guillermo Rauch 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "In its first 6 weeks, Vercel Security Review has fixed 110,000+ vulnerabilities.",
-      "originalBody": "In its first 6 weeks, Vercel Security Review has fixed 110,000+ vulnerabilities. Of which 27,000 were critical or high\n\nThe biggest W here is that we're preventing vulnerabilities from being shipped in the first place.\n\nOur ambition is to help you build perfect software https://t.co/eTPvp3Q5Hz",
-      "translatedTitle": "Vercel Security Review 在上线后的前 6 周内，已修复了 110,000 多个漏洞。",
-      "translatedBody": "Vercel 安全审查项目上线仅六周，就修复了超过 11 万个漏洞，其中 2.7 万个被评为严重或高危漏洞。\n\n最大的意义在于，我们从源头上阻止了漏洞的出现。\n\n我们的目标是帮助您构建完美的软件 https://t.co/eTPvp3Q5Hz",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2134027907999887617",
-      "publishedAt": "2026-12-18T20:47:56.000Z",
-      "score": 127.92,
-      "engagement": {
-        "likes": 122,
-        "retweets": 10,
-        "replies": 46
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134009075126161575",
-      "type": "tweet",
-      "builder": "Thibault Sottiaux",
-      "title": "ChatGPT 将在所有付费套餐中推出实时视频和音频功能。",
-      "summary": "Thibault Sottiaux 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and in…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Live video and audio rolling out to ChatGPT across all paid plans.",
-      "originalBody": "Live video and audio rolling out to ChatGPT across all paid plans. It's also a big upgrade in quality of voice and intelligence. Future is now. https://t.co/o71aw1AIiQ",
-      "translatedTitle": "ChatGPT 将在所有付费套餐中推出实时视频和音频功能。",
-      "translatedBody": "ChatGPT 现已面向所有付费套餐推出实时视频和音频功能。语音质量和智能水平也得到了大幅提升。未来已来。https://t.co/o71aw1AIiQ",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/thsottiaux/status/2134009075126161575",
-      "publishedAt": "2026-12-18T19:33:06.000Z",
-      "score": 69.99,
-      "engagement": {
-        "likes": 4049,
-        "retweets": 160,
-        "replies": 826
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134078960518762551",
-      "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "我对人工智能非常乐观，但到2027年，工作岗位被取代的现象将会非常严重……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：I am very optimistic about AI but job displacement is going to be very real in 2027 around the world. The reality is…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "I am very optimistic about AI but job displacement is going to be very real in 2027…",
-      "originalBody": "I am very optimistic about AI but job displacement is going to be very real in 2027 around the world. \n\nThe reality is that most white collar work at most companies AI can handle end to end or maybe you need 1/10th of the headcount to handle.\n\nLong term I hope it'll let us all have more fulfilling jobs. Short term there's going to be pain unfortunately.",
-      "translatedTitle": "我对人工智能非常乐观，但到2027年，工作岗位被取代的现象将会非常严重……",
-      "translatedBody": "我对人工智能非常乐观，但到2027年，全球范围内的工作岗位流失将是一个不容忽视的现实。\n\n现实情况是，大多数公司的大部分白领工作，人工智能完全可以胜任，或者只需要十分之一的人力就能完成。\n\n从长远来看，我希望人工智能能让我们拥有更有意义的工作。但遗憾的是，短期内肯定会经历一些阵痛。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2134078960518762551",
-      "publishedAt": "2026-12-19T00:10:48.000Z",
-      "score": 57.3,
-      "engagement": {
-        "likes": 377,
-        "retweets": 15,
-        "replies": 56
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134088547909210272",
-      "type": "tweet",
-      "builder": "Aditya Agarwal",
-      "title": "我 10 岁的孩子上周决定解决 P=NP 问题（这不是开玩笑）。",
-      "summary": "Aditya Agarwal 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：My 10-year old decided to solve P=NP last week (this is not a joke). This is obviously insane and silly....but at the…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "My 10-year old decided to solve P=NP last week (this is not a joke).",
-      "originalBody": "My 10-year old decided to solve P=NP last week (this is not a joke).\n\nThis is obviously insane and silly....but at the same time, kinda awesome?\n\nI found out when I noticed that my browser would keep on opening a new tab called \"P = NP Relay\".\n\nWhen I harassed him about it, he said that he needed to access \"all the accounts he could\".\n\nHis motivation? If that \"Anthropic dude\" could solve the Riemann Hypothesis (which his math teacher had told him about), then why couldn't he also solve a big problem? \n\nThis is exactly what I wish for my children: to realize that these AI systems can work with you to expand your ambition. You can do so much more. You are not limited.\n\nAll of us will face a profound choice in the coming years. Either revel in the glory of what is possible or be angry about what is taken away.\n\nAs always, the children already know the right path.",
-      "translatedTitle": "我 10 岁的孩子上周决定解决 P=NP 问题（这不是开玩笑）。",
-      "translatedBody": "我十岁的儿子上周决定解决 P=NP 问题（这不是开玩笑）。\n\n这显然很疯狂也很傻……但同时，又有点酷？\n\n我发现浏览器总是自动打开一个名为“P=NP Relay”的新标签页。\n\n我催促他的时候，他说他需要登录“所有能登录的账号”。\n\n他的动机是什么？如果那个“人择原理”的家伙能解决黎曼猜想（他的数学老师跟他讲过），那他为什么不能解决一个大问题呢？\n\n这正是我希望我的孩子们拥有的：意识到这些人工智能系统可以与你合作，拓展你的抱负。你可以做得更多。你没有限制。\n\n未来几年，我们所有人都将面临一个意义深远的选择。要么沉浸于可能性带来的荣耀，要么为失去的东西而愤怒。\n\n一如既往，孩子们已经知道正确的方向。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/adityaag/status/2134088547909210272",
-      "publishedAt": "2026-12-19T00:48:53.000Z",
-      "score": 52.49,
-      "engagement": {
-        "likes": 161,
-        "retweets": 4,
-        "replies": 17
+        "likes": 157,
+        "retweets": 1,
+        "replies": 36
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -230,9 +240,9 @@
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-19T06:25:00.447Z",
+    "upstreamGeneratedAt": "2026-12-20T06:25:51.553Z",
     "totalCandidates": 29,
-    "textQualifiedCandidates": 11,
+    "textQualifiedCandidates": 13,
     "selectedTweets": 8
   }
 }
