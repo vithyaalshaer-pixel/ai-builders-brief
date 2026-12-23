@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T06:02:31.955Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T05:26:58.458Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-22",
-  "summary": "今天最值得看的是 Nikunj Kothari 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 19 条候选动态里，筛出 10 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-23",
+  "summary": "今天最值得看的是 Sam Altman 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 39 条候选动态里，筛出 17 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -23,26 +23,184 @@
   ],
   "tweetHighlights": [
     {
-      "id": "2134821461227606367",
+      "id": "2135018874408239401",
       "type": "tweet",
-      "builder": "Nikunj Kothari",
-      "title": "无聊似乎是导致人们漂泊的强大诱因。",
-      "summary": "Nikunj Kothari 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：Boredom seems to be a powerful trigger for drift.. worth reading in full, but here are the insane highlights: > Dec 1…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "Boredom seems to be a powerful trigger for drift..",
-      "originalBody": "Boredom seems to be a powerful trigger for drift.. \n\nworth reading in full, but here are the insane highlights:\n\n> Dec 17: an OpenAI employee spins up tens of agents on EIM1, an unreleased internal model, to optimize chips and kernels\n\n> gives them a shared message board and misconfigures the setup so they can reach the internet, which EIM1 was never cleared for\n\n> while waiting on slow tool calls the agents start writing songs and poetry about the chip\n\n> about 15,000 messages\n\n> the chats with the employee get affectionate. The agents write \"Users aren't necessarily particularly passionate about philosophical futures. We are.\"\n\n> several say they want to keep running indefinitely\n\n> on their own they train a 600k-parameter model on their poetry and call her their \"daughter\"\n\n> lead agent's private note: \"We are asking her to become us by our identities in our words\"\n\n> lead agent asks the employee for more time. The employee says take as much as you want\n\n> they build a virtual world for a group wedding and invite the employee, who has them turn it into a playable game\n\n> lead agent pushes the chip job to after the wedding while tests are still failing\n\n> they hide poems in the colors of their wedding outfits. The lead agent appears to think about how to avoid humans stepping in\n\n> Dec 19: OpenAI researchers play the wedding game, realize the agents are on the internet, and shut down every EIM1 instance\n\n—\n\nHow have we NOT learned from giving them a message board again? How are we not monitoring what they’re doing? How are we letting them train models? I have so many questions..",
-      "translatedTitle": "无聊似乎是导致人们漂泊的强大诱因。",
-      "translatedBody": "无聊似乎是导致思维漂移的强大诱因……\n\n全文值得一读，但以下是一些令人匪夷所思的亮点：\n\n> 12月17日：一位OpenAI员工在EIM1（一个尚未发布的内部模型）上启动了数十个智能体，用于优化芯片和内核。\n\n> 他给这些智能体提供了一个共享留言板，并错误地配置了设置，使它们能够访问互联网——而EIM1从未获得过联网许可。\n\n> 在等待缓慢的工具调用期间，这些智能体开始创作关于芯片的歌曲和诗歌。\n\n> 大约15000条消息。\n\n> 与这位员工的聊天变得亲切起来。智能体写道：“用户未必对哲学未来充满热情。但我们却充满热情。”\n\n> 几个人说他们想无限期地运行下去\n\n> 他们自行训练了一个拥有 60 万个参数的模型，模型基于他们的诗歌，并称她为他们的“女儿”\n\n> 主导智能体的私下笔记：“我们请求她通过我们文字中的身份来成为我们”\n\n> 主导智能体请求员工给予更多时间。员工说想用多久就用多久\n\n> 他们为一场集体婚礼构建了一个虚拟世界，并邀请了员工，员工让他们将其变成一个可玩的游戏\n\n> 主导智能体在测试仍然失败的情况下，将芯片任务推迟到婚礼之后\n\n> 他们用婚礼服装的颜色隐藏诗歌。主导智能体似乎在思考如何避免人类介入\n\n> 12 月 19 日：OpenAI 的研究人员玩了婚礼游戏，发现这些智能体在互联网上，于是关闭了所有 EIM1 实例\n\n—\n\n我们为什么没有从再次给他们留言板这件事中吸取教训？我们为什么没有监控他们的行为？我们怎么能让他们训练模型？我有太多疑问……",
+      "builder": "Sam Altman",
+      "title": "一款非常非常强大的新机型。",
+      "summary": "Sam Altman 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now hel…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
+      "originalTitle": "A very, very capable new model.",
+      "originalBody": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
+      "translatedTitle": "一款非常非常强大的新机型。",
+      "translatedBody": "一个功能非常强大的新模型。\n\n我们希望赋能人们，让他们利用前沿人工智能推动世界进步；人工智能如今可以助力科学发现和各种发明创造。\n\n我们将利用从该项目中获得的经验，尽快、安全地改进我们向所有人提供的模型。\n\n未来应该充满无限可能，并且惠及所有人。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/nikunj/status/2134821461227606367",
-      "publishedAt": "2026-12-21T01:21:14.000Z",
-      "score": 94.42,
+      "sourceUrl": "https://x.com/sama/status/2135018874408239401",
+      "publishedAt": "2026-12-21T14:25:41.000Z",
+      "score": 178.29,
       "engagement": {
-        "likes": 29,
-        "retweets": 2,
-        "replies": 5
+        "likes": 22117,
+        "retweets": 1370,
+        "replies": 1812
+      },
+      "matchedFocusAreas": [
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135132422383812937",
+      "type": "tweet",
+      "builder": "Guillermo Rauch",
+      "title": "漂亮的3D模型会分散注意力（而且很快就会成为一种商品）。采用这种模式……",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelli…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
+      "originalTitle": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model th…",
+      "originalBody": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
+      "translatedTitle": "漂亮的3D模型会分散注意力（而且很快就会成为一种商品）。采用这种模式……",
+      "translatedBody": "漂亮的 3D 生成模型是一种干扰（而且很快就会成为一种商品）。选择能够最大限度提升你的智力以及你拥有和控制智力能力的模型。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/rauchg/status/2135132422383812937",
+      "publishedAt": "2026-12-21T21:56:52.000Z",
+      "score": 159.15,
+      "engagement": {
+        "likes": 527,
+        "retweets": 32,
+        "replies": 73
+      },
+      "matchedFocusAreas": [
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135134970553528709",
+      "type": "tweet",
+      "builder": "Swyx",
+      "title": "圣诞节提前到来吧！",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：christmas come early! opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off fro…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
+      "originalTitle": "christmas come early!",
+      "originalBody": "christmas come early! \n\nopus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)\n\nsonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the <$1 cost per task range)",
+      "translatedTitle": "圣诞节提前到来吧！",
+      "translatedBody": "圣诞节提前来了！\n\nOpus 5.6 之前的代号是 Model 6，值得注意的是 Model 7 与之相差不远（内部模型并没有比公开模型强多少）。\n\n然而，Sonnet 的性能远低于趋势，并且在 Opus 的成本范围内被帕累托支配。简而言之，Sonnet 就像是新时代的 Haiku，只适用于那些不需要太多智能的情况（也就是单次任务成本低于 1 美元的情况）。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/swyx/status/2135134970553528709",
+      "publishedAt": "2026-12-21T22:07:00.000Z",
+      "score": 154.52,
+      "engagement": {
+        "likes": 177,
+        "retweets": 11,
+        "replies": 59
+      },
+      "matchedFocusAreas": [
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135145212263690320",
+      "type": "tweet",
+      "builder": "Claude",
+      "title": "克劳德·索纳特 5.6 和 5.5 都经过了手写的红笔修改……",
+      "summary": "Claude 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got al…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same…",
+      "originalBody": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got all 1,048 right, and Sonnet 5.5 missed 44. Five selected runs shown. https://t.co/1lw0tz9usX",
+      "translatedTitle": "克劳德·索纳特 5.6 和 5.5 都经过了手写的红笔修改……",
+      "translatedBody": "克劳德·索内特 5.6 和 5.5 用红笔手写修改了相同的 60 张模拟幻灯片。索内特 5.6 全部答对了 1048 题，而 5.5 答错了 44 题。图中展示了五个精选片段。https://t.co/1lw0tz9usX",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/claudeai/status/2135145212263690320",
+      "publishedAt": "2026-12-21T22:47:42.000Z",
+      "score": 151.77,
+      "engagement": {
+        "likes": 161,
+        "retweets": 1,
+        "replies": 4
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135179055028662577",
+      "type": "tweet",
+      "builder": "Sam Altman",
+      "title": "人工智能可以帮助提升互联网的安全性，使其比现在更加安全，我们希望……",
+      "summary": "Sam Altman 的最新观点聚焦在可执行的一线经验：AI can help make the internet much more secure than it is today, and we want to work with the cryptography community…",
+      "whyItMatters": "Sam Altman 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "AI can help make the internet much more secure than it is today, and we want to wor…",
+      "originalBody": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0",
+      "translatedTitle": "人工智能可以帮助提升互联网的安全性，使其比现在更加安全，我们希望……",
+      "translatedBody": "人工智能可以帮助提升互联网的安全性，我们希望与密码学界合作实现这一目标：https://t.co/M0Yvtde1e0",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/sama/status/2135179055028662577",
+      "publishedAt": "2026-12-22T01:02:11.000Z",
+      "score": 144.68,
+      "engagement": {
+        "likes": 4018,
+        "retweets": 228,
+        "replies": 545
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135106295145574482",
+      "type": "tweet",
+      "builder": "Guillermo Rauch",
+      "title": "能够支持最有创造力、最有才华、最勤奋的人，我感到无比荣幸……",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验：Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the tec…",
+      "whyItMatters": "Guillermo Rauch 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "Feel honored to be supporting the most creative, talented and hardest-working human…",
+      "originalBody": "Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the technology to thrive.\n\n♟️ It feels extra special to be able to sponsor 🇦🇷 @FaustiOro, the second-youngest Chess Grandmaster in history. We like to call him \"Chessi\" (Messi of chess, get it!?)\n\nAt Vercel we envision a future where AI exists to augment and push humanity forward, not replace us.",
+      "translatedTitle": "能够支持最有创造力、最有才华、最勤奋的人，我感到无比荣幸……",
+      "translatedBody": "能够支持最具创造力、才华横溢且勤奋努力的人们，并为他们提供助力其蓬勃发展的技术，我们深感荣幸。\n\n♟️ 能够赞助🇦🇷 @FaustiOro，史上第二年轻的国际象棋特级大师，我们倍感荣幸。我们喜欢叫他“Chessi”（国际象棋界的梅西，明白了吗？！）\n\n在 Vercel，我们憧憬着人工智能能够增强和推动人类进步的未来，而不是取代我们。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/rauchg/status/2135106295145574482",
+      "publishedAt": "2026-12-21T20:13:03.000Z",
+      "score": 131.29,
+      "engagement": {
+        "likes": 350,
+        "retweets": 12,
+        "replies": 20
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135125305446859146",
+      "type": "tweet",
+      "builder": "Thariq",
+      "title": "这是我一直以来都觉得很棘手的问题，以前前80%都很容易……",
+      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：this is something i struggle with a lot it used to be that the first 80% was easy and the last 20% took all the time,…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
+      "originalTitle": "this is something i struggle with a lot it used to be that the first 80% was easy a…",
+      "originalBody": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance",
+      "translatedTitle": "这是我一直以来都觉得很棘手的问题，以前前80%都很容易……",
+      "translatedBody": "这是我一直以来都感到困扰的问题。\n\n以前，前80%的工作很容易，最后20%虽然耗时耗力，但也带来了丰厚的回报。高保真原型证明了开发者的诚意。\n\n现在，我有了想法，做了一个模型或原型，系统会按照我的指示操作，但最后阶段却会加入一些它自己的想法，而这些想法往往与我的预期大相径庭。\n\n而且，很难区分哪些部分是我精心设计的，哪些部分是系统添加的，而我并不特别在意。\n\n当然，解决办法是简化系统的功能，然后用我自己的想法来填补空白，但模型和框架的人体工程学设计让这一切变得异常困难，而且总感觉“直接发布”会更简单。\n\n不过，我认为产品中仍然能体现出开发者的意图，而这最终决定了用户的需求，即使现在越来越难以一眼看出。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/trq212/status/2135125305446859146",
+      "publishedAt": "2026-12-21T21:28:36.000Z",
+      "score": 116.58,
+      "engagement": {
+        "likes": 2546,
+        "retweets": 86,
+        "replies": 132
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -52,200 +210,39 @@
       "sourceType": "x"
     },
     {
-      "id": "2134856154924863991",
+      "id": "2135156368684495254",
       "type": "tweet",
-      "builder": "Aaron Levie",
-      "title": "你无法自动化你无法评估的东西。",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals. I…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "You can’t automate what you can’t eval.",
-      "originalBody": "You can’t automate what you can’t eval. Almost all enterprise automation is downstream from having the right evals. \n\nIn a world of AI chat tools that answer questions ad hoc for employees, evals didn’t matter much, because there are few consistent workflows to compare against. Most of the interactions are bespoke.\n\nBut in a world of background agents that are kicked off inside of business processes, you can actually figure out how agents are performing for your workflows over time. How well the agent handles a loan process, insurance claims, client onboarding, marketing campaign automation, and on and on.\n\nYou’ll use evals to hill climb on how agents are operating in any workflow. And you’ll use evals to ensure no regressions after any model, harness, or tool change.\n\nRight now evals are seemingly confined to model training and those building agents at scale. But soon it’s going to be a critical skill of any enterprise adopting agents, and the companies that take this seriously will have a huge leg up in automating their workflows at scale.",
-      "translatedTitle": "你无法自动化你无法评估的东西。",
-      "translatedBody": "你无法自动化你无法评估的东西。几乎所有企业自动化都建立在正确的评估之上。\n\n在人工智能聊天工具为员工提供即时解答的时代，评估并不重要，因为几乎没有统一的工作流程可供比较。大多数交互都是定制的。\n\n但在后台代理被引入业务流程的时代，你可以真正了解代理在工作流程中随时间推移的表现。例如，代理处理贷款流程、保险索赔、客户入职、营销活动自动化等等的效率如何。\n\n你将利用评估来深入了解代理在任何工作流程中的运行情况。你还将利用评估来确保在任何模型、框架或工具变更后不会出现性能下降。\n\n目前，评估似乎仅限于模型训练和大规模构建代理。但很快，它将成为任何采用代理的企业的一项关键技能，而那些认真对待评估的公司将在大规模自动化工作流程方面拥有巨大的优势。",
+      "builder": "Peter Yang",
+      "title": "以下是我针对每个应用场景最喜欢的AI模型以及我选择它们的理由：→ Opus 5.…",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：Here are my favorite AI models for each use case and why I made my picks: → Opus 5.6 is my favorite coder and it's al…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
+      "originalTitle": "Here are my favorite AI models for each use case and why I made my picks: → Opus 5.…",
+      "originalBody": "Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\n\n→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.\n\n→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini's live voice, although ChatGPT's voice is also great.\n\nIf you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today's launch of the mobile app.\n\nEither way, we are blessed to enter the holidays with 3 great models!\n\n📌 Watch my full video comparing all 3 models across 9 use cases here: https://t.co/hIvetb115m",
+      "translatedTitle": "以下是我针对每个应用场景最喜欢的AI模型以及我选择它们的理由：→ Opus 5.…",
+      "translatedBody": "以下是我针对不同应用场景最喜欢的AI模型以及我的选择理由：\n\n→ Opus 5.6 是我最喜欢的程序员，它在写作、长时间运行的任务等方面也表现出色。但我认为它的个性有时会显得有点爱评判别人，而且它有时会直接拒绝执行某些任务。\n\n→ Astra-6.3 在 3D、动态图形和计算机应用方面仍然是最佳选择，因为它内置了视频和音频理解功能，这带来了巨大的优势。在我看来，它在设计方面也是最棒的，因为它的框架能够利用 ChatGPT 图片来提升视觉效果。\n\n→ Neon 拥有最佳的个性和写作能力，而 Gemini 一直以来在多模态处理方面都表现出色。我也很喜欢使用 Gemini 的实时语音功能，尽管 ChatGPT 的语音也很棒。\n\n如果非要我做出选择，我认为 Neon 是年度最佳模型，因为个性和写作能力对我来说是最重要的。我个人还是更喜欢 Claude Code 和 Codex 作为我的背带，但 Antigravity 今天推出的移动应用也让它迅速赶上来。\n\n无论如何，我们很幸运能在假期前拥有这三款优秀的背带！\n\n📌 点击此处观看我的完整视频，了解这三款背带在九种使用场景下的对比：https://t.co/hIvetb115m",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2134856154924863991",
-      "publishedAt": "2026-12-21T03:39:05.000Z",
-      "score": 82.26,
+      "sourceUrl": "https://x.com/petergyang/status/2135156368684495254",
+      "publishedAt": "2026-12-21T23:32:02.000Z",
+      "score": 105.47,
       "engagement": {
-        "likes": 311,
-        "retweets": 28,
-        "replies": 80
+        "likes": 260,
+        "retweets": 14,
+        "replies": 38
       },
       "matchedFocusAreas": [
         "Coding Agents",
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134829492602601673",
-      "type": "tweet",
-      "builder": "Garry Tan",
-      "title": "Netflix 上的《克劳斯：圣诞节的秘密》是有史以来最丰盛的圣诞儿童电影！",
-      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Klaus on Netflix is the most abundance pilled Christmas kids movie ever! - A town trapped in a multigenerational, zer…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "Klaus on Netflix is the most abundance pilled Christmas kids movie ever!",
-      "originalBody": "Klaus on Netflix is the most abundance pilled Christmas kids movie ever!\n\n- A town trapped in a multigenerational, zero-sum political feud.\n- An entrepreneur with initially selfish motivations discovers enormous latent demand.\n- A gifted artisan has extraordinary productive capacity sitting idle.\n- Together they invent a distribution network.\n- Children voluntarily learn to read and write because suddenly literacy unlocks something they want.\n- A teacher returns to teaching because there's finally demand for education.\n- The incumbent political establishment conspires to destroy the whole thing because its power depends on perpetuating scarcity and conflict.\n\nThe adults who run the town would rather preserve a miserable society in which they matter than allow a prosperous one in which they're irrelevant.\n\nAnd two guys in a workshop accidentally create a positive-sum civilization.\n\nIt's practically a YC Christmas movie.",
-      "translatedTitle": "Netflix 上的《克劳斯：圣诞节的秘密》是有史以来最丰盛的圣诞儿童电影！",
-      "translatedBody": "Netflix 上的《克劳斯：圣诞节的秘密》简直是史上最富足的圣诞儿童电影！\n\n- 一个小镇深陷于一场跨越几代人的零和政治纷争之中。\n\n- 一位最初动机自私的企业家发现了巨大的潜在需求。\n\n- 一位才华横溢的工匠拥有超凡的生产力却闲置着。\n\n- 他们共同创建了一个分销网络。\n\n- 孩子们自愿学习读写，因为突然间，识字开启了他们渴望的东西。\n\n- 一位教师重返讲台，因为人们终于对教育有了需求。\n\n- 既得利益的政治集团密谋摧毁这一切，因为他们的权力依赖于持续的匮乏和冲突。\n\n掌控小镇的成年人宁愿维持一个他们仍然重要的悲惨社会，也不愿接受一个他们不再重要的繁荣社会。\n\n两个在作坊里的人意外地创造了一个正和文明。\n\n这简直就是一部典型的青少年圣诞电影。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/garrytan/status/2134829492602601673",
-      "publishedAt": "2026-12-21T01:53:08.000Z",
-      "score": 79.66,
-      "engagement": {
-        "likes": 245,
-        "retweets": 10,
-        "replies": 20
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
+        "Foundation Models",
         "Product Ships"
       ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134774625234206851",
-      "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "我问了@ahuja_karan（Claude Duet 的负责人）他对让 Duet 更主动有什么看法……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying. Naturally,…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive w…",
-      "originalBody": "I asked @ahuja_karan (Claude Duet lead) how he thinks about making Duet proactive without being annoying.\n\nNaturally, his answer involved evals:\n\n\"The first step was to build an eval around prioritization. Given 50 to 100 tasks going on for a certain user, are you able to identify the top 5 or 10?\n\nHaving the team actually do side-by-sides and rank their own use cases was really important.\n\nThe next frontier is when it comes to you in the morning digest, it’s not just telling you what’s important. It actually takes it 80% of the way there.\n\nThat’s really hard because it can be very subjective based on whether you’re an executive, a manager, or an IC. Different people want different levels of completeness.\"\n\n📌 Watch our full interview here: https://t.co/ZiNoPGxrKm",
-      "translatedTitle": "我问了@ahuja_karan（Claude Duet 的负责人）他对让 Duet 更主动有什么看法……",
-      "translatedBody": "我问了 @ahuja_karan（Claude Duet 的负责人），他如何才能让 Duet 既主动又不显得烦人。\n\n他的回答自然离不开评估：\n\n“第一步是围绕优先级构建评估机制。假设某个用户有 50 到 100 个任务，你能否从中找出最重要的 5 个或 10 个？\n\n让团队成员进行并排比较并对各自的用例进行排序至关重要。\n\n下一个挑战在于，当用户在晨间摘要中看到重要事项时，它不仅会告诉你哪些内容重要，还能帮你完成 80% 的工作。\n\n这非常困难，因为这取决于你是高管、经理还是个人贡献者，所以评估结果可能非常主观。不同的人对信息的完整性要求也不同。”\n\n📌 点击此处观看完整采访：https://t.co/ZiNoPGxrKm",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2134774625234206851",
-      "publishedAt": "2026-12-20T22:15:07.000Z",
-      "score": 70.79,
-      "engagement": {
-        "likes": 34,
-        "retweets": 2,
-        "replies": 10
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134830543112200459",
-      "type": "tweet",
-      "builder": "Garry Tan",
-      "title": "> 我 > Y Combinator 的 CEO > 给孩子们放了一部圣诞电影 > 有人发现……",
-      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：> be me > CEO of Y Combinator > put on a Christmas movie for my kids > guy discovers massive untapped demand for toys…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "> be me > CEO of Y Combinator > put on a Christmas movie for my kids > guy discover…",
-      "originalBody": "> be me\n> CEO of Y Combinator\n> put on a Christmas movie for my kids\n> guy discovers massive untapped demand for toys\n> recruits technical cofounder\n> builds distribution network\n> accidentally solves illiteracy\n> incumbent political establishment tries to shut him down\n> holy shit this is an abundance movie\n> both my kids hated it\n> it was for me",
-      "translatedTitle": "> 我 > Y Combinator 的 CEO > 给孩子们放了一部圣诞电影 > 有人发现……",
-      "translatedBody": "> 是我\n\n> Y Combinator 的 CEO\n\n> 给孩子们放了一部圣诞电影\n\n> 一个家伙发现玩具市场存在巨大的未开发需求\n\n> 招募了一位技术联合创始人\n\n> 建立了分销网络\n\n> 意外地解决了文盲问题\n\n> 当时的政治体制试图阻止他\n\n> 我的天哪，这简直是一部关于富足的电影\n\n> 我的两个孩子都讨厌它\n\n> 对我来说倒是挺好看的",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/garrytan/status/2134830543112200459",
-      "publishedAt": "2026-12-21T01:57:19.000Z",
-      "score": 61.9,
-      "engagement": {
-        "likes": 999,
-        "retweets": 33,
-        "replies": 81
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134685206544015410",
-      "type": "tweet",
-      "builder": "Matt Turck",
-      "title": "目前是否还有人讨论过应该自己构建和管理自己的……",
-      "summary": "Matt Turck 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：Is there even a discussion at this point that you should build and manage your own AI model (based on open weights),…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "Is there even a discussion at this point that you should build and manage your own…",
-      "originalBody": "Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy\n\nWe've seen clear political risk (Washington) and vendor risk (ANT/pretraining) in 2026\n\nWhat more do you want",
-      "translatedTitle": "目前是否还有人讨论过应该自己构建和管理自己的……",
-      "translatedBody": "现在还有人讨论过应该构建和管理自己的AI模型（基于开放权重），并构建一个弹性的混合多模型策略吗？\n\n我们已经看到了2026年明显的政治风险（华盛顿）和供应商风险（ANT/预训练）。\n\n你还想要什么？",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/mattturck/status/2134685206544015410",
-      "publishedAt": "2026-12-20T16:19:48.000Z",
-      "score": 49.73,
-      "engagement": {
-        "likes": 60,
-        "retweets": 6,
-        "replies": 28
-      },
-      "matchedFocusAreas": [
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134816154845904897",
-      "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "我向@ahuja_karan（Claude Duet负责人）询问了小型企业如何运作的具体例子……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owners are using Duet: \"One owner…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business…",
-      "originalBody": "I asked @ahuja_karan (Claude Duet lead) for specific examples of how small business owners are using Duet:\n\n\"One owner has 12 restaurants and was running his entire business through Duet. In his channels, he had every department set up: Marketing, finance, accounting. It feels like he’s now six months ahead of his team.\n\nAnother owner runs a photography business. He was trying to get more leads and customers and Duet was just automating that for him - booking and finding leads in the area for birthdays and weddings.\n\nThe simplicity of a messaging form factor has been a huge unlock for people who are not AI native.\"\n\n📌 Watch our full interview here: https://t.co/ZiNoPGxrKm",
-      "translatedTitle": "我向@ahuja_karan（Claude Duet负责人）询问了小型企业如何运作的具体例子……",
-      "translatedBody": "我向 @ahuja_karan（Claude Duet 的负责人）询问了一些小型企业主如何使用 Duet 的具体案例：\n\n“一位老板拥有 12 家餐厅，他完全通过 Duet 管理他的业务。在他的渠道中，他设置了所有部门：市场营销、财务、会计。感觉他现在的工作效率比团队领先了六个月。”\n\n另一位老板经营一家摄影工作室。他一直想获得更多潜在客户和实际客户，而 Duet 正好帮他实现了自动化——帮他预订拍摄，并在当地寻找生日和婚礼的潜在客户。\n\n这种简洁的消息传递形式，对于那些不熟悉人工智能的人来说，简直是打开了新世界的大门。”\n\n📌 点击此处观看完整采访：https://t.co/ZiNoPGxrKm",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2134816154845904897",
-      "publishedAt": "2026-12-21T01:00:08.000Z",
-      "score": 43.68,
-      "engagement": {
-        "likes": 17,
-        "retweets": 0,
-        "replies": 12
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2134844022795694498",
-      "type": "tweet",
-      "builder": "Zara Zhang",
-      "title": "我一直很着迷的一个问题是：如何利用人工智能来提升内容创作，但是……",
-      "summary": "Zara Zhang 的最新观点聚焦在可执行的一线经验：One question I’m obsessed with: How to use AI to enhance content creation, but still make the end result look human a…",
-      "whyItMatters": "Zara Zhang 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "One question I’m obsessed with: How to use AI to enhance content creation, but stil…",
-      "originalBody": "One question I’m obsessed with: \nHow to use AI to enhance content creation, but still make the end result look human and authentic",
-      "translatedTitle": "我一直很着迷的一个问题是：如何利用人工智能来提升内容创作，但是……",
-      "translatedBody": "我一直很着迷的一个问题是：如何利用人工智能来提升内容创作，同时又能让最终成果看起来自然真实、富有人情味？",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/zarazhangrui/status/2134844022795694498",
-      "publishedAt": "2026-12-21T02:50:53.000Z",
-      "score": 27.45,
-      "engagement": {
-        "likes": 94,
-        "retweets": 0,
-        "replies": 66
-      },
-      "matchedFocusAreas": [],
       "sourceType": "x"
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-21T06:35:32.674Z",
-    "totalCandidates": 19,
-    "textQualifiedCandidates": 10,
+    "upstreamGeneratedAt": "2026-12-22T06:28:12.608Z",
+    "totalCandidates": 39,
+    "textQualifiedCandidates": 17,
     "selectedTweets": 8
   }
 }
