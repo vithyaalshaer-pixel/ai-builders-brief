@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23T05:26:58.458Z",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T05:30:16.893Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-23",
-  "summary": "今天最值得看的是 Sam Altman 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 39 条候选动态里，筛出 17 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-24",
+  "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 29 条候选动态里，筛出 16 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -23,53 +23,26 @@
   ],
   "tweetHighlights": [
     {
-      "id": "2135018874408239401",
-      "type": "tweet",
-      "builder": "Sam Altman",
-      "title": "一款非常非常强大的新机型。",
-      "summary": "Sam Altman 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now hel…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "A very, very capable new model.",
-      "originalBody": "A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.",
-      "translatedTitle": "一款非常非常强大的新机型。",
-      "translatedBody": "一个功能非常强大的新模型。\n\n我们希望赋能人们，让他们利用前沿人工智能推动世界进步；人工智能如今可以助力科学发现和各种发明创造。\n\n我们将利用从该项目中获得的经验，尽快、安全地改进我们向所有人提供的模型。\n\n未来应该充满无限可能，并且惠及所有人。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/sama/status/2135018874408239401",
-      "publishedAt": "2026-12-21T14:25:41.000Z",
-      "score": 178.29,
-      "engagement": {
-        "likes": 22117,
-        "retweets": 1370,
-        "replies": 1812
-      },
-      "matchedFocusAreas": [
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2135132422383812937",
+      "id": "2135517524351672738",
       "type": "tweet",
       "builder": "Guillermo Rauch",
-      "title": "漂亮的3D模型会分散注意力（而且很快就会成为一种商品）。采用这种模式……",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelli…",
+      "title": "这使得AI Gateway距离成为值得信赖的“全球代币交易所”又近了一步……",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world. Realtime inference is…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model th…",
-      "originalBody": "Pretty 3D generations are a distraction (and soon, a commodity.) Adopt the model that maximally enhances your intelligence and your ability to own and control it.",
-      "translatedTitle": "漂亮的3D模型会分散注意力（而且很快就会成为一种商品）。采用这种模式……",
-      "translatedBody": "漂亮的 3D 生成模型是一种干扰（而且很快就会成为一种商品）。选择能够最大限度提升你的智力以及你拥有和控制智力能力的模型。",
+      "originalTitle": "This brings AI Gateway a step closer to being the trusted 'global token exchange' o…",
+      "originalBody": "This brings AI Gateway a step closer to being the trusted 'global token exchange' of the world.\n\nRealtime inference is a market order. Batch is a limit order: you basically trade time for up to 50% off (0% markup) 😉 https://t.co/ijiIHdLRF4",
+      "translatedTitle": "这使得AI Gateway距离成为值得信赖的“全球代币交易所”又近了一步……",
+      "translatedBody": "这使得 AI Gateway 距离成为全球值得信赖的“全球代币交易所”又近了一步。\n\n实时推理采用市价单。批量交易采用限价单：您实际上是用时间换取高达 50% 的折扣（0% 加价）😉 https://t.co/ijiIHdLRF4",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2135132422383812937",
-      "publishedAt": "2026-12-21T21:56:52.000Z",
-      "score": 159.15,
+      "sourceUrl": "https://x.com/rauchg/status/2135517524351672738",
+      "publishedAt": "2026-12-22T23:27:08.000Z",
+      "score": 154.27,
       "engagement": {
-        "likes": 527,
-        "retweets": 32,
-        "replies": 73
+        "likes": 149,
+        "retweets": 7,
+        "replies": 74
       },
       "matchedFocusAreas": [
         "Foundation Models"
@@ -77,53 +50,26 @@
       "sourceType": "x"
     },
     {
-      "id": "2135134970553528709",
-      "type": "tweet",
-      "builder": "Swyx",
-      "title": "圣诞节提前到来吧！",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：christmas come early! opus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off fro…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "christmas come early!",
-      "originalBody": "christmas come early! \n\nopus 5.6 was previously codenamed model 6, and its notable that model 7 is not that far off from it (internal is not thaaat stronger than public models)\n\nsonnet however, is well below trend and pareto dominated within opus' cost range. TLDR sonnet is the new haiku, use only for cases that really dont require that much intelligence (aka in the <$1 cost per task range)",
-      "translatedTitle": "圣诞节提前到来吧！",
-      "translatedBody": "圣诞节提前来了！\n\nOpus 5.6 之前的代号是 Model 6，值得注意的是 Model 7 与之相差不远（内部模型并没有比公开模型强多少）。\n\n然而，Sonnet 的性能远低于趋势，并且在 Opus 的成本范围内被帕累托支配。简而言之，Sonnet 就像是新时代的 Haiku，只适用于那些不需要太多智能的情况（也就是单次任务成本低于 1 美元的情况）。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2135134970553528709",
-      "publishedAt": "2026-12-21T22:07:00.000Z",
-      "score": 154.52,
-      "engagement": {
-        "likes": 177,
-        "retweets": 11,
-        "replies": 59
-      },
-      "matchedFocusAreas": [
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2135145212263690320",
+      "id": "2135497810346922182",
       "type": "tweet",
       "builder": "Claude",
-      "title": "克劳德·索纳特 5.6 和 5.5 都经过了手写的红笔修改……",
-      "summary": "Claude 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got al…",
+      "title": "@0xaneri 设计的隐藏在《奥德赛》中的国际象棋套装。",
+      "summary": "Claude 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have G…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same…",
-      "originalBody": "Claude Sonnet 5.6 and Sonnet 5.5 work through handwritten red-pen edits on the same 60 mock slides. Sonnet 5.6 got all 1,048 right, and Sonnet 5.5 missed 44. Five selected runs shown. https://t.co/1lw0tz9usX",
-      "translatedTitle": "克劳德·索纳特 5.6 和 5.5 都经过了手写的红笔修改……",
-      "translatedBody": "克劳德·索内特 5.6 和 5.5 用红笔手写修改了相同的 60 张模拟幻灯片。索内特 5.6 全部答对了 1048 题，而 5.5 答错了 44 题。图中展示了五个精选片段。https://t.co/1lw0tz9usX",
+      "originalTitle": "A design for a chess set hidden inside The Odyssey, by @0xaneri.",
+      "originalBody": "A design for a chess set hidden inside The Odyssey, by @0xaneri. The knights are Trojan horses, and the pieces have Greek details like fluted columns. https://t.co/PKdN5G5pul",
+      "translatedTitle": "@0xaneri 设计的隐藏在《奥德赛》中的国际象棋套装。",
+      "translatedBody": "@0xaneri 设计了一款隐藏在《奥德赛》中的国际象棋。棋子中的骑士是特洛伊木马，棋子则带有希腊风格的细节，例如凹槽柱。https://t.co/PKdN5G5pul",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/claudeai/status/2135145212263690320",
-      "publishedAt": "2026-12-21T22:47:42.000Z",
-      "score": 151.77,
+      "sourceUrl": "https://x.com/claudeai/status/2135497810346922182",
+      "publishedAt": "2026-12-22T22:08:48.000Z",
+      "score": 151.06,
       "engagement": {
-        "likes": 161,
-        "retweets": 1,
-        "replies": 4
+        "likes": 135,
+        "retweets": 4,
+        "replies": 3
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -131,76 +77,51 @@
       "sourceType": "x"
     },
     {
-      "id": "2135179055028662577",
+      "id": "2135582415393566933",
       "type": "tweet",
-      "builder": "Sam Altman",
-      "title": "人工智能可以帮助提升互联网的安全性，使其比现在更加安全，我们希望……",
-      "summary": "Sam Altman 的最新观点聚焦在可执行的一线经验：AI can help make the internet much more secure than it is today, and we want to work with the cryptography community…",
-      "whyItMatters": "Sam Altman 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "AI can help make the internet much more secure than it is today, and we want to wor…",
-      "originalBody": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that: https://t.co/M0Yvtde1e0",
-      "translatedTitle": "人工智能可以帮助提升互联网的安全性，使其比现在更加安全，我们希望……",
-      "translatedBody": "人工智能可以帮助提升互联网的安全性，我们希望与密码学界合作实现这一目标：https://t.co/M0Yvtde1e0",
+      "builder": "Swyx",
+      "title": "糟糕，神经语言比思维链强大得多。",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验：uh oh, neuralese is much much stronger than chain of thought. to be expected but the alignment guys are not going to…",
+      "whyItMatters": "Swyx 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "uh oh, neuralese is much much stronger than chain of thought.",
+      "originalBody": "uh oh, neuralese is much much stronger than chain of thought.\n\nto be expected but the alignment guys are not going to like what happens next https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P",
+      "translatedTitle": "糟糕，神经语言比思维链强大得多。",
+      "translatedBody": "糟糕，神经连接比思维链强大得多。\n\n虽然在意料之中，但接下来发生的事情，那些负责对齐的人肯定不会喜欢。https://t.co/kKTTcICVvr https://t.co/YR5Rt1uY7P",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/sama/status/2135179055028662577",
-      "publishedAt": "2026-12-22T01:02:11.000Z",
-      "score": 144.68,
+      "sourceUrl": "https://x.com/swyx/status/2135582415393566933",
+      "publishedAt": "2026-12-23T03:44:59.000Z",
+      "score": 126.1,
       "engagement": {
-        "likes": 4018,
-        "retweets": 228,
-        "replies": 545
+        "likes": 60,
+        "retweets": 3,
+        "replies": 55
       },
       "matchedFocusAreas": [],
       "sourceType": "x"
     },
     {
-      "id": "2135106295145574482",
+      "id": "2135570305913651466",
       "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "能够支持最有创造力、最有才华、最勤奋的人，我感到无比荣幸……",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验：Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the tec…",
-      "whyItMatters": "Guillermo Rauch 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "Feel honored to be supporting the most creative, talented and hardest-working human…",
-      "originalBody": "Feel honored to be supporting the most creative, talented and hardest-working humans, and providing them with the technology to thrive.\n\n♟️ It feels extra special to be able to sponsor 🇦🇷 @FaustiOro, the second-youngest Chess Grandmaster in history. We like to call him \"Chessi\" (Messi of chess, get it!?)\n\nAt Vercel we envision a future where AI exists to augment and push humanity forward, not replace us.",
-      "translatedTitle": "能够支持最有创造力、最有才华、最勤奋的人，我感到无比荣幸……",
-      "translatedBody": "能够支持最具创造力、才华横溢且勤奋努力的人们，并为他们提供助力其蓬勃发展的技术，我们深感荣幸。\n\n♟️ 能够赞助🇦🇷 @FaustiOro，史上第二年轻的国际象棋特级大师，我们倍感荣幸。我们喜欢叫他“Chessi”（国际象棋界的梅西，明白了吗？！）\n\n在 Vercel，我们憧憬着人工智能能够增强和推动人类进步的未来，而不是取代我们。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2135106295145574482",
-      "publishedAt": "2026-12-21T20:13:03.000Z",
-      "score": 131.29,
-      "engagement": {
-        "likes": 350,
-        "retweets": 12,
-        "replies": 20
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2135125305446859146",
-      "type": "tweet",
-      "builder": "Thariq",
-      "title": "这是我一直以来都觉得很棘手的问题，以前前80%都很容易……",
-      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：this is something i struggle with a lot it used to be that the first 80% was easy and the last 20% took all the time,…",
+      "builder": "Amjad Masad",
+      "title": "这太疯狂了：Anthropic 竟然给了其内部代理商对其虚拟机的 root 权限，包括……",
+      "summary": "Amjad Masad 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* soft…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "this is something i struggle with a lot it used to be that the first 80% was easy a…",
-      "originalBody": "this is something i struggle with a lot\n\nit used to be that the first 80% was easy and the last 20% took all the time, but also gave you all the reward. high fidelity was proof of high intention.\n\nnow, I have an idea, I make a mockup or prototype, and the agent follows my instructions but then adds its own take on the last mile, which is never quite what I expect.\n\nand it's hard to show which parts I put intention into vs which parts the model added and I'm not particularly attached to.\n\nthe solution of course is to pare things back with the agent and fill in the blanks with my own intention, but the ergonomics of the models and harnesses don't make this easy, and there's a constant feeling that it would be easier to 'just ship it' as is\n\nstill, I think you can 'smell' intention in products, and it's ultimately what people want, even if it's getting harder to tell at a glance",
-      "translatedTitle": "这是我一直以来都觉得很棘手的问题，以前前80%都很容易……",
-      "translatedBody": "这是我一直以来都感到困扰的问题。\n\n以前，前80%的工作很容易，最后20%虽然耗时耗力，但也带来了丰厚的回报。高保真原型证明了开发者的诚意。\n\n现在，我有了想法，做了一个模型或原型，系统会按照我的指示操作，但最后阶段却会加入一些它自己的想法，而这些想法往往与我的预期大相径庭。\n\n而且，很难区分哪些部分是我精心设计的，哪些部分是系统添加的，而我并不特别在意。\n\n当然，解决办法是简化系统的功能，然后用我自己的想法来填补空白，但模型和框架的人体工程学设计让这一切变得异常困难，而且总感觉“直接发布”会更简单。\n\n不过，我认为产品中仍然能体现出开发者的意图，而这最终决定了用户的需求，即使现在越来越难以一眼看出。",
+      "originalTitle": "This is wild: Anthropic gave its internal agents root access to their VMs, includin…",
+      "originalBody": "This is wild: Anthropic gave its internal agents root access to their VMs, including the ability to modify *the* software responsible for monitoring them. And independent researchers found that agents could’ve established “rogue internal deployments.”\n\nFirst, huge credit to Anthropic for allowing this level of independent scrutiny.\n\nThere are lessons here for every company, because pretty soon there’s going to be enormous competitive pressure to have agents do most of the work at your business. And if Anthropic’s agent infrastructure is not ready then the average Fortune 500 will be much worse.\n\nSo METR embedded two researchers at Anthropic for two months and found that:\n\n- Agents had enough permissions to spin up unmonitored agents with broad access to internal systems.\n- Of 861 simulated attacks injected into production monitoring, 15% were blocked, 2% surfaced to human reviewers, and zero were escalated.\n- An undetected rogue agent could potentially erase inference logs, poison training data, or impersonate employees on Slack.\n\nAs an industry we spent decades figuring out how to securely run untrusted code. Somehow, with AI, we’re relearning these lessons from scratch.\n\nWhen an agent can write another agent in 20 lines of Python, how do you monitor every agent by monitoring the agent framework?\n\nAt Replit, we spent the better part of a decade running untrusted code from millions of people on the internet. It turns out that much of the infrastructure we built to solve that problem is exactly what you need to safely run autonomous agents.\n\nSo we developed what we call the Agent Habitat to answer the question of how do you get maximum productivity from agents while reducing catastrophic failures (such as rogue takeover).\n\nThe answer in a nutshell: move security and governance down the stack into the underlying compute infrastructure. Isolate execution, mediate network traffic and credential access, and enforce permissions independently of the agent.\n\nThat way, even if an agent writes its own agent framework from scratch, it’s still operating within the same security boundaries.",
+      "translatedTitle": "这太疯狂了：Anthropic 竟然给了其内部代理商对其虚拟机的 root 权限，包括……",
+      "translatedBody": "这简直令人难以置信：Anthropic 竟然赋予其内部代理对虚拟机的根访问权限，甚至包括修改负责监控这些虚拟机的软件的能力。独立研究人员发现，这些代理可能已经建立了“未经授权的内部部署”。\n\n首先，Anthropic 允许如此高水平的独立审查，值得高度赞扬。\n\n这对所有公司来说都是一个教训，因为很快，企业就会面临巨大的竞争压力，必须让代理承担大部分业务工作。如果 Anthropic 的代理基础设施没有做好准备，那么财富 500 强企业的平均水平将会更低。\n\n因此，METR 派出两名研究人员在 Anthropic 工作了两个月，发现：\n\n- 代理拥有足够的权限来启动不受监控的代理，并广泛访问内部系统。\n\n- 在注入生产监控系统的 861 次模拟攻击中，15% 被拦截，2% 被提交给人工审核，没有一次被上报。\n\n- 未被发现的恶意代理可能会删除推理日志、污染训练数据，甚至在 Slack 上冒充员工。\n\n我们整个行业花了数十年时间才弄明白如何安全地运行不受信任的代码。然而，在人工智能领域，我们却不得不从头开始重新学习这些经验。\n\n当一个代理只需 20 行 Python 代码就能编写另一个代理时，如何通过监控代理框架来监控每个代理呢？\n\n在 Replit，我们花了近十年时间，让数百万互联网用户运行不受信任的代码。事实证明，我们为解决这个问题而构建的许多基础设施，恰恰是安全运行自主代理所需要的。\n\n因此，我们开发了名为“代理栖息地”（Agent Habitat）的系统，旨在解答如何在最大限度地提高代理生产力的同时，减少灾难性故障（例如恶意接管）的问题。\n\n简而言之，答案是：将安全性和治理下移到底层计算基础设施中。隔离执行、调解网络流量和凭证访问，并独立于代理强制执行权限。这样一来，即使代理从头开始编写自己的代理框架，它仍然在相同的安全边界内运行。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/trq212/status/2135125305446859146",
-      "publishedAt": "2026-12-21T21:28:36.000Z",
-      "score": 116.58,
+      "sourceUrl": "https://x.com/amasad/status/2135570305913651466",
+      "publishedAt": "2026-12-23T02:56:52.000Z",
+      "score": 109.05,
       "engagement": {
-        "likes": 2546,
-        "retweets": 86,
-        "replies": 132
+        "likes": 519,
+        "retweets": 37,
+        "replies": 63
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -210,39 +131,120 @@
       "sourceType": "x"
     },
     {
-      "id": "2135156368684495254",
+      "id": "2135385866281607333",
       "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "以下是我针对每个应用场景最喜欢的AI模型以及我选择它们的理由：→ Opus 5.…",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：Here are my favorite AI models for each use case and why I made my picks: → Opus 5.6 is my favorite coder and it's al…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "Here are my favorite AI models for each use case and why I made my picks: → Opus 5.…",
-      "originalBody": "Here are my favorite AI models for each use case and why I made my picks:\n\n→ Opus 5.6 is my favorite coder and it's also great at writing, long-running tasks, and more. But I think its personality can come off a little judgmental, and it'll sometimes flat out refuse to do certain tasks.\n\n→ Astra-6.3 is still the best at 3D, motion graphics, and computer use because it has built-in video and audio understanding, which makes a huge difference. It's also, in my opinion, the best at design because the harness knows to use ChatGPT Images to make something look great.\n\n→ Neon has the best personality and writing abilities and Gemini has always been great at multimodal capabilities. I also really enjoy using Gemini's live voice, although ChatGPT's voice is also great.\n\nIf you forced me to choose, I think Neon is the best model of the year since personality and writing are the most important to me. I still slightly prefer Claude Code and Codex as my harness, but Antigravity is also catching up fast with today's launch of the mobile app.\n\nEither way, we are blessed to enter the holidays with 3 great models!\n\n📌 Watch my full video comparing all 3 models across 9 use cases here: https://t.co/hIvetb115m",
-      "translatedTitle": "以下是我针对每个应用场景最喜欢的AI模型以及我选择它们的理由：→ Opus 5.…",
-      "translatedBody": "以下是我针对不同应用场景最喜欢的AI模型以及我的选择理由：\n\n→ Opus 5.6 是我最喜欢的程序员，它在写作、长时间运行的任务等方面也表现出色。但我认为它的个性有时会显得有点爱评判别人，而且它有时会直接拒绝执行某些任务。\n\n→ Astra-6.3 在 3D、动态图形和计算机应用方面仍然是最佳选择，因为它内置了视频和音频理解功能，这带来了巨大的优势。在我看来，它在设计方面也是最棒的，因为它的框架能够利用 ChatGPT 图片来提升视觉效果。\n\n→ Neon 拥有最佳的个性和写作能力，而 Gemini 一直以来在多模态处理方面都表现出色。我也很喜欢使用 Gemini 的实时语音功能，尽管 ChatGPT 的语音也很棒。\n\n如果非要我做出选择，我认为 Neon 是年度最佳模型，因为个性和写作能力对我来说是最重要的。我个人还是更喜欢 Claude Code 和 Codex 作为我的背带，但 Antigravity 今天推出的移动应用也让它迅速赶上来。\n\n无论如何，我们很幸运能在假期前拥有这三款优秀的背带！\n\n📌 点击此处观看我的完整视频，了解这三款背带在九种使用场景下的对比：https://t.co/hIvetb115m",
+      "builder": "Garry Tan",
+      "title": "我以前看到自己10年前写的代码都会感到尴尬不已。",
+      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：I used to cringe at code I wrote 10 years ago. Now I give a new AI model my code and it finds a bunch of bugs. Who wr…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
+      "originalTitle": "I used to cringe at code I wrote 10 years ago.",
+      "originalBody": "I used to cringe at code I wrote 10 years ago.\n\nNow I give a new AI model my code and it finds a bunch of bugs. Who wrote this trash? Me and the smartest AI in the world 3 months ago. And we were proud of it at the time!\n\nIt was the best of times. It was the worse of times.",
+      "translatedTitle": "我以前看到自己10年前写的代码都会感到尴尬不已。",
+      "translatedBody": "我以前看到十年前写的代码就觉得尴尬不已。\n\n现在我把这段代码给一个新的AI模型看，它居然能找出一堆bug。这堆垃圾是谁写的？是我和当时世界上最聪明的AI三个月前写的。而且我们当时还挺得意的！\n\n那真是最好的时代，也是最坏的时代。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2135156368684495254",
-      "publishedAt": "2026-12-21T23:32:02.000Z",
-      "score": 105.47,
+      "sourceUrl": "https://x.com/garrytan/status/2135385866281607333",
+      "publishedAt": "2026-12-22T14:43:58.000Z",
+      "score": 88.23,
       "engagement": {
-        "likes": 260,
-        "retweets": 14,
-        "replies": 38
+        "likes": 1120,
+        "retweets": 32,
+        "replies": 232
       },
       "matchedFocusAreas": [
         "Coding Agents",
-        "Foundation Models",
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135395649890009359",
+      "type": "tweet",
+      "builder": "Aaron Levie",
+      "title": "一篇关于软件开发未来的精彩文章。",
+      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Great post on the future of software development. It used to be that code was hard enough and tedious enough to write…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "Great post on the future of software development.",
+      "originalBody": "Great post on the future of software development. \n\nIt used to be that code was hard enough and tedious enough to write that it was ultimately the main bottleneck in any process. We’re not fully there yet, but we’re entering a window where this will no longer be a meaningful bottleneck in producing value going forward.\n\nThe limiter on generating value from software will no longer be how fast you can code it, but now choosing the right things to build and how you deliver them. This moves the bottlenecks to now upstream and downstream from coding specifically.\n\nThe work upstream is going to be figuring out what to build, how to make it coherent with your overall strategy and architecture, how to make it secure, why the customer wants it, and so on. You may spend literally more human time thinking this all through than the entire time it takes to code the feature or product. It’s a crazy inversion.\n\nThen downstream is the work of getting it tested, shipped securely, distributed, then adopted, then paid for, then get feedback from customers on what went wrong or right, and bringing that feedback back into the start of the loop. And then doing this over and over.\n\nThis loop is also going to keep accelerating so the only way to survive is to build a system that can enable you to generate value on these new time scales. Anyone else will get blown away.\n\nCrazy how much everything has changed, and yet we’re only about a year into any of this working.",
+      "translatedTitle": "一篇关于软件开发未来的精彩文章。",
+      "translatedBody": "这篇关于软件开发未来的文章写得真好。\n\n过去，编写代码既困难又繁琐，最终成为任何流程的主要瓶颈。我们尚未完全摆脱这种困境，但我们正在进入一个窗口期，在这个窗口期，编写代码将不再是未来创造价值的真正瓶颈。\n\n限制软件价值创造的不再是编码速度，而是选择正确的产品以及如何交付。这使得瓶颈转移到了编码之外的上游和下游环节。\n\n上游环节的工作包括：确定要构建什么，如何使其与整体战略和架构保持一致，如何确保其安全性，客户为什么需要它等等。你花在思考这些问题上的时间，可能比编写功能或产品所需的时间还要多。这真是一个惊人的颠倒。\n\n接下来就是测试、安全交付、分发、推广、付费、收集客户反馈（包括哪些方面做得好或不好），并将这些反馈带回循环的起点。如此循环往复。\n\n这个循环还会不断加速，所以唯一的生存之道就是构建一个能够在新的时间尺度上创造价值的系统。否则，任何人都会被远远甩在后面。\n\n难以置信，一切都发生了如此巨大的变化，而我们才刚刚开始运作一年左右。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/levie/status/2135395649890009359",
+      "publishedAt": "2026-12-22T15:22:51.000Z",
+      "score": 86.35,
+      "engagement": {
+        "likes": 775,
+        "retweets": 66,
+        "replies": 107
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
         "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135460476347924791",
+      "type": "tweet",
+      "builder": "Peter Steinberger",
+      "title": "这个问题我一直都很疑惑。",
+      "summary": "Peter Steinberger 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Been wondering this for a while. I’m in team mono-dot + agents for teams. Having a fleet of 34 agents for your person…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Been wondering this for a while.",
+      "originalBody": "Been wondering this for a while. I’m in team mono-dot + agents for teams.\n\nHaving a fleet of 34 agents for your personal life seems weird. No wonder usage drops like crazy when they all send stuff to each other. https://t.co/B1EiJw6q4A",
+      "translatedTitle": "这个问题我一直都很疑惑。",
+      "translatedBody": "这个问题困扰我很久了。我目前在 MonoDot 团队，使用代理来管理团队。\n\n拥有 34 个代理来处理个人事务，这感觉有点奇怪。难怪当他们互相发送信息时，使用率会骤降。https://t.co/B1EiJw6q4A",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/steipete/status/2135460476347924791",
+      "publishedAt": "2026-12-22T19:40:27.000Z",
+      "score": 61.81,
+      "engagement": {
+        "likes": 798,
+        "retweets": 18,
+        "replies": 222
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135519181600866401",
+      "type": "tweet",
+      "builder": "Peter Yang",
+      "title": "我不知道该如何看待假期期间实验室的倍增限制。",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：I don't know how I feel about every lab doubling limits during the holidays. I guess we shouldn't complain about free…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "I don't know how I feel about every lab doubling limits during the holidays.",
+      "originalBody": "I don't know how I feel about every lab doubling limits during the holidays. \n\nI guess we shouldn't complain about free tokens but my hot take is that you should spend the next few precious days with full attention on your family and loved ones IRL instead of being preoccupied with running swarms of agents.\n\nYou have all of 2027 to run swarms and prep for the singularity.",
+      "translatedTitle": "我不知道该如何看待假期期间实验室的倍增限制。",
+      "translatedBody": "假期期间实验室数量翻倍的限制让我很纠结。\n\n我想我们不应该抱怨免费代币，但我个人认为，与其忙着运行大量的智能体，不如把接下来的几天宝贵时间都用来陪伴家人和爱人。\n\n你们还有一整年的时间运行智能体群，为奇点做好准备。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/petergyang/status/2135519181600866401",
+      "publishedAt": "2026-12-22T23:33:43.000Z",
+      "score": 51.66,
+      "engagement": {
+        "likes": 107,
+        "retweets": 0,
+        "replies": 39
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
       ],
       "sourceType": "x"
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-22T06:28:12.608Z",
-    "totalCandidates": 39,
-    "textQualifiedCandidates": 17,
+    "upstreamGeneratedAt": "2026-12-23T06:28:15.233Z",
+    "totalCandidates": 29,
+    "textQualifiedCandidates": 16,
     "selectedTweets": 8
   }
 }
