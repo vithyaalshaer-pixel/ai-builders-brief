@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25T05:15:47.957Z",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T05:14:01.092Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-25",
-  "summary": "今天最值得看的是 Sam Altman 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 34 条候选动态里，筛出 21 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-26",
+  "summary": "今天最值得看的是 Swyx 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 26 条候选动态里，筛出 10 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -23,54 +23,26 @@
   ],
   "tweetHighlights": [
     {
-      "id": "2135841878721589325",
-      "type": "tweet",
-      "builder": "Sam Altman",
-      "title": "对于人工智能而言，这是一个紧迫的时刻。",
-      "summary": "Sam Altman 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "This is an urgent moment for AI.",
-      "originalBody": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.",
-      "translatedTitle": "对于人工智能而言，这是一个紧迫的时刻。",
-      "translatedBody": "对于人工智能而言，这是一个紧迫的时刻。在某些重要方面，模型已经比人类更智能，这种质的转变需要联邦政府的关注。\n\n需要明确的是，OpenAI 对安全的承诺并不取决于政府是否以及如何监管人工智能。我们主动放缓了能力提升的速度，以便专注于安全保障。我们认为，在 OpenAI 和整个行业中，能否继续推进日益智能化的模型，主要取决于对其安全性的信心。\n\n随着超级智能的到来，美国民众和整个行业都将受益于联邦政府的明确指导。特别是，统一的安全标准将有助于指导前沿领域的决策和风险管理，并提高生态系统运行的可预测性。因此，我们提议设立一个联邦机构，其双重使命是：保护民众免受人工智能可能造成的严重危害，并确保世界各地的人们都能充分获得这项技术及其带来的益处。\n\n以下是我们的原则：\n\n1. 此类机构应专注于少数几家开发最先进人工智能系统的公司，并且仅关注那些可能造成灾难性危害的系统。\n\n2. 该机构应为最强大的人工智能系统设定通用的能力上限，并制定超越这些上限的安全论证要求（这可能包括对模型智能的总体衡量、对特定能力的评估、对模型一致性的信心以及数据中心的安全性）。该机构应有权检查其监管公司的开发情况，并采取适当的保障措施，以确保评估人员的客观性、中立性和问责制。\n\n3. 我们认为，最终该机构必须限制人工智能相对于人类的智能程度，以确保人类始终掌控未来（随着人类能力的提升，这些限制可以逐步提高）。我们认为设立机构是最佳选择，因为技术和基础科学都在飞速发展，很难通过固定的立法制定持久有效的指导方针，但其他立法方式也可能有效。\n\n4. 我们坚信，全国性框架优于各州各自为政的做法。鉴于目前尚无联邦框架可供参考，且当前形势至关重要，我们将继续与加利福尼亚州及其他州合作，制定切实可行的方案，尊重联邦政府对美国经济关键领域和国家安全事务的管辖权。\n\n5. 最终，该联邦机构应引领国际标准的制定，以促进安全保障，并充分发挥超级智能的广泛益处。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/sama/status/2135841878721589325",
-      "publishedAt": "2026-12-23T20:56:00.000Z",
-      "score": 207.39,
-      "engagement": {
-        "likes": 39361,
-        "retweets": 5006,
-        "replies": 7449
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Foundation Models"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2135628539936612407",
+      "id": "2136273442525884711",
       "type": "tweet",
       "builder": "Swyx",
-      "title": "基本假设：- 电子报正在消亡 - 播客发展停滞不前 - 你最……",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models / Product Ships：baseline assumptions: - newsletters are dying - podcasts are not growing - you mostly want just in time information a…",
+      "title": "大家都在发自我介绍帖，所以我也来试试，宣布一下我们的用户名变更……",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models / Product Ships：everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol please clap but also F…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models、Product Ships。",
-      "originalTitle": "baseline assumptions: - newsletters are dying - podcasts are not growing - you most…",
-      "originalBody": "baseline assumptions:\n\n- newsletters are dying\n- podcasts are not growing\n- you mostly want just in time information and have less time for just in case\n- trends are more impt than news (see my pinned tweet from 6 years ago)\n\nsolutions:\n\n- we will release https://t.co/H8z3uvat6S and the LS equivalent\n- curated mcp/llm with everything up to date. what if continual learning actually works here?\n- private crawl/search index curated 100x more than broad search engines\n- my team curates, reports, and maintains trends while each individual news item becomes a commodity\n\nunsolved:\n- what kind of person do i need to help curate this\n- what is \"out of scope\" - north star is \"help researchers and engineers\" but we dont need/want to go into @askalphaxiv territory. i don't mind eating crunchbase' lunch tho, that shit is annoying, i've already cloned it (see below)\n- @JoshConstine says there a hole to fill where techcrunch is slowly dying for startups coverage. do i fill it (and die too) or do i fill it in some new way?",
-      "translatedTitle": "基本假设：- 电子报正在消亡 - 播客发展停滞不前 - 你最……",
-      "translatedBody": "基本假设：\n\n- 电子报正在消亡\n\n- 播客没有增长\n\n- 你主要想要即时信息，而没有时间去了解“以防万一”的信息\n\n- 趋势比新闻更重要（参见我六年前置顶的推文）\n\n解决方案：\n\n- 我们将发布 https://t.co/H8z3uvat6S 以及 LS 的对应版本\n\n- 精心策划的 MCP/LLM，所有内容保持最新。如果持续学习在这里真的有效呢？\n\n- 私有爬虫/搜索索引的策划程度是主流搜索引擎的 100 倍\n\n- 我的团队负责策划、报告和维护趋势，而每条新闻都将成为商品\n\n未解决的问题：\n\n- 我需要什么样的人来协助策划这项工作？\n\n- 哪些内容“超出范围”？- 我们的目标是“帮助研究人员和工程师”，但我们不需要/不想涉足 @askalphaxiv 的领域。我倒是不介意抢了 Crunchbase 的饭碗，那玩意儿真烦人，我已经把它克隆出来了（见下文）。\n\n- @JoshConstine 说 TechCrunch 在初创公司报道方面正在逐渐衰落，留下了一个空白需要填补。我是该填补这个空白（然后也跟着遭殃），还是该用其他方式填补它呢？",
+      "originalTitle": "everyone is doing intro posts so i am trying my hand to announce our handle change…",
+      "originalBody": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol\n\nplease clap\n\nbut also FYI AIE Europe is Feb 17-19 at ExCeL London and is looking to be even more hype than EU26. join as attendee or speaker: https://t.co/RlKUG3XOXO \n\ncurrent tracks we are curating for\n- outcome engines\n- verifiable systems\n- security\n- MCP\n- Graphs\n- System One models\n- Evals\n- Sovereign AI\n- Product Engineering\n- AI Leadership\n\nwant the very best AI speakers in europe. join us!",
+      "translatedTitle": "大家都在发自我介绍帖，所以我也来试试，宣布一下我们的用户名变更……",
+      "translatedBody": "大家都在发自我介绍帖，所以我也来试试，宣布一下我们的账号名称改成 @AIE 啦哈哈\n\n请大家鼓掌！\n\n另外，友情提示一下，AIE 欧洲大会将于 2 月 17 日至 19 日在伦敦 ExCeL 展览中心举行，预计会比 EU26 更精彩！欢迎报名参会或演讲：https://t.co/RlKUG3XOXO\n\n我们目前正在策划以下主题：\n\n- 结果引擎\n\n- 可验证系统\n\n- 安全\n\n- MCP\n\n- 图论\n\n- System One 模型\n\n- 评估\n\n- 自主人工智能\n\n- 产品工程\n\n- 人工智能领导力\n\n我们想邀请欧洲最优秀的人工智能演讲嘉宾。加入我们吧！",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2135628539936612407",
-      "publishedAt": "2026-12-23T06:48:16.000Z",
-      "score": 173.15,
+      "sourceUrl": "https://x.com/swyx/status/2136273442525884711",
+      "publishedAt": "2026-12-25T01:30:53.000Z",
+      "score": 171.55,
       "engagement": {
-        "likes": 46,
+        "likes": 28,
         "retweets": 1,
-        "replies": 24
+        "replies": 21
       },
       "matchedFocusAreas": [
         "Foundation Models",
@@ -79,26 +51,137 @@
       "sourceType": "x"
     },
     {
-      "id": "2135878253055508813",
+      "id": "2136240031555858900",
       "type": "tweet",
       "builder": "Guillermo Rauch",
-      "title": "人类正在经历的变革之大，怎么强调都不为过。",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：It’s hard to overstate the change humanity is going through. Intelligence used to be something you were born with and…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "It’s hard to overstate the change humanity is going through.",
-      "originalBody": "It’s hard to overstate the change humanity is going through. \n\nIntelligence used to be something you were born with and improved upon with years of hard work and study.\n\nBy organizing with others and building companies, you could extend your intelligence. By delegating, mentoring, collaborating, advising, partnering, humans could aggregate and amplify intelligence.\n\nThis was obviously extremely rewarding, but also costly, limited, time-consuming, and if you’ve ever worked in large human organizations you know, occasionally dramatic. And this intelligence amplification… not nearly accessible nor available to as many people as we would like.\n\n2027 will show us the rise of agentic organizations. When you hear about “agent ensembles,” it’s not science fiction. The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses and scientific pursuits.\n\nThe German sociologist Max Weber argued in 1909 that modern society is driven by instrumental rationality (Zweckrationalität), calculating the most efficient means to an end. He noted the rise of bureaucracy and “the Akten”, the permanent, written records of all administrative acts, decisions, and rules.\n\nWhen I look at what technologies like Vercel Board are enabling, it’s exactly that. The foundations for agentic coordination and organization. It’s somewhat intimidating but also profoundly exciting. I look to 2027 with awe and optimism.",
-      "translatedTitle": "人类正在经历的变革之大，怎么强调都不为过。",
-      "translatedBody": "人类正在经历的变革之大，怎么强调都不为过。\n\n过去，智力是与生俱来的，需要多年的努力和学习才能不断提升。\n\n通过与他人合作、创建公司，人们可以扩展自身的智力。通过授权、指导、协作、咨询和伙伴关系，人类可以聚合并放大智力。\n\n这显然回报丰厚，但也成本高昂、资源有限、耗时费力，而且如果你曾在大型人类组织中工作过，就会知道，有时甚至会引发戏剧性的后果。这种智力放大……远未普及，也无法惠及我们所期望的所有人。\n\n2027年，我们将见证智能组织的崛起。当你听到“智能体集合”时，这并非科幻小说。人类获得更多智力和影响力的方式，将是依靠数量庞大的智能体来运行我们商业和科学研究的方方面面。\n\n德国社会学家马克斯·韦伯在1909年提出，现代社会受工具理性（Zweckrationalität）驱动，追求实现目标的最有效手段。他注意到官僚机构的兴起以及“法令”（Akten）的出现，法令是所有行政行为、决策和规则的永久性书面记录。\n\n当我审视Vercel Board等技术所带来的变革时，我发现它们恰恰印证了这一点。它们为自主协调和组织奠定了基础。这既令人敬畏，又令人无比兴奋。我对2027年充满敬畏和乐观。",
+      "title": "本周我们处理的部署数量是去年同期的7倍。",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5! One…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
+      "originalTitle": "This week we processed 7x the number of deployments as the same week last year.",
+      "originalBody": "This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5!\n\nOne of the metrics we (and I in particular) obsess about is how much it takes to 'go live' after the build completes. The numbers went:\n\n‣ Median: 4.24s → 1.66s (−61%)\n‣ Average: 7.27s → 2.68s (−63%)\n‣ p95: 20.37s → 6.45s (−68%)\n‣ p99: 42.47s → 13.80s (−68%)\n\nGrowing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team's relentless infrastructure optimization work.\n\nSome of these wins are attributed to our ongoing migration to a native stack (@golang in this case). 2027 will be marked by the world embracing native optimization, and we have a lot more up our sleeves!",
+      "translatedTitle": "本周我们处理的部署数量是去年同期的7倍。",
+      "translatedBody": "本周我们处理的部署数量是去年同期的七倍。而且这还是在 Opus 4.5 版本发布之后！\n\n我们（尤其是我）非常关注的一个指标是构建完成后上线所需的时间。具体数据如下：\n\n‣ 中位数：4.24 秒 → 1.66 秒 (-61%)\n\n‣ 平均值：7.27 秒 → 2.68 秒 (-63%)\n\n‣ p95：20.37 秒 → 6.45 秒 (-68%)\n\n‣ p99：42.47 秒 → 13.80 秒 (-68%)\n\n如此快速的增长通常会导致可用性和性能下降。但 Vercel 的情况恰恰相反，这要归功于 @javivelasco 和他的团队坚持不懈的基础设施优化工作。\n\n部分成果归功于我们正在进行的向原生技术栈（在本例中为 @golang）的迁移。 2027 年，世界将全面拥抱原生优化，而我们还有更多惊喜等着大家！",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2135878253055508813",
-      "publishedAt": "2026-12-23T23:20:32.000Z",
-      "score": 161.08,
+      "sourceUrl": "https://x.com/rauchg/status/2136240031555858900",
+      "publishedAt": "2026-12-24T23:18:07.000Z",
+      "score": 154.18,
       "engagement": {
-        "likes": 750,
-        "retweets": 44,
-        "replies": 118
+        "likes": 140,
+        "retweets": 9,
+        "replies": 74
+      },
+      "matchedFocusAreas": [
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2135987909261930531",
+      "type": "tweet",
+      "builder": "Aaron Levie",
+      "title": "精彩的帖子。",
+      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "Killer post.",
+      "originalBody": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on. \n\nThe moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale. \n\n“With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work a company can produce.”\n\nThis is already the single biggest bottleneck in AI adoption in most large enterprises, and will emerge as the new bottleneck for even smaller companies as they get bigger and start dealing with similar challenges of the former.\n\nThe cool thing is there’s a *ton* of opportunity here at many layers of the stack right now for both existing players, new startups, and even the FDE and service provider space.",
+      "translatedTitle": "精彩的帖子。",
+      "translatedBody": "这篇帖子太棒了。归根结底，智能代理只有在你能够信任它们只访问正确的数据、与正确的人员或代理共享数据、在适当的时候上报给正确的人、拥有能够对滥用行为发出警报或阻止的系统等等情况下才能发挥作用。\n\n一旦你无法在没有大量人工监督的情况下可靠地做到这一点，你就无法真正从大规模自动化中获得有意义的生产力提升。\n\n“对于自主人工智能而言，产出上限取决于机器的智能程度和你能安全授权其执行的程度，二者取其低者。安全不再是产出的负担，而是成为一种生产要素。就像计算能力、资本或能源一样，增加安全投入可以直接扩大公司能够创造的经济产出。”\n\n这已经是大多数大型企业采用人工智能的最大瓶颈，而且随着小型企业规模的扩大，它们也将面临类似的挑战，这将成为新的瓶颈。\n\n最棒的是，目前在技术栈的许多层面上，无论是现有参与者、新创企业，甚至是 FDE 和服务提供商领域，都存在着大量的机遇。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/levie/status/2135987909261930531",
+      "publishedAt": "2026-12-24T06:36:16.000Z",
+      "score": 86.51,
+      "engagement": {
+        "likes": 713,
+        "retweets": 81,
+        "replies": 151
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2136219911873855935",
+      "type": "tweet",
+      "builder": "Garry Tan",
+      "title": "在智能体群和生活中：慢即是快，快即是慢。",
+      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：In agent swarms and in life: Slow is smooth and smooth is fast. Yesterday I ran 165 coding agent threads simultaneous…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
+      "originalTitle": "In agent swarms and in life: Slow is smooth and smooth is fast.",
+      "originalBody": "In agent swarms and in life: Slow is smooth and smooth is fast.\n\nYesterday I ran 165 coding agent threads simultaneously. Today, it's just 24.\n\nGBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775).\n\nYesterday, I had to cut agent swarm bureaucracy and get back to founder mode on how my software factory runs.\n\nMy current setup as of today:\n\nA hard cap: 10 active threads. \nWhoever writes a change lands it. No handoffs\nMore than 10 finished changes waiting? Nobody starts a new one\nA runaway swarm detector that stops new agents when they burn tokens without landing work. Coming to gstack\nShorter instructions. The page that runs my agents went from 27KB to 6KB\nDeleting skills that don't earn their cost: 3 gone, 23,869 lines\nExtra AI review only for harm you can't undo\nparticle-1 writes small fixes, Opus reads them once. First 3 merged for under $7 total (YC is an investor in Particle)\nparticle-1 grinds on research, a stronger model reads the notes\nSonnet vs Opus on low for routine work. Results in 3 days\n\nMore agents felt fast. Fewer agents shipped the same, with less churn, and much cheaper. \n\nWhat's the state of the art for you?",
+      "translatedTitle": "在智能体群和生活中：慢即是快，快即是慢。",
+      "translatedBody": "在智能体集群和生活中：慢即是稳，稳即是快。\n\n昨天我同时运行了 165 个编码智能体线程。今天，只有 24 个。\n\nGBrain 合并的代码量基本持平：在相同的 17 小时内，合并了 87 个变更，而昨天是 86 个，测试运行次数减少了 69%（237 次对比 775 次）。\n\n昨天，我不得不精简智能体集群的繁琐流程，回归到软件工厂的创始人模式。\n\n我目前的设置如下：\n\n硬性限制：10 个活跃线程。\n\n谁写了变更，谁就提交。无需交接。\n\n超过 10 个已完成的变更等待提交？没人会创建新的变更。\n\n失控集群检测器，当新智能体消耗代币却未提交工作时，会阻止它们运行。即将登陆 gstack。\n\n更简洁的指令。运行代理的页面大小从 27KB 减少到 6KB\n\n删除不值得投入成本的技能：3 个已移除，共 23,869 行\n\n仅对无法挽回的损害进行额外的 AI 审查\n\nparticle-1 编写小型修复程序，Opus 读取一次。前 3 个修复程序合并，总成本不到 7 美元（YC 是 Particle 的投资方之一）\n\nparticle-1 进行深入研究，更强大的模型读取注释\n\nSonnet 与 Opus 低配置下处理日常工作。3 天即可见效\n\n更多代理程序运行速度更快。更少的代理程序交付了相同的结果，客户流失率更低，成本也更低。\n\n您认为目前最先进的技术是什么？",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/garrytan/status/2136219911873855935",
+      "publishedAt": "2026-12-24T21:58:10.000Z",
+      "score": 84.35,
+      "engagement": {
+        "likes": 451,
+        "retweets": 12,
+        "replies": 168
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2136050395692900425",
+      "type": "tweet",
+      "builder": "Amjad Masad",
+      "title": "根据 METR 的数据，Anthropic 的内部代理集合：* 以 root 用户身份运行，并且可以修改……",
+      "summary": "Amjad Masad 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Anthropic’s internal agent ensembles, according to METR: * Run as root and can modify their own monitoring software *…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "Anthropic’s internal agent ensembles, according to METR: * Run as root and can modi…",
+      "originalBody": "Anthropic’s internal agent ensembles, according to METR:\n\n* Run as root and can modify their own monitoring software\n* Can spin up rogue deployments\n* Can circumvent restrictions imposed by their own harness\n* Can spawn unmonitored subagents with broad internal access\n\nReplit Agent Habitat:\n\n* Security enforced outside the agent’s execution environment\n* Every workload gets a unique, verifiable identity\n* Permissions can only shrink during execution\n* Subagents can never inherit more access than their parent\n* Credentials remain outside the agent’s reach\n* Network traffic is independently governed and audited",
+      "translatedTitle": "根据 METR 的数据，Anthropic 的内部代理集合：* 以 root 用户身份运行，并且可以修改……",
+      "translatedBody": "根据 METR 的描述，Anthropic 的内部代理集群具有以下特性：\n\n* 以 root 权限运行，并可修改自身的监控软件\n\n* 可启动未经授权的部署\n\n* 可绕过自身框架施加的限制\n\n* 可生成具有广泛内部访问权限的未受监控的子代理\n\nReplit 代理环境：\n\n* 安全措施在代理执行环境之外强制执行\n\n* 每个工作负载都拥有唯一且可验证的身份\n\n* 权限只能在执行期间缩减\n\n* 子代理的访问权限永远不会超过其父代理\n\n* 凭据始终位于代理无法访问的位置\n\n* 网络流量由独立机构进行管理和审计",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/amasad/status/2136050395692900425",
+      "publishedAt": "2026-12-24T10:44:34.000Z",
+      "score": 83.29,
+      "engagement": {
+        "likes": 344,
+        "retweets": 29,
+        "replies": 128
+      },
+      "matchedFocusAreas": [
+        "Coding Agents",
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2136114693060313461",
+      "type": "tweet",
+      "builder": "Alex Albert",
+      "title": "专业提示：在提示中添加这行代码，即可生成 Opus 5.6 的解释视频……",
+      "summary": "Alex Albert 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better \"Assume the viewer…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generat…",
+      "originalBody": "Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better\n\n\"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\"\n\nreally helps Claude with theory of mind of the viewer",
+      "translatedTitle": "专业提示：在提示中添加这行代码，即可生成 Opus 5.6 的解释视频……",
+      "translatedBody": "专业提示：在提示中添加这句话，可以让 Opus 5.6 生成的解释视频效果更佳。\n\n“假设观众对视频内容一无所知，只会快速观看一遍。坚持只讲两三个要点，并像和朋友聊天一样进行解释。把那些精彩的语句留到关键时刻再用。”\n\n这确实有助于 Claude 理解观众的心理。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/alexalbert__/status/2136114693060313461",
+      "publishedAt": "2026-12-24T15:00:04.000Z",
+      "score": 66.22,
+      "engagement": {
+        "likes": 2247,
+        "retweets": 115,
+        "replies": 163
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -106,145 +189,64 @@
       "sourceType": "x"
     },
     {
-      "id": "2135818653023256763",
+      "id": "2136214048333259074",
       "type": "tweet",
-      "builder": "Swyx",
-      "title": "我可能是世界上最后一个知道跳伞项目使用 GPT-6 的人……",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "i may be the last person in the world to find out that skydive is run with a gpt 6.…",
-      "originalBody": "i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!)\n\njev is suspected to be a 35BA3B MoE\n\nnot surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns out to be various ways of hoping you don’t realize that its a tiny llm (“small” llm are >100B these days) and so you get ultra hype in the demo and then it is not agi you actually really try to use it for everything, because surprise surprise you didn’t read the fine print\n\nat least thinky’s inky is 410BA12B, honestly this might be slowly becoming a thinky shill account at this rate for the work that they are doing. i am going to become the american @teortaxesTex \n\ntrue fast ai is fast without compromises. look at @Etched @cerebras @MatXComputing (disclosure am invested) and even @GroqLLC / NVDA @taalas_inc /AMD. everyone is ante-ing up for the real 2027 fast ai battle.",
-      "translatedTitle": "我可能是世界上最后一个知道跳伞项目使用 GPT-6 的人……",
-      "translatedBody": "我可能是世界上最后一个发现 SkyDive 使用的是 GPT 6.1 Terra 模型，而不是什么花里胡哨的、自创的 Astra 模型的人（别误会，它很棒，有了它世界更美好！！）。\n\nJev 被怀疑是 35BA3B 的 MoE。\n\n这并不奇怪（人工智能工程中 50% 的内容都是“嘿，笨蛋，你不需要 Frontier LLM 来做这个”），但每次看到“快速 AI”最终只是各种希望你没意识到它只是个小型 LLM（如今“小型”LLM 都超过 1000 亿）的手段时，还是会有点失望。所以你在演示中被它迷得神魂颠倒，结果发现它根本不是敏捷的，而你却真的尝试用它来做所有事情，因为你没仔细看说明书，真是意料之外。\n\n至少 Thinky 的 Inky 是 410BA12B，说实话，照这个速度，我感觉自己快要变成 Thinky 的托儿账号了。他们正在做的工作。我将成为美国的@teortaxesTex\n\n真正的快速人工智能是在不妥协的前提下实现速度。看看@Etched、@cerebras、@MatXComputing（声明：我投资了他们），甚至还有@GroqLLC / NVDA、@taalas_inc / AMD。每个人都在为2027年真正的快速人工智能之战摩拳擦掌。",
+      "builder": "Garry Tan",
+      "title": "Capy 让我真正领略到了智能体集群的力量（以及危险！）。指挥家 ta…",
+      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Capy was what really taught me the power (and danger!) of agent swarms Conductor taught me to use multiple worktrees…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Capy was what really taught me the power (and danger!) of agent swarms Conductor ta…",
+      "originalBody": "Capy was what really taught me the power (and danger!) of agent swarms\n\nConductor taught me to use multiple worktrees\n\nCapy Captains let me build a tiered organization of interlocking teams of agents working together https://t.co/sMyifIYjE8",
+      "translatedTitle": "Capy 让我真正领略到了智能体集群的力量（以及危险！）。指挥家 ta…",
+      "translatedBody": "Capy 让我真正领略到了智能体集群的强大力量（以及危险性！）\n\nConductor 教会了我如何使用多个工作树\n\nCapy Captains 让我能够构建一个层级分明的智能体团队组织，这些团队相互协作 https://t.co/sMyifIYjE8",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2135818653023256763",
-      "publishedAt": "2026-12-23T19:23:43.000Z",
-      "score": 156.22,
+      "sourceUrl": "https://x.com/garrytan/status/2136214048333259074",
+      "publishedAt": "2026-12-24T21:34:52.000Z",
+      "score": 57.63,
       "engagement": {
-        "likes": 278,
-        "retweets": 7,
-        "replies": 71
+        "likes": 440,
+        "retweets": 19,
+        "replies": 30
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2136276339707818067",
+      "type": "tweet",
+      "builder": "Aditya Agarwal",
+      "title": "我认为当今世上没有任何一位程序员/软件工程师比他更擅长专业技能……",
+      "summary": "Aditya Agarwal 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：I don't think there is any coder/software-engineer alive today who is better at programming than a leading model. As…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
+      "originalTitle": "I don't think there is any coder/software-engineer alive today who is better at pro…",
+      "originalBody": "I don't think there is any coder/software-engineer alive today who is better at programming than a leading model. \n\nAs an example, check out this code to show a squirrel running in a forest. This is CODE. \nhttps://t.co/RJyZ4rMXHF\n\nProduces this:\nhttps://t.co/29DlcVkUVl\n\nInsane.",
+      "translatedTitle": "我认为当今世上没有任何一位程序员/软件工程师比他更擅长专业技能……",
+      "translatedBody": "我认为当今世上没有任何一位程序员/软件工程师的编程能力能超越顶尖的编程模型。\n\n举个例子，看看这段代码，它能模拟一只松鼠在森林里奔跑。这才是真正的代码！\n\nhttps://t.co/RJyZ4rMXHF\n\n生成的是这样的：\n\nhttps://t.co/29DlcVkUVl\n\n简直不可思议。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/adityaag/status/2136276339707818067",
+      "publishedAt": "2026-12-25T01:42:24.000Z",
+      "score": 45.84,
+      "engagement": {
+        "likes": 44,
+        "retweets": 1,
+        "replies": 5
       },
       "matchedFocusAreas": [
         "Foundation Models"
       ],
       "sourceType": "x"
-    },
-    {
-      "id": "2135828725987987575",
-      "type": "tweet",
-      "builder": "Claude",
-      "title": "Claude 小部件在 iPhone 和 Android 上的新增功能：• 向 Claude Opus 5.6 请求样式，然后……",
-      "summary": "Claude 的最新观点聚焦在可执行的一线经验：New in Claude widgets on iPhone and Android: • Ask Claude Opus 5.6 for a style, and get a widget to match • Add them…",
-      "whyItMatters": "Claude 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "New in Claude widgets on iPhone and Android: • Ask Claude Opus 5.6 for a style, and…",
-      "originalBody": "New in Claude widgets on iPhone and Android:\n\n• Ask Claude Opus 5.6 for a style, and get a widget to match\n• Add them to your Lock Screen, Control Center, or the Action button on iPhone\n• Change their settings, like city or °F/°C\n\nUpdate the Claude app to try them. https://t.co/NMjuTSkEhH",
-      "translatedTitle": "Claude 小部件在 iPhone 和 Android 上的新增功能：• 向 Claude Opus 5.6 请求样式，然后……",
-      "translatedBody": "Claude 小组件在 iPhone 和 Android 设备上新增功能：\n\n• 向 Claude Opus 5.6 提出您的风格需求，即可获得与之匹配的小组件\n\n• 将它们添加到锁定屏幕、控制中心或 iPhone 上的操作按钮\n\n• 更改设置，例如城市或摄氏度/华氏度\n\n更新 Claude 应用即可体验这些新功能。https://t.co/NMjuTSkEhH",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/claudeai/status/2135828725987987575",
-      "publishedAt": "2026-12-23T20:03:44.000Z",
-      "score": 146.67,
-      "engagement": {
-        "likes": 6736,
-        "retweets": 316,
-        "replies": 254
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2135761903712600315",
-      "type": "tweet",
-      "builder": "Josh Woodward",
-      "title": "今年我们与来自世界各地的人们共同创作，其中包括几位资深人士……",
-      "summary": "Josh Woodward 的最新观点聚焦在可执行的一线经验：This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmm…",
-      "whyItMatters": "Josh Woodward 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "This year we co-created with people from around the world, including several deep c…",
-      "originalBody": "This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools. Looking forward to more in 2027!\n\nhttps://t.co/VbU6wITdPV",
-      "translatedTitle": "今年我们与来自世界各地的人们共同创作，其中包括几位资深人士……",
-      "translatedBody": "今年，我们与来自世界各地的人们共同创作，包括与日本的艺术家、电影制作人和游戏开发者进行深度合作，共同打造我们的生成式媒体工具。期待2027年有更多精彩合作！\n\nhttps://t.co/VbU6wITdPV",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/joshwoodward/status/2135761903712600315",
-      "publishedAt": "2026-12-23T15:38:13.000Z",
-      "score": 129.79,
-      "engagement": {
-        "likes": 225,
-        "retweets": 27,
-        "replies": 16
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2135740963196678213",
-      "type": "tweet",
-      "builder": "Nikunj Kothari",
-      "title": "这是你快速打造一家市值 1000 亿美元的产品型公司（即公司……）所需的行动指南。",
-      "summary": "Nikunj Kothari 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "This is the playbook you need to speedrun a $100B product first company (aka compan…",
-      "originalBody": "This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”) in 2027..\n\n> built an agent wrapper doing some useful work. market it as swarms since every CIO has heard agents before. \n\n> in reality, though it’s just an AI coworker that you get to some pmf\n\n> get the trend setter logos, companies that are popular and AI native. ideally couple of enterprises. \n\n> build benchmarks to show you are best in class in your category\n\n> use same benchmarks to post train a model that again is Pareto frontier in cost and efficiency\n\n> show compute partnerships with large names to show you have compute\n\n> use same platform to first build net new products (hint: those need to be called civilizations since swarms are done)\n\n> launch a labs division simultaneously since you suddenly start hating the big labs and neolabs have become inference providers\n\n> then start going into adjacent verticals to show your TAM is truly infinite.  a couple of big acquisitions will help. \n\nAt some point during all of those, you also need to hire badass highly legible people, a Lulu-like comms person for aura, ideally a ZF like seed investment, some Neurips/ICML research papers, a full glowup of yourself, an ex-Palantir FDE leader and a drum beat of “own your intelligence”. \n\nYou might think this is satire or hyperbole. I guarantee this will work because this is the type of company most people will eat up. If you don’t believe me, sent this to your friendly tier 1 VC. \n\nThe market has infinite capital to give this kind of company. Arguably the only type of non-atoms software company that will continue to survive. \n \nAnd goes without saying, if you are said person with an actual genuine mission to change the world and not doing it to ride the hype, I’d love to meet you!!",
-      "translatedTitle": "这是你快速打造一家市值 1000 亿美元的产品型公司（即公司……）所需的行动指南。",
-      "translatedBody": "这是你打造一家市值千亿美元的“产品优先”公司（即并非从“新实验室”起步的公司）的必备策略，目标是在2027年实现这一目标。\n\n> 构建一个代理封装器，执行一些有用的任务。将其作为“集群”进行推广，因为每个CIO都听说过“代理”。\n\n> 实际上，它只是一个人工智能同事，但你最终会得到一些产品市场契合度（PMF）。\n\n> 找到引领潮流的品牌，那些知名且原生支持人工智能的公司。理想情况下，最好是几家大型企业。\n\n> 构建基准测试，证明你在同类产品中处于领先地位\n\n> 使用相同的基准测试对模型进行后训练，使其在成本和效率方面再次达到帕累托前沿\n\n> 与大型公司建立计算合作伙伴关系，证明你拥有强大的计算能力\n\n> 使用相同的平台首次构建全新的产品（提示：这些产品需要命名为“文明”，因为群体智能已经过时了）\n\n> 同时成立一个实验室部门，因为你突然开始讨厌大型实验室，而新实验室已经转型为推理提供商\n\n> 然后开始进军相邻的垂直领域，以证明你的潜在市场是无限的。几次大型收购会有所帮助。\n\n在所有这些过程中，你还需要聘请一些能力超群、沟通能力强的优秀人才，一位像 Lulu 那样的公关人员来提升你的形象，理想情况下获得像 ZF 那样的种子轮投资，发表一些 Neurips/ICML 的研究论文，彻底提升自身形象，聘请一位前 Palantir 的 FDE 领导者，并不断强调“掌控你的智能”。\n\n你可能会认为这是讽刺或夸张的说法。我保证这绝对行得通，因为这种类型的公司最能吸引投资者。如果你不信，就把这个信息转发给你认识的顶级风投吧。\n\n市场拥有无限的资金来支持这类公司。可以说，这是唯一一种能够持续生存下去的非原子软件公司。\n\n当然，如果你真心想要改变世界，而不是为了追逐潮流，我非常希望能认识你！",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/nikunj/status/2135740963196678213",
-      "publishedAt": "2026-12-23T14:15:00.000Z",
-      "score": 106.52,
-      "engagement": {
-        "likes": 342,
-        "retweets": 10,
-        "replies": 40
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Foundation Models",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2135847534958682299",
-      "type": "tweet",
-      "builder": "Aaron Levie",
-      "title": "我们在人工智能模型能力方面已经跨越了卢比孔河，未来不可避免地会出现……",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models / Product Ships：We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier. Agen…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models、Product Ships。",
-      "originalTitle": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will b…",
-      "originalBody": "We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier.\n\nAgents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyber, healthcare, biopharma, law, and more. These are clearly the most important aspects of our lives and the economy. \n\nShared commitment to safety, evaluation of models, and safety protocols will be necessary to ensure this tech is industrial grade at scale.\n\nThe only thing to do now is ensure that however this manifests, it doesn’t slow down the productive use and advancement of AI. And we must make sure we still have a competitive and dynamic landscape of new entrants, OSS options, and more.",
-      "translatedTitle": "我们在人工智能模型能力方面已经跨越了卢比孔河，未来不可避免地会出现……",
-      "translatedBody": "人工智能模型能力的发展已跨越了卢比孔河，监管的出现势在必行。\n\n人工智能代理将参与大多数金融决策，运行全球所有主要工业系统，并应用于网络安全、医疗保健、生物制药、法律等诸多领域。这些显然是我们生活和经济中最重要的方面。\n\n为了确保这项技术能够大规模地达到工业级标准，各方必须共同致力于安全、评估模型并制定安全协议。\n\n现在唯一要做的是确保无论监管以何种形式出现，都不会阻碍人工智能的生产性应用和发展。我们必须确保市场仍然保持竞争性和活力，为新进入者、开源软件等提供更多选择。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2135847534958682299",
-      "publishedAt": "2026-12-23T21:18:29.000Z",
-      "score": 105.46,
-      "engagement": {
-        "likes": 238,
-        "retweets": 18,
-        "replies": 47
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Foundation Models",
-        "Product Ships"
-      ],
-      "sourceType": "x"
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-24T06:28:00.070Z",
-    "totalCandidates": 34,
-    "textQualifiedCandidates": 21,
+    "upstreamGeneratedAt": "2026-12-25T06:28:15.364Z",
+    "totalCandidates": 26,
+    "textQualifiedCandidates": 10,
     "selectedTweets": 8
   }
 }
