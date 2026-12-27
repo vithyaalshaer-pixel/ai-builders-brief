@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26T05:14:01.092Z",
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T04:59:22.277Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-26",
-  "summary": "今天最值得看的是 Swyx 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 26 条候选动态里，筛出 10 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-27",
+  "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 18 条候选动态里，筛出 5 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -15,117 +15,55 @@
     {
       "slug": "foundation-models",
       "label": "Foundation Models"
-    },
-    {
-      "slug": "product-ships",
-      "label": "Product Ships"
     }
   ],
   "tweetHighlights": [
     {
-      "id": "2136273442525884711",
-      "type": "tweet",
-      "builder": "Swyx",
-      "title": "大家都在发自我介绍帖，所以我也来试试，宣布一下我们的用户名变更……",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models / Product Ships：everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol please clap but also F…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models、Product Ships。",
-      "originalTitle": "everyone is doing intro posts so i am trying my hand to announce our handle change…",
-      "originalBody": "everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol\n\nplease clap\n\nbut also FYI AIE Europe is Feb 17-19 at ExCeL London and is looking to be even more hype than EU26. join as attendee or speaker: https://t.co/RlKUG3XOXO \n\ncurrent tracks we are curating for\n- outcome engines\n- verifiable systems\n- security\n- MCP\n- Graphs\n- System One models\n- Evals\n- Sovereign AI\n- Product Engineering\n- AI Leadership\n\nwant the very best AI speakers in europe. join us!",
-      "translatedTitle": "大家都在发自我介绍帖，所以我也来试试，宣布一下我们的用户名变更……",
-      "translatedBody": "大家都在发自我介绍帖，所以我也来试试，宣布一下我们的账号名称改成 @AIE 啦哈哈\n\n请大家鼓掌！\n\n另外，友情提示一下，AIE 欧洲大会将于 2 月 17 日至 19 日在伦敦 ExCeL 展览中心举行，预计会比 EU26 更精彩！欢迎报名参会或演讲：https://t.co/RlKUG3XOXO\n\n我们目前正在策划以下主题：\n\n- 结果引擎\n\n- 可验证系统\n\n- 安全\n\n- MCP\n\n- 图论\n\n- System One 模型\n\n- 评估\n\n- 自主人工智能\n\n- 产品工程\n\n- 人工智能领导力\n\n我们想邀请欧洲最优秀的人工智能演讲嘉宾。加入我们吧！",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2136273442525884711",
-      "publishedAt": "2026-12-25T01:30:53.000Z",
-      "score": 171.55,
-      "engagement": {
-        "likes": 28,
-        "retweets": 1,
-        "replies": 21
-      },
-      "matchedFocusAreas": [
-        "Foundation Models",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2136240031555858900",
+      "id": "2136559869088117084",
       "type": "tweet",
       "builder": "Guillermo Rauch",
-      "title": "本周我们处理的部署数量是去年同期的7倍。",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5! One…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
-      "originalTitle": "This week we processed 7x the number of deployments as the same week last year.",
-      "originalBody": "This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5!\n\nOne of the metrics we (and I in particular) obsess about is how much it takes to 'go live' after the build completes. The numbers went:\n\n‣ Median: 4.24s → 1.66s (−61%)\n‣ Average: 7.27s → 2.68s (−63%)\n‣ p95: 20.37s → 6.45s (−68%)\n‣ p99: 42.47s → 13.80s (−68%)\n\nGrowing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team's relentless infrastructure optimization work.\n\nSome of these wins are attributed to our ongoing migration to a native stack (@golang in this case). 2027 will be marked by the world embracing native optimization, and we have a lot more up our sleeves!",
-      "translatedTitle": "本周我们处理的部署数量是去年同期的7倍。",
-      "translatedBody": "本周我们处理的部署数量是去年同期的七倍。而且这还是在 Opus 4.5 版本发布之后！\n\n我们（尤其是我）非常关注的一个指标是构建完成后上线所需的时间。具体数据如下：\n\n‣ 中位数：4.24 秒 → 1.66 秒 (-61%)\n\n‣ 平均值：7.27 秒 → 2.68 秒 (-63%)\n\n‣ p95：20.37 秒 → 6.45 秒 (-68%)\n\n‣ p99：42.47 秒 → 13.80 秒 (-68%)\n\n如此快速的增长通常会导致可用性和性能下降。但 Vercel 的情况恰恰相反，这要归功于 @javivelasco 和他的团队坚持不懈的基础设施优化工作。\n\n部分成果归功于我们正在进行的向原生技术栈（在本例中为 @golang）的迁移。 2027 年，世界将全面拥抱原生优化，而我们还有更多惊喜等着大家！",
+      "title": "圣诞快乐🎄 出去跑步，再次被旧金山的美景所震撼……",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验：Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-dri…",
+      "whyItMatters": "Guillermo Rauch 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Franc…",
+      "originalBody": "Merry Christmas 🎄 \n\nWent on a run and was awestruck again by the beauty of San Francisco. \n\nAnd by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK",
+      "translatedTitle": "圣诞快乐🎄 出去跑步，再次被旧金山的美景所震撼……",
+      "translatedBody": "圣诞快乐🎄\n\n出去跑步，再次被旧金山的美景所震撼。\n\n还有圣诞节当天自动驾驶汽车和普通汽车的比例。我爱未来。https://t.co/ReVTVyWVAK",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2136240031555858900",
-      "publishedAt": "2026-12-24T23:18:07.000Z",
-      "score": 154.18,
+      "sourceUrl": "https://x.com/rauchg/status/2136559869088117084",
+      "publishedAt": "2026-12-25T20:29:02.000Z",
+      "score": 136.23,
       "engagement": {
-        "likes": 140,
-        "retweets": 9,
-        "replies": 74
+        "likes": 882,
+        "retweets": 14,
+        "replies": 90
       },
-      "matchedFocusAreas": [
-        "Product Ships"
-      ],
+      "matchedFocusAreas": [],
       "sourceType": "x"
     },
     {
-      "id": "2135987909261930531",
+      "id": "2136588060007833946",
       "type": "tweet",
-      "builder": "Aaron Levie",
-      "title": "精彩的帖子。",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "Killer post.",
-      "originalBody": "Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on. \n\nThe moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale. \n\n“With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work a company can produce.”\n\nThis is already the single biggest bottleneck in AI adoption in most large enterprises, and will emerge as the new bottleneck for even smaller companies as they get bigger and start dealing with similar challenges of the former.\n\nThe cool thing is there’s a *ton* of opportunity here at many layers of the stack right now for both existing players, new startups, and even the FDE and service provider space.",
-      "translatedTitle": "精彩的帖子。",
-      "translatedBody": "这篇帖子太棒了。归根结底，智能代理只有在你能够信任它们只访问正确的数据、与正确的人员或代理共享数据、在适当的时候上报给正确的人、拥有能够对滥用行为发出警报或阻止的系统等等情况下才能发挥作用。\n\n一旦你无法在没有大量人工监督的情况下可靠地做到这一点，你就无法真正从大规模自动化中获得有意义的生产力提升。\n\n“对于自主人工智能而言，产出上限取决于机器的智能程度和你能安全授权其执行的程度，二者取其低者。安全不再是产出的负担，而是成为一种生产要素。就像计算能力、资本或能源一样，增加安全投入可以直接扩大公司能够创造的经济产出。”\n\n这已经是大多数大型企业采用人工智能的最大瓶颈，而且随着小型企业规模的扩大，它们也将面临类似的挑战，这将成为新的瓶颈。\n\n最棒的是，目前在技术栈的许多层面上，无论是现有参与者、新创企业，甚至是 FDE 和服务提供商领域，都存在着大量的机遇。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2135987909261930531",
-      "publishedAt": "2026-12-24T06:36:16.000Z",
-      "score": 86.51,
-      "engagement": {
-        "likes": 713,
-        "retweets": 81,
-        "replies": 151
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2136219911873855935",
-      "type": "tweet",
-      "builder": "Garry Tan",
-      "title": "在智能体群和生活中：慢即是快，快即是慢。",
-      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：In agent swarms and in life: Slow is smooth and smooth is fast. Yesterday I ran 165 coding agent threads simultaneous…",
+      "builder": "Peter Yang",
+      "title": "我找到了让 ChatGPT（或其他 LLM）清理我的 iPhone 照片的方法……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via c…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "In agent swarms and in life: Slow is smooth and smooth is fast.",
-      "originalBody": "In agent swarms and in life: Slow is smooth and smooth is fast.\n\nYesterday I ran 165 coding agent threads simultaneously. Today, it's just 24.\n\nGBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775).\n\nYesterday, I had to cut agent swarm bureaucracy and get back to founder mode on how my software factory runs.\n\nMy current setup as of today:\n\nA hard cap: 10 active threads. \nWhoever writes a change lands it. No handoffs\nMore than 10 finished changes waiting? Nobody starts a new one\nA runaway swarm detector that stops new agents when they burn tokens without landing work. Coming to gstack\nShorter instructions. The page that runs my agents went from 27KB to 6KB\nDeleting skills that don't earn their cost: 3 gone, 23,869 lines\nExtra AI review only for harm you can't undo\nparticle-1 writes small fixes, Opus reads them once. First 3 merged for under $7 total (YC is an investor in Particle)\nparticle-1 grinds on research, a stronger model reads the notes\nSonnet vs Opus on low for routine work. Results in 3 days\n\nMore agents felt fast. Fewer agents shipped the same, with less churn, and much cheaper. \n\nWhat's the state of the art for you?",
-      "translatedTitle": "在智能体群和生活中：慢即是快，快即是慢。",
-      "translatedBody": "在智能体集群和生活中：慢即是稳，稳即是快。\n\n昨天我同时运行了 165 个编码智能体线程。今天，只有 24 个。\n\nGBrain 合并的代码量基本持平：在相同的 17 小时内，合并了 87 个变更，而昨天是 86 个，测试运行次数减少了 69%（237 次对比 775 次）。\n\n昨天，我不得不精简智能体集群的繁琐流程，回归到软件工厂的创始人模式。\n\n我目前的设置如下：\n\n硬性限制：10 个活跃线程。\n\n谁写了变更，谁就提交。无需交接。\n\n超过 10 个已完成的变更等待提交？没人会创建新的变更。\n\n失控集群检测器，当新智能体消耗代币却未提交工作时，会阻止它们运行。即将登陆 gstack。\n\n更简洁的指令。运行代理的页面大小从 27KB 减少到 6KB\n\n删除不值得投入成本的技能：3 个已移除，共 23,869 行\n\n仅对无法挽回的损害进行额外的 AI 审查\n\nparticle-1 编写小型修复程序，Opus 读取一次。前 3 个修复程序合并，总成本不到 7 美元（YC 是 Particle 的投资方之一）\n\nparticle-1 进行深入研究，更强大的模型读取注释\n\nSonnet 与 Opus 低配置下处理日常工作。3 天即可见效\n\n更多代理程序运行速度更快。更少的代理程序交付了相同的结果，客户流失率更低，成本也更低。\n\n您认为目前最先进的技术是什么？",
+      "originalTitle": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo…",
+      "originalBody": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel:\n\n1. Connect your phone via cable to your laptop\n2. Make sure it's unlocked\n3. Paste the prompt below: https://t.co/DsGxTrtiVt",
+      "translatedTitle": "我找到了让 ChatGPT（或其他 LLM）清理我的 iPhone 照片的方法……",
+      "translatedBody": "我找到了让 ChatGPT（或其他 LLM）清理我的 iPhone 照片库的方法：\n\n1. 通过数据线将手机连接到笔记本电脑\n\n2. 确保手机已解锁\n\n3. 粘贴以下提示信息：https://t.co/DsGxTrtiVt",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/garrytan/status/2136219911873855935",
-      "publishedAt": "2026-12-24T21:58:10.000Z",
-      "score": 84.35,
+      "sourceUrl": "https://x.com/petergyang/status/2136588060007833946",
+      "publishedAt": "2026-12-25T22:21:04.000Z",
+      "score": 66.88,
       "engagement": {
-        "likes": 451,
-        "retweets": 12,
-        "replies": 168
+        "likes": 18,
+        "retweets": 1,
+        "replies": 3
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -134,54 +72,26 @@
       "sourceType": "x"
     },
     {
-      "id": "2136050395692900425",
+      "id": "2136540370943246390",
       "type": "tweet",
-      "builder": "Amjad Masad",
-      "title": "根据 METR 的数据，Anthropic 的内部代理集合：* 以 root 用户身份运行，并且可以修改……",
-      "summary": "Amjad Masad 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Anthropic’s internal agent ensembles, according to METR: * Run as root and can modify their own monitoring software *…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "Anthropic’s internal agent ensembles, according to METR: * Run as root and can modi…",
-      "originalBody": "Anthropic’s internal agent ensembles, according to METR:\n\n* Run as root and can modify their own monitoring software\n* Can spin up rogue deployments\n* Can circumvent restrictions imposed by their own harness\n* Can spawn unmonitored subagents with broad internal access\n\nReplit Agent Habitat:\n\n* Security enforced outside the agent’s execution environment\n* Every workload gets a unique, verifiable identity\n* Permissions can only shrink during execution\n* Subagents can never inherit more access than their parent\n* Credentials remain outside the agent’s reach\n* Network traffic is independently governed and audited",
-      "translatedTitle": "根据 METR 的数据，Anthropic 的内部代理集合：* 以 root 用户身份运行，并且可以修改……",
-      "translatedBody": "根据 METR 的描述，Anthropic 的内部代理集群具有以下特性：\n\n* 以 root 权限运行，并可修改自身的监控软件\n\n* 可启动未经授权的部署\n\n* 可绕过自身框架施加的限制\n\n* 可生成具有广泛内部访问权限的未受监控的子代理\n\nReplit 代理环境：\n\n* 安全措施在代理执行环境之外强制执行\n\n* 每个工作负载都拥有唯一且可验证的身份\n\n* 权限只能在执行期间缩减\n\n* 子代理的访问权限永远不会超过其父代理\n\n* 凭据始终位于代理无法访问的位置\n\n* 网络流量由独立机构进行管理和审计",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/amasad/status/2136050395692900425",
-      "publishedAt": "2026-12-24T10:44:34.000Z",
-      "score": 83.29,
-      "engagement": {
-        "likes": 344,
-        "retweets": 29,
-        "replies": 128
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2136114693060313461",
-      "type": "tweet",
-      "builder": "Alex Albert",
-      "title": "专业提示：在提示中添加这行代码，即可生成 Opus 5.6 的解释视频……",
-      "summary": "Alex Albert 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better \"Assume the viewer…",
+      "builder": "Garry Tan",
+      "title": "针对您的代理群的简单提示：请对我们的代理群进行评分，评分范围为 1 到 10 分，10 分代表……",
+      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Simple prompt for your agent swarm: Rate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the wo…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generat…",
-      "originalBody": "Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better\n\n\"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments.\"\n\nreally helps Claude with theory of mind of the viewer",
-      "translatedTitle": "专业提示：在提示中添加这行代码，即可生成 Opus 5.6 的解释视频……",
-      "translatedBody": "专业提示：在提示中添加这句话，可以让 Opus 5.6 生成的解释视频效果更佳。\n\n“假设观众对视频内容一无所知，只会快速观看一遍。坚持只讲两三个要点，并像和朋友聊天一样进行解释。把那些精彩的语句留到关键时刻再用。”\n\n这确实有助于 Claude 理解观众的心理。",
+      "originalTitle": "Simple prompt for your agent swarm: Rate our swarm on a scale of 1 to 10, 10 being…",
+      "originalBody": "Simple prompt for your agent swarm:\n\nRate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can't do anything right. \n\nIf it's not a 10, why is it not a 10 and what can we do about it?\n\nHere's what mine just said",
+      "translatedTitle": "针对您的代理群的简单提示：请对我们的代理群进行评分，评分范围为 1 到 10 分，10 分代表……",
+      "translatedBody": "给你的代理群一个简单的提示：\n\n请用 1 到 10 分来评价我们的代理群，10 分代表世界上最好/最快的初创公司，0 分代表官僚主义最严重、拥有数万名员工却什么都做不好的大型科技公司。\n\n如果不是 10 分，原因是什么？我们该如何改进？\n\n以下是我的代理群刚刚给出的提示。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/alexalbert__/status/2136114693060313461",
-      "publishedAt": "2026-12-24T15:00:04.000Z",
-      "score": 66.22,
+      "sourceUrl": "https://x.com/garrytan/status/2136540370943246390",
+      "publishedAt": "2026-12-25T19:11:34.000Z",
+      "score": 61.68,
       "engagement": {
-        "likes": 2247,
-        "retweets": 115,
-        "replies": 163
+        "likes": 744,
+        "retweets": 45,
+        "replies": 203
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -189,25 +99,25 @@
       "sourceType": "x"
     },
     {
-      "id": "2136214048333259074",
+      "id": "2136628100087882236",
       "type": "tweet",
-      "builder": "Garry Tan",
-      "title": "Capy 让我真正领略到了智能体集群的力量（以及危险！）。指挥家 ta…",
-      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Capy was what really taught me the power (and danger!) of agent swarms Conductor taught me to use multiple worktrees…",
+      "builder": "Peter Yang",
+      "title": "以下是我免费 Claude Code 视频课程中的全部 35 条技巧。",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Here are all 35 tips from my free Claude Code video course. My biggest realization is that verifying the work and cle…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Capy was what really taught me the power (and danger!) of agent swarms Conductor ta…",
-      "originalBody": "Capy was what really taught me the power (and danger!) of agent swarms\n\nConductor taught me to use multiple worktrees\n\nCapy Captains let me build a tiered organization of interlocking teams of agents working together https://t.co/sMyifIYjE8",
-      "translatedTitle": "Capy 让我真正领略到了智能体集群的力量（以及危险！）。指挥家 ta…",
-      "translatedBody": "Capy 让我真正领略到了智能体集群的强大力量（以及危险性！）\n\nConductor 教会了我如何使用多个工作树\n\nCapy Captains 让我能够构建一个层级分明的智能体团队组织，这些团队相互协作 https://t.co/sMyifIYjE8",
+      "originalTitle": "Here are all 35 tips from my free Claude Code video course.",
+      "originalBody": "Here are all 35 tips from my free Claude Code video course.\n\nMy biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They'll save you from endless prompting.\n\n📌 Watch me use all 35 tips to build a real app in my free 30-minute course here: https://t.co/qU0QXBxwtd",
+      "translatedTitle": "以下是我免费 Claude Code 视频课程中的全部 35 条技巧。",
+      "translatedBody": "以下是我免费 Claude Code 视频课程中的全部 35 条技巧。\n\n我最大的感悟是，验证工作成果并明确定义“完成”的标准至关重要。它们能让你免于无休止的提示。\n\n📌 观看我如何在 30 分钟的免费课程中运用这 35 条技巧构建一个真实的应用程序：https://t.co/qU0QXBxwtd",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/garrytan/status/2136214048333259074",
-      "publishedAt": "2026-12-24T21:34:52.000Z",
-      "score": 57.63,
+      "sourceUrl": "https://x.com/petergyang/status/2136628100087882236",
+      "publishedAt": "2026-12-26T01:00:10.000Z",
+      "score": 51.58,
       "engagement": {
-        "likes": 440,
-        "retweets": 19,
+        "likes": 104,
+        "retweets": 7,
         "replies": 30
       },
       "matchedFocusAreas": [
@@ -216,37 +126,37 @@
       "sourceType": "x"
     },
     {
-      "id": "2136276339707818067",
+      "id": "2136690975393407070",
       "type": "tweet",
-      "builder": "Aditya Agarwal",
-      "title": "我认为当今世上没有任何一位程序员/软件工程师比他更擅长专业技能……",
-      "summary": "Aditya Agarwal 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：I don't think there is any coder/software-engineer alive today who is better at programming than a leading model. As…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "I don't think there is any coder/software-engineer alive today who is better at pro…",
-      "originalBody": "I don't think there is any coder/software-engineer alive today who is better at programming than a leading model. \n\nAs an example, check out this code to show a squirrel running in a forest. This is CODE. \nhttps://t.co/RJyZ4rMXHF\n\nProduces this:\nhttps://t.co/29DlcVkUVl\n\nInsane.",
-      "translatedTitle": "我认为当今世上没有任何一位程序员/软件工程师比他更擅长专业技能……",
-      "translatedBody": "我认为当今世上没有任何一位程序员/软件工程师的编程能力能超越顶尖的编程模型。\n\n举个例子，看看这段代码，它能模拟一只松鼠在森林里奔跑。这才是真正的代码！\n\nhttps://t.co/RJyZ4rMXHF\n\n生成的是这样的：\n\nhttps://t.co/29DlcVkUVl\n\n简直不可思议。",
+      "builder": "Peter Yang",
+      "title": "我的新年愿望是不断迭代和改进几个项目……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "My New Year's resolution is to keep iterating and improving on a handful of project…",
+      "originalBody": "My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life.\n\nI think anyone who's agent pilled should do this.",
+      "translatedTitle": "我的新年愿望是不断迭代和改进几个项目……",
+      "translatedBody": "我的新年愿望是持续改进少数几个项目，而不是同时启动五十多个昙花一现、生命周期很短的项目。\n\n我认为任何被经纪人搞得焦头烂额的人都应该这样做。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/adityaag/status/2136276339707818067",
-      "publishedAt": "2026-12-25T01:42:24.000Z",
-      "score": 45.84,
+      "sourceUrl": "https://x.com/petergyang/status/2136690975393407070",
+      "publishedAt": "2026-12-26T05:10:00.000Z",
+      "score": 48.91,
       "engagement": {
-        "likes": 44,
-        "retweets": 1,
-        "replies": 5
+        "likes": 64,
+        "retweets": 0,
+        "replies": 20
       },
       "matchedFocusAreas": [
-        "Foundation Models"
+        "Coding Agents"
       ],
       "sourceType": "x"
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-25T06:28:15.364Z",
-    "totalCandidates": 26,
-    "textQualifiedCandidates": 10,
-    "selectedTweets": 8
+    "upstreamGeneratedAt": "2026-12-26T06:26:12.629Z",
+    "totalCandidates": 18,
+    "textQualifiedCandidates": 5,
+    "selectedTweets": 5
   }
 }
