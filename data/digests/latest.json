@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-27",
-  "generatedAt": "2026-12-27T04:59:22.277Z",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T05:31:44.851Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-27",
+  "title": "AI Builders Daily | 2026-12-28",
   "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 18 条候选动态里，筛出 5 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "intro": "已从 23 条候选动态里，筛出 10 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -15,55 +15,86 @@
     {
       "slug": "foundation-models",
       "label": "Foundation Models"
+    },
+    {
+      "slug": "product-ships",
+      "label": "Product Ships"
     }
   ],
   "tweetHighlights": [
     {
-      "id": "2136559869088117084",
+      "id": "2136922186317496670",
       "type": "tweet",
       "builder": "Guillermo Rauch",
-      "title": "圣诞快乐🎄 出去跑步，再次被旧金山的美景所震撼……",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验：Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Francisco. And by the ratio of self-dri…",
-      "whyItMatters": "Guillermo Rauch 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "Merry Christmas 🎄 Went on a run and was awestruck again by the beauty of San Franc…",
-      "originalBody": "Merry Christmas 🎄 \n\nWent on a run and was awestruck again by the beauty of San Francisco. \n\nAnd by the ratio of self-driving cars to normal ones on Christmas Day. I love the future. https://t.co/ReVTVyWVAK",
-      "translatedTitle": "圣诞快乐🎄 出去跑步，再次被旧金山的美景所震撼……",
-      "translatedBody": "圣诞快乐🎄\n\n出去跑步，再次被旧金山的美景所震撼。\n\n还有圣诞节当天自动驾驶汽车和普通汽车的比例。我爱未来。https://t.co/ReVTVyWVAK",
+      "title": "大多数人会利用人工智能创造奇迹，但他们很快就会忘记这些奇迹，然后……",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：Most people will produce miracles with AI, that they'll quickly forget about and get bored of. What no one is adverti…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
+      "originalTitle": "Most people will produce miracles with AI, that they'll quickly forget about and ge…",
+      "originalBody": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of.\n\nWhat no one is advertising is that software is still extraordinarily difficult to 'sign off on'. Meaning, you ship it to production, maintain, and sweat the details of.\n\nEven the most innocent, smallest CLI program you can produce has a *spectacularly large* security and correctness surface. \n\nEach thing you 'release' or dependency you replace is a mini-pandora box. From securing the supply chain of the program, through the release lifecycle, to keeping up with the most dynamic security landscape in history (think: post-quantum cryptography), to thoroughly enunciating its invariants and proving them.\n\nThe alpha seems to be in producing one of these miracles and seeing them all the way through.",
+      "translatedTitle": "大多数人会利用人工智能创造奇迹，但他们很快就会忘记这些奇迹，然后……",
+      "translatedBody": "大多数人会用人工智能创造出奇迹，但很快就会忘记，并感到厌倦。\n\n然而，没人提及的是，软件的“验收”仍然极其困难。这意味着，你需要将其部署到生产环境，进行维护，并关注每一个细节。\n\n即使是最简单、最小的命令行程序，也存在着极其庞大的安全性和正确性问题。\n\n你发布的每一个程序，或者你替换的每一个依赖项，都如同打开了一个小型潘多拉魔盒。从确保程序供应链的安全，到贯穿整个发布生命周期，再到应对历史上最瞬息万变的安全形势（例如：后量子密码学），以及彻底阐明并证明其不变性，无一例外。\n\n关键似乎在于创造出这些奇迹，并一路见证它们的最终成功。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2136559869088117084",
-      "publishedAt": "2026-12-25T20:29:02.000Z",
-      "score": 136.23,
+      "sourceUrl": "https://x.com/rauchg/status/2136922186317496670",
+      "publishedAt": "2026-12-26T20:28:45.000Z",
+      "score": 163.47,
       "engagement": {
-        "likes": 882,
-        "retweets": 14,
-        "replies": 90
+        "likes": 1187,
+        "retweets": 53,
+        "replies": 208
+      },
+      "matchedFocusAreas": [
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2136772170483482774",
+      "type": "tweet",
+      "builder": "Swyx",
+      "title": "埃隆确认置顶帖中的链接“一年多来”没有被降低排名。",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验：elon confirmed link in top post is not deboosted for \"over a year\". i was calling this out in late 2024. most social…",
+      "whyItMatters": "Swyx 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "elon confirmed link in top post is not deboosted for \"over a year\".",
+      "originalBody": "elon confirmed link in top post is not deboosted for \"over a year\". i was calling this out in late 2024.\n\nmost social media received wisdom is cargo culting\n\n\"last post went viral because we turned around three times and sneezed when mercury was in retrograde\" \n\nfuck that life. poast your best shit at all times in ways that future you would be proud. the lion does not concern himself with the posting habits of sheep.",
+      "translatedTitle": "埃隆确认置顶帖中的链接“一年多来”没有被降低排名。",
+      "translatedBody": "埃隆确认置顶帖的链接“一年多”都没被降级。我在2024年底就指出了这一点。\n\n大多数社交媒体上的“金科玉律”都是盲目跟风。\n\n“上一条帖子爆红是因为水星逆行的时候我们打了三个喷嚏，然后转身就走”\n\n去他妈的。随时随地发布你最棒的内容，以未来你会引以为傲的方式。狮子不会在意绵羊的发帖习惯。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/swyx/status/2136772170483482774",
+      "publishedAt": "2026-12-26T10:32:39.000Z",
+      "score": 131.21,
+      "engagement": {
+        "likes": 198,
+        "retweets": 6,
+        "replies": 125
       },
       "matchedFocusAreas": [],
       "sourceType": "x"
     },
     {
-      "id": "2136588060007833946",
+      "id": "2136848546066206939",
       "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "我找到了让 ChatGPT（或其他 LLM）清理我的 iPhone 照片的方法……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via c…",
+      "builder": "Aaron Levie",
+      "title": "在科技史上，从未出现过两个极其相似的团队……",
+      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：There’s never been a point in technology history where two extremely similar teams, with roughly the same budget, and…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo…",
-      "originalBody": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel:\n\n1. Connect your phone via cable to your laptop\n2. Make sure it's unlocked\n3. Paste the prompt below: https://t.co/DsGxTrtiVt",
-      "translatedTitle": "我找到了让 ChatGPT（或其他 LLM）清理我的 iPhone 照片的方法……",
-      "translatedBody": "我找到了让 ChatGPT（或其他 LLM）清理我的 iPhone 照片库的方法：\n\n1. 通过数据线将手机连接到笔记本电脑\n\n2. 确保手机已解锁\n\n3. 粘贴以下提示信息：https://t.co/DsGxTrtiVt",
+      "originalTitle": "There’s never been a point in technology history where two extremely similar teams,…",
+      "originalBody": "There’s never been a point in technology history where two extremely similar teams, with roughly the same budget, and the same level of talent, could have a 10-20x difference in output simply based on the choices they make in their tech and processes.\n\nThe underlying technology, workflows, and systems that are implemented to empower people to be able to work with agents are driving the greatest gap in execution that we’ve ever seen. Your model and harness, how you test and review code, your ability to parallelize agentic work, the ability to give agents the right context, and a few other choices are having night and day differences in output right now.\n\nWe're at a point, increasingly, where you can effectively guess a team or company's tech stack simply by looking at their velocity. Or, conversely, you can understand how quickly or slowly they're going to be based on their choices in architecture. \n\nIn 2027, this is going to show up as a major driver in differences in the kinds of output that teams and companies get from AI. The differences were conceptual in 2025, just showing I ital signs of what this would look like in 2026, and will be stark by 2027.\n\nIf you get to design your processes from scratch it’s an amazing advantage right now. For everyone else the project is to adopt the best practices from the teams doing it the best as quickly as possible.",
+      "translatedTitle": "在科技史上，从未出现过两个极其相似的团队……",
+      "translatedBody": "在科技史上，从未有过两个极其相似的团队，预算和人才水平大致相同，却仅仅因为技术和流程的选择，产出就相差 10 到 20 倍的情况。\n\n用于赋能人们与智能体协作的底层技术、工作流程和系统，正在造成前所未有的执行差距。你的模型和工具、代码测试和审查方式、智能体并行工作的能力、为智能体提供正确上下文的能力，以及其他一些选择，都会对最终产出产生天壤之别的影响。\n\n如今，我们越来越能够通过观察团队或公司的开发速度来大致判断其技术栈。或者反过来，你也可以根据他们在架构上的选择来判断他们的开发速度。\n\n到 2027 年，这将成为影响团队和公司从人工智能中获得产出差异的主要驱动因素。 2025 年的差异还只是概念上的，2026 年才初见端倪，到 2027 年将会非常显著。\n\n如果你能从零开始设计流程，那现在就是一个巨大的优势。而对于其他人来说，关键在于尽快借鉴那些做得最好的团队的最佳实践。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2136588060007833946",
-      "publishedAt": "2026-12-25T22:21:04.000Z",
-      "score": 66.88,
+      "sourceUrl": "https://x.com/levie/status/2136848546066206939",
+      "publishedAt": "2026-12-26T15:36:08.000Z",
+      "score": 86.59,
       "engagement": {
-        "likes": 18,
-        "retweets": 1,
-        "replies": 3
+        "likes": 740,
+        "retweets": 64,
+        "replies": 167
       },
       "matchedFocusAreas": [
         "Coding Agents",
@@ -72,26 +103,26 @@
       "sourceType": "x"
     },
     {
-      "id": "2136540370943246390",
+      "id": "2136923689232855137",
       "type": "tweet",
-      "builder": "Garry Tan",
-      "title": "针对您的代理群的简单提示：请对我们的代理群进行评分，评分范围为 1 到 10 分，10 分代表……",
-      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Simple prompt for your agent swarm: Rate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the wo…",
+      "builder": "Thariq",
+      "title": "我一直很喜欢用这个提示来避免马虎：在实施过程中，保持一个运行列表……",
+      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：a prompt I've been liking to avoid slop: while implementing this, keep a running list of the taste and design decisio…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Simple prompt for your agent swarm: Rate our swarm on a scale of 1 to 10, 10 being…",
-      "originalBody": "Simple prompt for your agent swarm:\n\nRate our swarm on a scale of 1 to 10, 10 being the best/fastest startup in the world and 0 being the most bureaucratic big tech co with tens of thousands of employees that can't do anything right. \n\nIf it's not a 10, why is it not a 10 and what can we do about it?\n\nHere's what mine just said",
-      "translatedTitle": "针对您的代理群的简单提示：请对我们的代理群进行评分，评分范围为 1 到 10 分，10 分代表……",
-      "translatedBody": "给你的代理群一个简单的提示：\n\n请用 1 到 10 分来评价我们的代理群，10 分代表世界上最好/最快的初创公司，0 分代表官僚主义最严重、拥有数万名员工却什么都做不好的大型科技公司。\n\n如果不是 10 分，原因是什么？我们该如何改进？\n\n以下是我的代理群刚刚给出的提示。",
+      "originalTitle": "a prompt I've been liking to avoid slop: while implementing this, keep a running li…",
+      "originalBody": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
+      "translatedTitle": "我一直很喜欢用这个提示来避免马虎：在实施过程中，保持一个运行列表……",
+      "translatedBody": "为了避免粗制滥造，我推荐以下方法：\n\n在实施过程中，请记录下你遇到的所有与我的提示不符的品味和设计决策。最后，请将它们以及你针对每个决策考虑过的其他方案一起输出给我。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/garrytan/status/2136540370943246390",
-      "publishedAt": "2026-12-25T19:11:34.000Z",
-      "score": 61.68,
+      "sourceUrl": "https://x.com/trq212/status/2136923689232855137",
+      "publishedAt": "2026-12-26T20:34:44.000Z",
+      "score": 75.36,
       "engagement": {
-        "likes": 744,
-        "retweets": 45,
-        "replies": 203
+        "likes": 14222,
+        "retweets": 552,
+        "replies": 271
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -99,64 +130,117 @@
       "sourceType": "x"
     },
     {
-      "id": "2136628100087882236",
+      "id": "2137030602838958093",
       "type": "tweet",
       "builder": "Peter Yang",
-      "title": "以下是我免费 Claude Code 视频课程中的全部 35 条技巧。",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Here are all 35 tips from my free Claude Code video course. My biggest realization is that verifying the work and cle…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Here are all 35 tips from my free Claude Code video course.",
-      "originalBody": "Here are all 35 tips from my free Claude Code video course.\n\nMy biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They'll save you from endless prompting.\n\n📌 Watch me use all 35 tips to build a real app in my free 30-minute course here: https://t.co/qU0QXBxwtd",
-      "translatedTitle": "以下是我免费 Claude Code 视频课程中的全部 35 条技巧。",
-      "translatedBody": "以下是我免费 Claude Code 视频课程中的全部 35 条技巧。\n\n我最大的感悟是，验证工作成果并明确定义“完成”的标准至关重要。它们能让你免于无休止的提示。\n\n📌 观看我如何在 30 分钟的免费课程中运用这 35 条技巧构建一个真实的应用程序：https://t.co/qU0QXBxwtd",
+      "title": "我真的很喜欢Claude app里的一项功能——@nateparrott 的Claude Design画布……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：I do really like one thing in the Claude app - @nateparrott's Claude Design canvas (you can trigger it with /design).…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "I do really like one thing in the Claude app - @nateparrott's Claude Design canvas…",
+      "originalBody": "I do really like one thing in the Claude app - @nateparrott's Claude Design canvas (you can trigger it with /design). \n\nI do most of my iterations in the canvas before telling Claude to build the app or feature (the building part is easy now!)\n\nKinda surprising neither Codex nor Antigravity have this built-in design functionality.\n\nI talk more about it in this video: https://t.co/qU0QXBxwtd",
+      "translatedTitle": "我真的很喜欢Claude app里的一项功能——@nateparrott 的Claude Design画布……",
+      "translatedBody": "我真的很喜欢 Claude 应用里的一个功能——@nateparrott 的 Claude Design 画布（你可以用 /design 命令触发它）。\n\n我通常会在画布里完成大部分迭代，然后再让 Claude 构建应用或功能（现在构建过程变得非常简单！）。\n\n令人惊讶的是，Codex 和 Antigravity 都没有内置这种设计功能。\n\n我在这个视频里详细讲解了：https://t.co/qU0QXBxwtd",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2136628100087882236",
-      "publishedAt": "2026-12-26T01:00:10.000Z",
-      "score": 51.58,
+      "sourceUrl": "https://x.com/petergyang/status/2137030602838958093",
+      "publishedAt": "2026-12-27T03:39:34.000Z",
+      "score": 70.79,
       "engagement": {
-        "likes": 104,
-        "retweets": 7,
-        "replies": 30
+        "likes": 34,
+        "retweets": 2,
+        "replies": 10
       },
       "matchedFocusAreas": [
-        "Coding Agents"
+        "Coding Agents",
+        "Product Ships"
       ],
       "sourceType": "x"
     },
     {
-      "id": "2136690975393407070",
+      "id": "2136965333894443166",
       "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "我的新年愿望是不断迭代和改进几个项目……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "My New Year's resolution is to keep iterating and improving on a handful of project…",
-      "originalBody": "My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life.\n\nI think anyone who's agent pilled should do this.",
-      "translatedTitle": "我的新年愿望是不断迭代和改进几个项目……",
-      "translatedBody": "我的新年愿望是持续改进少数几个项目，而不是同时启动五十多个昙花一现、生命周期很短的项目。\n\n我认为任何被经纪人搞得焦头烂额的人都应该这样做。",
+      "builder": "Thariq",
+      "title": "这是模型如何以非线性方式变得更智能的一个例子，它们现在可以轻松地……",
+      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I rem…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
+      "originalTitle": "this is an example of how models get smarter in non-linear ways, they can now easil…",
+      "originalBody": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once\n\nI remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just wouldn't. It could only think about the task in front of it. https://t.co/nvyWl7a3XQ",
+      "translatedTitle": "这是模型如何以非线性方式变得更智能的一个例子，它们现在可以轻松地……",
+      "translatedBody": "这就是模型如何以非线性方式变得更智能的一个例子，它们现在可以轻松地同时处理多项任务。\n\n我记得大概六到八个月前，我尝试用工具调用让模型执行这项操作，但它就是做不到。它当时只能专注于眼前的任务。https://t.co/nvyWl7a3XQ",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2136690975393407070",
-      "publishedAt": "2026-12-26T05:10:00.000Z",
-      "score": 48.91,
+      "sourceUrl": "https://x.com/trq212/status/2136965333894443166",
+      "publishedAt": "2026-12-26T23:20:13.000Z",
+      "score": 63.49,
       "engagement": {
-        "likes": 64,
+        "likes": 1407,
+        "retweets": 41,
+        "replies": 82
+      },
+      "matchedFocusAreas": [
+        "Foundation Models"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2136891860962693282",
+      "type": "tweet",
+      "builder": "Nan Yu",
+      "title": "非常合理的监管措施是在用户通信中披露人工智能代理。",
+      "summary": "Nan Yu 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Very sensible regulation would be to disclose AI agents in user comms. I’m perfectly fine talking to AI support in mo…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Very sensible regulation would be to disclose AI agents in user comms.",
+      "originalBody": "Very sensible regulation would be to disclose AI agents in user comms. \n\nI’m perfectly fine talking to AI support in most cases but it should be mandatory to be transparent about it.\n\nHas wide ranging implications for things like reply bots and uhh… paid content subscriptions https://t.co/NhGIM3wT3J",
+      "translatedTitle": "非常合理的监管措施是在用户通信中披露人工智能代理。",
+      "translatedBody": "非常合理的监管措施是在用户交流中披露人工智能代理。\n\n大多数情况下，我完全可以接受与人工智能支持人员沟通，但公开透明应该是强制性的。\n\n这会对回复机器人以及付费内容订阅等诸多方面产生深远影响。https://t.co/NhGIM3wT3J",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/thenanyu/status/2136891860962693282",
+      "publishedAt": "2026-12-26T18:28:15.000Z",
+      "score": 43.96,
+      "engagement": {
+        "likes": 31,
         "retweets": 0,
-        "replies": 20
+        "replies": 4
       },
       "matchedFocusAreas": [
         "Coding Agents"
       ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2136887900273086535",
+      "type": "tweet",
+      "builder": "Zara Zhang",
+      "title": "我忘了说，现在注册 Pomelo 即可获得 30 美元免费积分……",
+      "summary": "Zara Zhang 的最新观点聚焦在可执行的一线经验：I forgot to mention, when you sign up for Pomelo now you’ll get - $30 in free credits (enough to make quite a few nic…",
+      "whyItMatters": "Zara Zhang 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "I forgot to mention, when you sign up for Pomelo now you’ll get - $30 in free credi…",
+      "originalBody": "I forgot to mention, when you sign up for Pomelo now you’ll get \n- $30 in free credits (enough to make quite a few nice things)\n- Free domain & hosting \n- Connect sites to your own domains for free\n\nHave fun playing! https://t.co/gp9MGEKNFI",
+      "translatedTitle": "我忘了说，现在注册 Pomelo 即可获得 30 美元免费积分……",
+      "translatedBody": "我忘了说，现在注册 Pomelo 即可获得：\n\n- 30 美元免费积分（足够做不少好东西）\n\n- 免费域名和主机\n\n- 免费将网站连接到您自己的域名\n\n玩得开心！https://t.co/gp9MGEKNFI",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/zarazhangrui/status/2136887900273086535",
+      "publishedAt": "2026-12-26T18:12:31.000Z",
+      "score": 22.93,
+      "engagement": {
+        "likes": 62,
+        "retweets": 4,
+        "replies": 7
+      },
+      "matchedFocusAreas": [],
       "sourceType": "x"
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-26T06:26:12.629Z",
-    "totalCandidates": 18,
-    "textQualifiedCandidates": 5,
-    "selectedTweets": 5
+    "upstreamGeneratedAt": "2026-12-27T06:26:43.922Z",
+    "totalCandidates": 23,
+    "textQualifiedCandidates": 10,
+    "selectedTweets": 8
   }
 }
