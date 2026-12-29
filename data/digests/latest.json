@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-28",
-  "generatedAt": "2026-12-28T05:31:44.851Z",
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T06:33:18.653Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-28",
-  "summary": "今天最值得看的是 Guillermo Rauch 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 23 条候选动态里，筛出 10 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "title": "AI Builders Daily | 2026-12-29",
+  "summary": "今天最值得看的是 Swyx 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
+  "intro": "已从 24 条候选动态里，筛出 8 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -13,142 +13,84 @@
       "label": "Coding Agents"
     },
     {
-      "slug": "foundation-models",
-      "label": "Foundation Models"
-    },
-    {
       "slug": "product-ships",
       "label": "Product Ships"
     }
   ],
   "tweetHighlights": [
     {
-      "id": "2136922186317496670",
-      "type": "tweet",
-      "builder": "Guillermo Rauch",
-      "title": "大多数人会利用人工智能创造奇迹，但他们很快就会忘记这些奇迹，然后……",
-      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：Most people will produce miracles with AI, that they'll quickly forget about and get bored of. What no one is adverti…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
-      "originalTitle": "Most people will produce miracles with AI, that they'll quickly forget about and ge…",
-      "originalBody": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of.\n\nWhat no one is advertising is that software is still extraordinarily difficult to 'sign off on'. Meaning, you ship it to production, maintain, and sweat the details of.\n\nEven the most innocent, smallest CLI program you can produce has a *spectacularly large* security and correctness surface. \n\nEach thing you 'release' or dependency you replace is a mini-pandora box. From securing the supply chain of the program, through the release lifecycle, to keeping up with the most dynamic security landscape in history (think: post-quantum cryptography), to thoroughly enunciating its invariants and proving them.\n\nThe alpha seems to be in producing one of these miracles and seeing them all the way through.",
-      "translatedTitle": "大多数人会利用人工智能创造奇迹，但他们很快就会忘记这些奇迹，然后……",
-      "translatedBody": "大多数人会用人工智能创造出奇迹，但很快就会忘记，并感到厌倦。\n\n然而，没人提及的是，软件的“验收”仍然极其困难。这意味着，你需要将其部署到生产环境，进行维护，并关注每一个细节。\n\n即使是最简单、最小的命令行程序，也存在着极其庞大的安全性和正确性问题。\n\n你发布的每一个程序，或者你替换的每一个依赖项，都如同打开了一个小型潘多拉魔盒。从确保程序供应链的安全，到贯穿整个发布生命周期，再到应对历史上最瞬息万变的安全形势（例如：后量子密码学），以及彻底阐明并证明其不变性，无一例外。\n\n关键似乎在于创造出这些奇迹，并一路见证它们的最终成功。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/rauchg/status/2136922186317496670",
-      "publishedAt": "2026-12-26T20:28:45.000Z",
-      "score": 163.47,
-      "engagement": {
-        "likes": 1187,
-        "retweets": 53,
-        "replies": 208
-      },
-      "matchedFocusAreas": [
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2136772170483482774",
+      "id": "2137692204474978510",
       "type": "tweet",
       "builder": "Swyx",
-      "title": "埃隆确认置顶帖中的链接“一年多来”没有被降低排名。",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验：elon confirmed link in top post is not deboosted for \"over a year\". i was calling this out in late 2024. most social…",
+      "title": "哈佛商学院的研究课程必须加入2025年与2026年人类活动格局转变的讨论……",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验：anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade (for…",
       "whyItMatters": "Swyx 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "elon confirmed link in top post is not deboosted for \"over a year\".",
-      "originalBody": "elon confirmed link in top post is not deboosted for \"over a year\". i was calling this out in late 2024.\n\nmost social media received wisdom is cargo culting\n\n\"last post went viral because we turned around three times and sneezed when mercury was in retrograde\" \n\nfuck that life. poast your best shit at all times in ways that future you would be proud. the lion does not concern himself with the posting habits of sheep.",
-      "translatedTitle": "埃隆确认置顶帖中的链接“一年多来”没有被降低排名。",
-      "translatedBody": "埃隆确认置顶帖的链接“一年多”都没被降级。我在2024年底就指出了这一点。\n\n大多数社交媒体上的“金科玉律”都是盲目跟风。\n\n“上一条帖子爆红是因为水星逆行的时候我们打了三个喷嚏，然后转身就走”\n\n去他妈的。随时随地发布你最棒的内容，以未来你会引以为傲的方式。狮子不会在意绵羊的发帖习惯。",
+      "originalTitle": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies…",
+      "originalBody": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade\n\n(for the record i think some of this is overreacting but the sentiment is what it is and some of these are def own goals as @lulumeservey has pointed out) https://t.co/eCQCATaYmS https://t.co/O0cEuZNeYP",
+      "translatedTitle": "哈佛商学院的研究课程必须加入2025年与2026年人类活动格局转变的讨论……",
+      "translatedBody": "未来十年，哈佛商学院的课程附录中必须加入“2025 年与 2026 年人为因素转变”这一主题。\n\n（声明一下，我觉得有些反应过度，但这种情绪就是如此，而且正如 @lulumeservey 指出的那样，其中一些观点确实是搬起石头砸自己的脚。）https://t.co/eCQCATaYmS https://t.co/O0cEuZNeYP",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2136772170483482774",
-      "publishedAt": "2026-12-26T10:32:39.000Z",
-      "score": 131.21,
+      "sourceUrl": "https://x.com/swyx/status/2137692204474978510",
+      "publishedAt": "2026-12-28T23:28:32.000Z",
+      "score": 148.34,
       "engagement": {
-        "likes": 198,
-        "retweets": 6,
-        "replies": 125
+        "likes": 262,
+        "retweets": 11,
+        "replies": 87
       },
       "matchedFocusAreas": [],
       "sourceType": "x"
     },
     {
-      "id": "2136848546066206939",
+      "id": "2137716606306504907",
       "type": "tweet",
-      "builder": "Aaron Levie",
-      "title": "在科技史上，从未出现过两个极其相似的团队……",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Foundation Models：There’s never been a point in technology history where two extremely similar teams, with roughly the same budget, and…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Foundation Models。",
-      "originalTitle": "There’s never been a point in technology history where two extremely similar teams,…",
-      "originalBody": "There’s never been a point in technology history where two extremely similar teams, with roughly the same budget, and the same level of talent, could have a 10-20x difference in output simply based on the choices they make in their tech and processes.\n\nThe underlying technology, workflows, and systems that are implemented to empower people to be able to work with agents are driving the greatest gap in execution that we’ve ever seen. Your model and harness, how you test and review code, your ability to parallelize agentic work, the ability to give agents the right context, and a few other choices are having night and day differences in output right now.\n\nWe're at a point, increasingly, where you can effectively guess a team or company's tech stack simply by looking at their velocity. Or, conversely, you can understand how quickly or slowly they're going to be based on their choices in architecture. \n\nIn 2027, this is going to show up as a major driver in differences in the kinds of output that teams and companies get from AI. The differences were conceptual in 2025, just showing I ital signs of what this would look like in 2026, and will be stark by 2027.\n\nIf you get to design your processes from scratch it’s an amazing advantage right now. For everyone else the project is to adopt the best practices from the teams doing it the best as quickly as possible.",
-      "translatedTitle": "在科技史上，从未出现过两个极其相似的团队……",
-      "translatedBody": "在科技史上，从未有过两个极其相似的团队，预算和人才水平大致相同，却仅仅因为技术和流程的选择，产出就相差 10 到 20 倍的情况。\n\n用于赋能人们与智能体协作的底层技术、工作流程和系统，正在造成前所未有的执行差距。你的模型和工具、代码测试和审查方式、智能体并行工作的能力、为智能体提供正确上下文的能力，以及其他一些选择，都会对最终产出产生天壤之别的影响。\n\n如今，我们越来越能够通过观察团队或公司的开发速度来大致判断其技术栈。或者反过来，你也可以根据他们在架构上的选择来判断他们的开发速度。\n\n到 2027 年，这将成为影响团队和公司从人工智能中获得产出差异的主要驱动因素。 2025 年的差异还只是概念上的，2026 年才初见端倪，到 2027 年将会非常显著。\n\n如果你能从零开始设计流程，那现在就是一个巨大的优势。而对于其他人来说，关键在于尽快借鉴那些做得最好的团队的最佳实践。",
+      "builder": "Peter Yang",
+      "title": "我认为负责推行这项变革的Anthropico公司领导层应该听取各方意见……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarb…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "I think the Anthropic leaders in charge of shipping this change should listen to fo…",
+      "originalBody": "I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarbus who have built their whole careers on being developer first.\n\nI hope they can understand that they've lost alot of trust with devs (and not just devs on X) and should be careful shipping stuff that damages it further.\n\nBrand is a really important asset to protect and that starts with  humility and just listening and responding, no matter how smart you think you are.\n\nhttps://t.co/0ZHtNhG4gd",
+      "translatedTitle": "我认为负责推行这项变革的Anthropico公司领导层应该听取各方意见……",
+      "translatedBody": "我认为负责此次变更的 Anthropologie 领导层应该听取像 @addyosmani 和 @edwinarbus 这样以开发者为先的人士的意见。\n\n我希望他们能明白，他们已经失去了很多开发者的信任（不仅仅是 X 平台上的开发者），因此在发布任何可能进一步损害这种信任的内容时都应该格外谨慎。\n\n品牌是一项非常重要的资产，必须加以保护。而保护品牌始于谦逊，始于倾听和回应，无论你自认为多么聪明。\n\nhttps://t.co/0ZHtNhG4gd",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2136848546066206939",
-      "publishedAt": "2026-12-26T15:36:08.000Z",
-      "score": 86.59,
+      "sourceUrl": "https://x.com/petergyang/status/2137716606306504907",
+      "publishedAt": "2026-12-29T01:05:30.000Z",
+      "score": 97.23,
       "engagement": {
-        "likes": 740,
-        "retweets": 64,
-        "replies": 167
+        "likes": 201,
+        "retweets": 4,
+        "replies": 24
       },
       "matchedFocusAreas": [
         "Coding Agents",
-        "Foundation Models"
+        "Product Ships"
       ],
       "sourceType": "x"
     },
     {
-      "id": "2136923689232855137",
+      "id": "2137792466636152922",
       "type": "tweet",
-      "builder": "Thariq",
-      "title": "我一直很喜欢用这个提示来避免马虎：在实施过程中，保持一个运行列表……",
-      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：a prompt I've been liking to avoid slop: while implementing this, keep a running list of the taste and design decisio…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "a prompt I've been liking to avoid slop: while implementing this, keep a running li…",
-      "originalBody": "a prompt I've been liking to avoid slop:\n\nwhile implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other options you considered for each one.",
-      "translatedTitle": "我一直很喜欢用这个提示来避免马虎：在实施过程中，保持一个运行列表……",
-      "translatedBody": "为了避免粗制滥造，我推荐以下方法：\n\n在实施过程中，请记录下你遇到的所有与我的提示不符的品味和设计决策。最后，请将它们以及你针对每个决策考虑过的其他方案一起输出给我。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/trq212/status/2136923689232855137",
-      "publishedAt": "2026-12-26T20:34:44.000Z",
-      "score": 75.36,
-      "engagement": {
-        "likes": 14222,
-        "retweets": 552,
-        "replies": 271
-      },
-      "matchedFocusAreas": [
-        "Coding Agents"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2137030602838958093",
-      "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "我真的很喜欢Claude app里的一项功能——@nateparrott 的Claude Design画布……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：I do really like one thing in the Claude app - @nateparrott's Claude Design canvas (you can trigger it with /design).…",
+      "builder": "Aaron Levie",
+      "title": "从事软件行业25年了，不到一年时间，整个行业就发生了翻天覆地的变化。",
+      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Been in software for 25 years and in less than 1 year the entire thing has flipped. The entirety of creating software…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "I do really like one thing in the Claude app - @nateparrott's Claude Design canvas…",
-      "originalBody": "I do really like one thing in the Claude app - @nateparrott's Claude Design canvas (you can trigger it with /design). \n\nI do most of my iterations in the canvas before telling Claude to build the app or feature (the building part is easy now!)\n\nKinda surprising neither Codex nor Antigravity have this built-in design functionality.\n\nI talk more about it in this video: https://t.co/qU0QXBxwtd",
-      "translatedTitle": "我真的很喜欢Claude app里的一项功能——@nateparrott 的Claude Design画布……",
-      "translatedBody": "我真的很喜欢 Claude 应用里的一个功能——@nateparrott 的 Claude Design 画布（你可以用 /design 命令触发它）。\n\n我通常会在画布里完成大部分迭代，然后再让 Claude 构建应用或功能（现在构建过程变得非常简单！）。\n\n令人惊讶的是，Codex 和 Antigravity 都没有内置这种设计功能。\n\n我在这个视频里详细讲解了：https://t.co/qU0QXBxwtd",
+      "originalTitle": "Been in software for 25 years and in less than 1 year the entire thing has flipped.",
+      "originalBody": "Been in software for 25 years and in less than 1 year the entire thing has flipped. \n\nThe entirety of creating software since the beginning was that you were constrained on how hard it was to write code, so shipping could never outrun the design and planning process even if you tried your hardest. The long pole was generally always the time it took to build what you were imagining.\n\nNow it’s all inverted. Writing the code is going to become the fastest part of the whole exercise, and the planning and then delivery will be trying to keep up for dear life. 2 major bottlenecks are emerging: (1) knowing the right, coherent things to build for your customers a few steps ahead of the coding, and (2) getting product to customers in a safe, secure, and reliable way. \n\nThere will be a huge premium on the companies that can build systems that support the front and back end of delivering software into market at agent speed. And inevitably this is going to fundamentally change most of the practices of a tech company.\n\nProduct management (or equivalent) has to move about 10X quicker than before, somehow staying extremely close to customer problems and coming up with coherent approaches to how it all comes together. Design systems are going to be gold because you can’t be bottlenecked on UX. \n\nYour testing, code review, and security infra have to be wildly upgraded to ensure you’re not slowed down after the coding agents are done. And even product marketing and adoption is fundamentally different because the release planning cycles of the past no longer work.\n\nTech companies are going to look entirely different in the next year, basically time to rethink everything.",
+      "translatedTitle": "从事软件行业25年了，不到一年时间，整个行业就发生了翻天覆地的变化。",
+      "translatedBody": "从事软件行业25年，不到一年时间，整个行业就发生了翻天覆地的变化。\n\n从一开始，软件开发的整个过程都受到代码编写难度的限制，因此即使你竭尽全力，交付速度也永远无法超越设计和规划流程。通常情况下，耗时最长的环节是实现你设想的功能所需的时间。\n\n现在情况完全颠倒了。编写代码将成为整个过程中最快的部分，而规划和交付则必须竭尽全力才能跟上。两大瓶颈正在涌现：(1) 在编码之前几步就了解应该为客户构建哪些正确且连贯的产品；(2) 以安全可靠的方式将产品交付给客户。\n\n能够构建支持软件快速上市的前端和后端系统的公司将获得极高的溢价。而这必然会从根本上改变大多数科技公司的运作方式。\n\n产品管理（或类似职位）的速度必须比以往快十倍，同时还要密切关注客户问题，并制定出能够将所有问题整合起来的连贯方案。设计系统将至关重要，因为用户体验（UX）环节绝对不能成为瓶颈。\n\n测试、代码审查和安全基础设施必须进行大幅升级，以确保在编码人员完成工作后，整个流程不会受到影响。甚至产品营销和推广也发生了根本性的变化，因为过去的发布计划周期已经不再适用。\n\n科技公司在未来一年将面目全非，基本上需要重新思考一切。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2137030602838958093",
-      "publishedAt": "2026-12-27T03:39:34.000Z",
-      "score": 70.79,
+      "sourceUrl": "https://x.com/levie/status/2137792466636152922",
+      "publishedAt": "2026-12-29T06:06:56.000Z",
+      "score": 95.63,
       "engagement": {
-        "likes": 34,
-        "retweets": 2,
+        "likes": 45,
+        "retweets": 4,
         "replies": 10
       },
       "matchedFocusAreas": [
@@ -158,53 +100,54 @@
       "sourceType": "x"
     },
     {
-      "id": "2136965333894443166",
+      "id": "2137685989682475266",
       "type": "tweet",
-      "builder": "Thariq",
-      "title": "这是模型如何以非线性方式变得更智能的一个例子，它们现在可以轻松地……",
-      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models：this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I rem…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models。",
-      "originalTitle": "this is an example of how models get smarter in non-linear ways, they can now easil…",
-      "originalBody": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once\n\nI remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just wouldn't. It could only think about the task in front of it. https://t.co/nvyWl7a3XQ",
-      "translatedTitle": "这是模型如何以非线性方式变得更智能的一个例子，它们现在可以轻松地……",
-      "translatedBody": "这就是模型如何以非线性方式变得更智能的一个例子，它们现在可以轻松地同时处理多项任务。\n\n我记得大概六到八个月前，我尝试用工具调用让模型执行这项操作，但它就是做不到。它当时只能专注于眼前的任务。https://t.co/nvyWl7a3XQ",
+      "builder": "Peter Yang",
+      "title": "在人工智能可以克隆任何东西的时代，我想向大家介绍一下K的故事……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：In an age when AI can clone anything, I want to point you all to the story of the Kumamoto bear. In 2010, a prefectur…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
+      "originalTitle": "In an age when AI can clone anything, I want to point you all to the story of the K…",
+      "originalBody": "In an age when AI can clone anything, I want to point you all to the story of the Kumamoto bear.\n\nIn 2010, a prefecture in Japan made him to attract tourists and let businesses in Japan use his image for free. You just have to apply and help promote Kumamon. Now he's one of the most popular mascots in Japan, and products with his face have sold about $11B since 2011.\n\nI saw the bear everywhere on my trip to Kyushu.\n\nWhen anyone can copy your work, maybe the best move is to let them use your IP to spread the word (with your approval).",
+      "translatedTitle": "在人工智能可以克隆任何东西的时代，我想向大家介绍一下K的故事……",
+      "translatedBody": "在人工智能可以复制任何东西的时代，我想和大家分享一下熊本熊的故事。\n\n2010年，日本熊本县为了吸引游客，创造了熊本熊，并允许日本企业免费使用它的形象。你只需要申请并协助推广熊本熊即可。如今，它已成为日本最受欢迎的吉祥物之一，自2011年以来，印有它形象的产品销售额已达约110亿美元。\n\n我在九州旅行时，到处都能看到熊本熊的身影。\n\n当任何人都可以复制你的作品时，或许最好的做法就是（经你同意）允许他们使用你的知识产权来传播信息。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/trq212/status/2136965333894443166",
-      "publishedAt": "2026-12-26T23:20:13.000Z",
-      "score": 63.49,
+      "sourceUrl": "https://x.com/petergyang/status/2137685989682475266",
+      "publishedAt": "2026-12-28T23:03:50.000Z",
+      "score": 89.84,
       "engagement": {
-        "likes": 1407,
-        "retweets": 41,
-        "replies": 82
+        "likes": 39,
+        "retweets": 3,
+        "replies": 28
       },
       "matchedFocusAreas": [
-        "Foundation Models"
+        "Coding Agents",
+        "Product Ships"
       ],
       "sourceType": "x"
     },
     {
-      "id": "2136891860962693282",
+      "id": "2137611137617400167",
       "type": "tweet",
-      "builder": "Nan Yu",
-      "title": "非常合理的监管措施是在用户通信中披露人工智能代理。",
-      "summary": "Nan Yu 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Very sensible regulation would be to disclose AI agents in user comms. I’m perfectly fine talking to AI support in mo…",
+      "builder": "Thariq",
+      "title": "我真的很享受给我的Dot打电话，在城市里散步，聊天……",
+      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off wo…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "Very sensible regulation would be to disclose AI agents in user comms.",
-      "originalBody": "Very sensible regulation would be to disclose AI agents in user comms. \n\nI’m perfectly fine talking to AI support in most cases but it should be mandatory to be transparent about it.\n\nHas wide ranging implications for things like reply bots and uhh… paid content subscriptions https://t.co/NhGIM3wT3J",
-      "translatedTitle": "非常合理的监管措施是在用户通信中披露人工智能代理。",
-      "translatedBody": "非常合理的监管措施是在用户交流中披露人工智能代理。\n\n大多数情况下，我完全可以接受与人工智能支持人员沟通，但公开透明应该是强制性的。\n\n这会对回复机器人以及付费内容订阅等诸多方面产生深远影响。https://t.co/NhGIM3wT3J",
+      "originalTitle": "I have been really enjoying calling my Dot, walking around the city, talking about…",
+      "originalBody": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done.",
+      "translatedTitle": "我真的很享受给我的Dot打电话，在城市里散步，聊天……",
+      "translatedBody": "我真的很享受和我的 Dot 通话，在城市里散步，谈论想法，然后让它衍生出工作，或者在我完成后写下笔记。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/thenanyu/status/2136891860962693282",
-      "publishedAt": "2026-12-26T18:28:15.000Z",
-      "score": 43.96,
+      "sourceUrl": "https://x.com/trq212/status/2137611137617400167",
+      "publishedAt": "2026-12-28T18:06:24.000Z",
+      "score": 77.64,
       "engagement": {
-        "likes": 31,
-        "retweets": 0,
-        "replies": 4
+        "likes": 2246,
+        "retweets": 40,
+        "replies": 219
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -212,35 +155,87 @@
       "sourceType": "x"
     },
     {
-      "id": "2136887900273086535",
+      "id": "2137584473013453165",
       "type": "tweet",
-      "builder": "Zara Zhang",
-      "title": "我忘了说，现在注册 Pomelo 即可获得 30 美元免费积分……",
-      "summary": "Zara Zhang 的最新观点聚焦在可执行的一线经验：I forgot to mention, when you sign up for Pomelo now you’ll get - $30 in free credits (enough to make quite a few nic…",
-      "whyItMatters": "Zara Zhang 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "I forgot to mention, when you sign up for Pomelo now you’ll get - $30 in free credi…",
-      "originalBody": "I forgot to mention, when you sign up for Pomelo now you’ll get \n- $30 in free credits (enough to make quite a few nice things)\n- Free domain & hosting \n- Connect sites to your own domains for free\n\nHave fun playing! https://t.co/gp9MGEKNFI",
-      "translatedTitle": "我忘了说，现在注册 Pomelo 即可获得 30 美元免费积分……",
-      "translatedBody": "我忘了说，现在注册 Pomelo 即可获得：\n\n- 30 美元免费积分（足够做不少好东西）\n\n- 免费域名和主机\n\n- 免费将网站连接到您自己的域名\n\n玩得开心！https://t.co/gp9MGEKNFI",
+      "builder": "Amjad Masad",
+      "title": "至少上一代大型科技公司虽然监视了你，但却为你提供了产品……",
+      "summary": "Amjad Masad 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：At least the last generation of Big Tech spied on you but gave you the product for free. This new Big Tech will spy o…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
+      "originalTitle": "At least the last generation of Big Tech spied on you but gave you the product for…",
+      "originalBody": "At least the last generation of Big Tech spied on you but gave you the product for free.\n\nThis new Big Tech will spy on you AND make you pay for it.\n\nYou’d have to have no self-respect to be okay with such a deal. https://t.co/gqws5zF4kb",
+      "translatedTitle": "至少上一代大型科技公司虽然监视了你，但却为你提供了产品……",
+      "translatedBody": "至少上一代科技巨头会监视你，但会免费提供产品。\n\n而新一代科技巨头不仅会监视你，还会让你为此付费。\n\n除非你毫无自尊，否则不可能接受这样的交易。https://t.co/gqws5zF4kb",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/zarazhangrui/status/2136887900273086535",
-      "publishedAt": "2026-12-26T18:12:31.000Z",
-      "score": 22.93,
+      "sourceUrl": "https://x.com/amasad/status/2137584473013453165",
+      "publishedAt": "2026-12-28T16:20:27.000Z",
+      "score": 75.28,
       "engagement": {
-        "likes": 62,
-        "retweets": 4,
-        "replies": 7
+        "likes": 1860,
+        "retweets": 178,
+        "replies": 100
+      },
+      "matchedFocusAreas": [
+        "Product Ships"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2137770912275718454",
+      "type": "tweet",
+      "builder": "Nan Yu",
+      "title": "跳伞是最好的反拖延症工具。",
+      "summary": "Nan Yu 的最新观点聚焦在可执行的一线经验：skydive is the greatest anti-procrastination tool. whatever stupid computer-based admin you were putting off, just as…",
+      "whyItMatters": "Nan Yu 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "skydive is the greatest anti-procrastination tool.",
+      "originalBody": "skydive is the greatest anti-procrastination tool. whatever stupid computer-based admin you were putting off, just ask skydive to do it",
+      "translatedTitle": "跳伞是最好的反拖延症工具。",
+      "translatedBody": "跳伞是最好的反拖延工具。不管你之前在拖延什么愚蠢的电脑行政工作，直接让跳伞来帮你搞定就行了。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/thenanyu/status/2137770912275718454",
+      "publishedAt": "2026-12-29T04:41:18.000Z",
+      "score": 44.16,
+      "engagement": {
+        "likes": 60,
+        "retweets": 0,
+        "replies": 5
+      },
+      "matchedFocusAreas": [],
+      "sourceType": "x"
+    },
+    {
+      "id": "2137782433961726059",
+      "type": "tweet",
+      "builder": "Zara Zhang",
+      "title": "哇，@catherineee_md 制作了这个漂亮的网站，可以让你打印出你的 2…",
+      "summary": "Zara Zhang 的最新观点聚焦在可执行的一线经验：Wow @catherineee_md made this beautiful website that allows you to print out your 2026 Wrapped as a receipt It has go…",
+      "whyItMatters": "Zara Zhang 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "Wow @catherineee_md made this beautiful website that allows you to print out your 2…",
+      "originalBody": "Wow @catherineee_md made this beautiful website that allows you to print out your 2026 Wrapped as a receipt\n\nIt has gone viral on Instagram with 180k views!\n(made with Pomelo, link below) https://t.co/zKSvXgoQTD",
+      "translatedTitle": "哇，@catherineee_md 制作了这个漂亮的网站，可以让你打印出你的 2…",
+      "translatedBody": "哇！@catherineee_md 制作了这个超棒的网站，可以把你的 2026 年 Wrapped 打印成收据！\n\n它在 Instagram 上爆红，浏览量高达 18 万！\n\n（使用 Pomelo 制作，链接如下）https://t.co/zKSvXgoQTD",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/zarazhangrui/status/2137782433961726059",
+      "publishedAt": "2026-12-29T05:27:04.000Z",
+      "score": 37.96,
+      "engagement": {
+        "likes": 14,
+        "retweets": 0,
+        "replies": 2
       },
       "matchedFocusAreas": [],
       "sourceType": "x"
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-27T06:26:43.922Z",
-    "totalCandidates": 23,
-    "textQualifiedCandidates": 10,
+    "upstreamGeneratedAt": "2026-12-29T06:28:18.122Z",
+    "totalCandidates": 24,
+    "textQualifiedCandidates": 8,
     "selectedTweets": 8
   }
 }
