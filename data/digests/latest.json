@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30T05:39:20.137Z",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T05:40:48.241Z",
   "timezone": "Asia/Shanghai",
-  "title": "AI Builders Daily | 2026-12-30",
+  "title": "AI Builders Daily | 2026-12-31",
   "summary": "今天最值得看的是 Swyx 的文字动态，全部内容已按中文优先的信息卡方式整理在站内。",
-  "intro": "已从 24 条候选动态里，筛出 8 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
+  "intro": "已从 23 条候选动态里，筛出 9 条纯文字相关内容，再选出最值得你阅读的 builder 更新。",
   "ownerName": "Zara",
   "briefName": "AI Builders Daily",
   "focusAreas": [
@@ -13,141 +13,91 @@
       "label": "Coding Agents"
     },
     {
+      "slug": "foundation-models",
+      "label": "Foundation Models"
+    },
+    {
       "slug": "product-ships",
       "label": "Product Ships"
     }
   ],
   "tweetHighlights": [
     {
-      "id": "2137692204474978510",
+      "id": "2138042198377803999",
       "type": "tweet",
       "builder": "Swyx",
-      "title": "哈佛商学院的研究课程必须加入2025年与2026年人类活动格局转变的讨论……",
-      "summary": "Swyx 的最新观点聚焦在可执行的一线经验：anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade (for…",
-      "whyItMatters": "Swyx 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies…",
-      "originalBody": "anthropic 2025 vs 2026 vibe shift must be added to harvard business school studies appendix for the next decade\n\n(for the record i think some of this is overreacting but the sentiment is what it is and some of these are def own goals as @lulumeservey has pointed out) https://t.co/eCQCATaYmS https://t.co/O0cEuZNeYP",
-      "translatedTitle": "哈佛商学院的研究课程必须加入2025年与2026年人类活动格局转变的讨论……",
-      "translatedBody": "未来十年，哈佛商学院的课程附录中必须加入“2025 年与 2026 年人为因素转变”这一主题。\n\n（声明一下，我觉得有些反应过度，但这种情绪就是如此，而且正如 @lulumeservey 指出的那样，其中一些观点确实是搬起石头砸自己的脚。）https://t.co/eCQCATaYmS https://t.co/O0cEuZNeYP",
+      "title": "断言：通用人工智能（AGI）的必要且充分条件是人类水平的实时交互……",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验，命中主题 Foundation Models / Product Ships：assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence input-blocking compacting…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Foundation Models、Product Ships。",
+      "originalTitle": "assertion: a necessary AND sufficient condition of AGI is human-level realtime inte…",
+      "originalBody": "assertion: a necessary AND sufficient condition of AGI is human-level realtime intelligence\n\ninput-blocking compacting is an antipattern and needs to die in 2027. it's an embarrassment that Codex/ClaudeCode/etc still have it to this day*\n\nslow agi is artificial intelligence but is not artificial life\n\nCoT/looping reasoning is getting more efficient every generation, but is a dead end for use by the general population and for deeply focused synchronous live cowork. SkyDive/Thinky Interaction/Gemini Live launches this month were a big swing back towards the right direction.\n\n*solved by bot/dot/duet patterns but nobody has committed to it being primary",
+      "translatedTitle": "断言：通用人工智能（AGI）的必要且充分条件是人类水平的实时交互……",
+      "translatedBody": "断言：通用人工智能（AGI）的必要且充分条件是人类水平的实时智能。\n\n输入阻塞压缩是一种反模式，应该在2027年被淘汰。Codex/ClaudeCode等软件至今仍在使用它，实在令人尴尬。\n\n慢速AGI是人工智能，但不是人工生命。\n\nCoT/循环推理每一代都在变得更高效，但对于普通用户和需要深度同步实时协作的场景来说，它已经走到了尽头。本月SkyDive/Thinky Interaction/Gemini Live的发布标志着我们正朝着正确的方向迈出了重要一步。\n\n*虽然可以通过机器人/点/二重奏模式解决，但目前还没有人将其作为主要解决方案。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/swyx/status/2137692204474978510",
-      "publishedAt": "2026-12-28T23:28:32.000Z",
-      "score": 131.42,
+      "sourceUrl": "https://x.com/swyx/status/2138042198377803999",
+      "publishedAt": "2026-12-29T22:39:17.000Z",
+      "score": 178.09,
       "engagement": {
-        "likes": 262,
-        "retweets": 11,
-        "replies": 87
-      },
-      "matchedFocusAreas": [],
-      "sourceType": "x"
-    },
-    {
-      "id": "2137716606306504907",
-      "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "我认为负责推行这项变革的Anthropico公司领导层应该听取各方意见……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarb…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "I think the Anthropic leaders in charge of shipping this change should listen to fo…",
-      "originalBody": "I think the Anthropic leaders in charge of shipping this change should listen to folks like @addyosmani and @edwinarbus who have built their whole careers on being developer first.\n\nI hope they can understand that they've lost alot of trust with devs (and not just devs on X) and should be careful shipping stuff that damages it further.\n\nBrand is a really important asset to protect and that starts with  humility and just listening and responding, no matter how smart you think you are.\n\nhttps://t.co/0ZHtNhG4gd",
-      "translatedTitle": "我认为负责推行这项变革的Anthropico公司领导层应该听取各方意见……",
-      "translatedBody": "我认为负责此次变更的 Anthropologie 领导层应该听取像 @addyosmani 和 @edwinarbus 这样以开发者为先的人士的意见。\n\n我希望他们能明白，他们已经失去了很多开发者的信任（不仅仅是 X 平台上的开发者），因此在发布任何可能进一步损害这种信任的内容时都应该格外谨慎。\n\n品牌是一项非常重要的资产，必须加以保护。而保护品牌始于谦逊，始于倾听和回应，无论你自认为多么聪明。\n\nhttps://t.co/0ZHtNhG4gd",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2137716606306504907",
-      "publishedAt": "2026-12-29T01:05:30.000Z",
-      "score": 78.69,
-      "engagement": {
-        "likes": 201,
-        "retweets": 4,
-        "replies": 24
+        "likes": 61,
+        "retweets": 2,
+        "replies": 102
       },
       "matchedFocusAreas": [
-        "Coding Agents",
+        "Foundation Models",
         "Product Ships"
       ],
       "sourceType": "x"
     },
     {
-      "id": "2137685989682475266",
+      "id": "2138007487752372594",
       "type": "tweet",
-      "builder": "Peter Yang",
-      "title": "在人工智能可以克隆任何东西的时代，我想向大家介绍一下K的故事……",
-      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：In an age when AI can clone anything, I want to point you all to the story of the Kumamoto bear. In 2010, a prefectur…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "In an age when AI can clone anything, I want to point you all to the story of the K…",
-      "originalBody": "In an age when AI can clone anything, I want to point you all to the story of the Kumamoto bear.\n\nIn 2010, a prefecture in Japan made him to attract tourists and let businesses in Japan use his image for free. You just have to apply and help promote Kumamon. Now he's one of the most popular mascots in Japan, and products with his face have sold about $11B since 2011.\n\nI saw the bear everywhere on my trip to Kyushu.\n\nWhen anyone can copy your work, maybe the best move is to let them use your IP to spread the word (with your approval).",
-      "translatedTitle": "在人工智能可以克隆任何东西的时代，我想向大家介绍一下K的故事……",
-      "translatedBody": "在人工智能可以复制任何东西的时代，我想和大家分享一下熊本熊的故事。\n\n2010年，日本熊本县为了吸引游客，创造了熊本熊，并允许日本企业免费使用它的形象。你只需要申请并协助推广熊本熊即可。如今，它已成为日本最受欢迎的吉祥物之一，自2011年以来，印有它形象的产品销售额已达约110亿美元。\n\n我在九州旅行时，到处都能看到熊本熊的身影。\n\n当任何人都可以复制你的作品时，或许最好的做法就是（经你同意）允许他们使用你的知识产权来传播信息。",
+      "builder": "Guillermo Rauch",
+      "title": "我会在心里记下那些让我印象深刻的人工智能成就，并留意是谁……",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them. I think 100% of th…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
+      "originalTitle": "I keep a mental list of the AI feats I’m really impressed with and take note of who…",
+      "originalBody": "I keep a mental list of the AI feats I’m really impressed with and take note of who’s behind them.\n\nI think 100% of the time it’s been expert and seasoned engineers who spend every day and night thinking about software. From systems engineering breakthroughs, to cybersecurity discoveries.\n\nThere’s probably a carve out for games, where the artistic component shines through. But I’ve noticed non-experts struggle with the last mile of what makes something truly great, like performance and product usability.\n\nMaybe the tldr is that AI has a “rich get richer” effect for experts, they produce more and higher quality stuff. It’s worth becoming great!",
+      "translatedTitle": "我会在心里记下那些让我印象深刻的人工智能成就，并留意是谁……",
+      "translatedBody": "我会在心里记下那些真正让我印象深刻的人工智能成就，并留意背后的贡献者。\n\n我认为，百分之百的情况下，这些成就都出自那些日夜钻研软件的资深工程师之手。从系统工程的突破到网络安全的发现，无一例外。\n\n游戏领域或许是个例外，因为艺术性在其中得以充分展现。但我注意到，非专业人士往往难以攻克真正伟大作品的最后难关，例如性能和产品易用性。\n\n或许可以这样概括：人工智能对专家而言具有“强者愈强”的效应，他们能够产出更多更高质量的作品。努力成为专家是值得的！",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/petergyang/status/2137685989682475266",
-      "publishedAt": "2026-12-28T23:03:50.000Z",
-      "score": 73.33,
+      "sourceUrl": "https://x.com/rauchg/status/2138007487752372594",
+      "publishedAt": "2026-12-29T20:21:21.000Z",
+      "score": 160.93,
       "engagement": {
-        "likes": 39,
-        "retweets": 3,
-        "replies": 28
+        "likes": 651,
+        "retweets": 29,
+        "replies": 184
       },
       "matchedFocusAreas": [
-        "Coding Agents",
         "Product Ships"
       ],
       "sourceType": "x"
     },
     {
-      "id": "2137792466636152922",
+      "id": "2138091180613398757",
       "type": "tweet",
-      "builder": "Aaron Levie",
-      "title": "从事软件行业25年了，不到一年时间，整个行业就发生了翻天覆地的变化。",
-      "summary": "Aaron Levie 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents / Product Ships：Been in software for 25 years and in less than 1 year the entire thing has flipped. The entirety of creating software…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents、Product Ships。",
-      "originalTitle": "Been in software for 25 years and in less than 1 year the entire thing has flipped.",
-      "originalBody": "Been in software for 25 years and in less than 1 year the entire thing has flipped. \n\nThe entirety of creating software since the beginning was that you were constrained on how hard it was to write code, so shipping could never outrun the design and planning process even if you tried your hardest. The long pole was generally always the time it took to build what you were imagining.\n\nNow it’s all inverted. Writing the code is going to become the fastest part of the whole exercise, and the planning and then delivery will be trying to keep up for dear life. 2 major bottlenecks are emerging: (1) knowing the right, coherent things to build for your customers a few steps ahead of the coding, and (2) getting product to customers in a safe, secure, and reliable way. \n\nThere will be a huge premium on the companies that can build systems that support the front and back end of delivering software into market at agent speed. And inevitably this is going to fundamentally change most of the practices of a tech company.\n\nProduct management (or equivalent) has to move about 10X quicker than before, somehow staying extremely close to customer problems and coming up with coherent approaches to how it all comes together. Design systems are going to be gold because you can’t be bottlenecked on UX. \n\nYour testing, code review, and security infra have to be wildly upgraded to ensure you’re not slowed down after the coding agents are done. And even product marketing and adoption is fundamentally different because the release planning cycles of the past no longer work.\n\nTech companies are going to look entirely different in the next year, basically time to rethink everything.",
-      "translatedTitle": "从事软件行业25年了，不到一年时间，整个行业就发生了翻天覆地的变化。",
-      "translatedBody": "从事软件行业25年，不到一年时间，整个行业就发生了翻天覆地的变化。\n\n从一开始，软件开发的整个过程都受到代码编写难度的限制，因此即使你竭尽全力，交付速度也永远无法超越设计和规划流程。通常情况下，耗时最长的环节是实现你设想的功能所需的时间。\n\n现在情况完全颠倒了。编写代码将成为整个过程中最快的部分，而规划和交付则必须竭尽全力才能跟上。两大瓶颈正在涌现：(1) 在编码之前几步就了解应该为客户构建哪些正确且连贯的产品；(2) 以安全可靠的方式将产品交付给客户。\n\n能够构建支持软件快速上市的前端和后端系统的公司将获得极高的溢价。而这必然会从根本上改变大多数科技公司的运作方式。\n\n产品管理（或类似职位）的速度必须比以往快十倍，同时还要密切关注客户问题，并制定出能够将所有问题整合起来的连贯方案。设计系统将至关重要，因为用户体验（UX）环节绝对不能成为瓶颈。\n\n测试、代码审查和安全基础设施必须进行大幅升级，以确保在编码人员完成工作后，整个流程不会受到影响。甚至产品营销和推广也发生了根本性的变化，因为过去的发布计划周期已经不再适用。\n\n科技公司在未来一年将面目全非，基本上需要重新思考一切。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/levie/status/2137792466636152922",
-      "publishedAt": "2026-12-29T06:06:56.000Z",
-      "score": 72.53,
-      "engagement": {
-        "likes": 45,
-        "retweets": 4,
-        "replies": 10
-      },
-      "matchedFocusAreas": [
-        "Coding Agents",
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2137611137617400167",
-      "type": "tweet",
-      "builder": "Thariq",
-      "title": "我真的很享受给我的Dot打电话，在城市里散步，聊天……",
-      "summary": "Thariq 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off wo…",
+      "builder": "Guillermo Rauch",
+      "title": "20多年前，我改用了Gentoo，这是一个让你变得超级酷炫的Linux发行版。",
+      "summary": "Guillermo Rauch 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool. The pitch was that instead of that…",
       "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
-      "originalTitle": "I have been really enjoying calling my Dot, walking around the city, talking about…",
-      "originalBody": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done.",
-      "translatedTitle": "我真的很享受给我的Dot打电话，在城市里散步，聊天……",
-      "translatedBody": "我真的很享受和我的 Dot 通话，在城市里散步，谈论想法，然后让它衍生出工作，或者在我完成后写下笔记。",
+      "originalTitle": "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.",
+      "originalBody": "20+ years ago I switched to Gentoo, a Linux distribution that made you ultra-cool.\n\nThe pitch was that instead of that \"easy mode\" installing of .𝚍𝚎𝚋 / .𝚛𝚙𝚖 binaries, you used Portage to compile everything from source.\n\nIn return you got architecture-optimized programs and you got to feel hardcore 😂\n\nI think Gentoo never fully took off beyond a niche of early adopters, because the time spent literally compiling your entire operating system + all applications was not tenable. I went back to Debian.\n\nFast forward, it does feel like we're headed to (already in?) a Gentoo-esque era of personal computing. This time, all software personalized to you, secured, built and verified by coding agents.\n\nI suspect this won't just be 'cool', but necessary. Foundational building blocks will come from open source, and not every wheel will be reinvented. But there'll be a last mile of software composition that'll continuously make your computer ultra-fast, ultra-custom and more secure than trusting opaque third-party binaries.",
+      "translatedTitle": "20多年前，我改用了Gentoo，这是一个让你变得超级酷炫的Linux发行版。",
+      "translatedBody": "二十多年前，我转投了Gentoo，一个让你感觉酷毙了的Linux发行版。\n\n它的卖点在于，它摒弃了那种“轻松模式”下安装.txt/.txt二进制文件的简单方式，而是使用Portage从源代码编译所有程序。\n\n作为回报，你可以获得针对特定架构优化的程序，还能体验一把“硬核”的感觉😂\n\n我认为Gentoo从未真正流行起来，它始终只局限于早期用户群体，因为编译整个操作系统和所有应用程序所花费的时间实在太长了。所以我又回到了Debian。\n\n快进到今天，我们似乎正在迈向（或者已经身处？）一个类似Gentoo的个人计算时代。这一次，所有软件都将根据你的个人需求进行定制，并由编码代理进行安全保护、构建和验证。\n\n我怀疑这不仅会“很酷”，而且会成为必需。基础构建模块将来自开源软件，无需重复发明轮子。但是，软件组合的最后阶段将不断使你的计算机变得超快、超可定制，并且比信任不透明的第三方二进制文件更安全。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/trq212/status/2137611137617400167",
-      "publishedAt": "2026-12-28T18:06:24.000Z",
-      "score": 66.09,
+      "sourceUrl": "https://x.com/rauchg/status/2138091180613398757",
+      "publishedAt": "2026-12-30T01:53:55.000Z",
+      "score": 158.65,
       "engagement": {
-        "likes": 2246,
-        "retweets": 40,
-        "replies": 219
+        "likes": 420,
+        "retweets": 19,
+        "replies": 119
       },
       "matchedFocusAreas": [
         "Coding Agents"
@@ -155,87 +105,141 @@
       "sourceType": "x"
     },
     {
-      "id": "2137584473013453165",
+      "id": "2138074809145917542",
       "type": "tweet",
-      "builder": "Amjad Masad",
-      "title": "至少上一代大型科技公司虽然监视了你，但却为你提供了产品……",
-      "summary": "Amjad Masad 的最新观点聚焦在可执行的一线经验，命中主题 Product Ships：At least the last generation of Big Tech spied on you but gave you the product for free. This new Big Tech will spy o…",
-      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Product Ships。",
-      "originalTitle": "At least the last generation of Big Tech spied on you but gave you the product for…",
-      "originalBody": "At least the last generation of Big Tech spied on you but gave you the product for free.\n\nThis new Big Tech will spy on you AND make you pay for it.\n\nYou’d have to have no self-respect to be okay with such a deal. https://t.co/gqws5zF4kb",
-      "translatedTitle": "至少上一代大型科技公司虽然监视了你，但却为你提供了产品……",
-      "translatedBody": "至少上一代科技巨头会监视你，但会免费提供产品。\n\n而新一代科技巨头不仅会监视你，还会让你为此付费。\n\n除非你毫无自尊，否则不可能接受这样的交易。https://t.co/gqws5zF4kb",
+      "builder": "Swyx",
+      "title": "在 @latentspace 上，我们喜欢介绍像 @Pragmatic_Eng 这样的新兴创作者，这……",
+      "summary": "Swyx 的最新观点聚焦在可执行的一线经验：on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels really nice to root for the li…",
+      "whyItMatters": "Swyx 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it fe…",
+      "originalBody": "on @latentspace we like featuring up and coming creators like @Pragmatic_Eng, it feels really nice to root for the little guy, i hope his substack does well https://t.co/Pases8EYEc",
+      "translatedTitle": "在 @latentspace 上，我们喜欢介绍像 @Pragmatic_Eng 这样的新兴创作者，这……",
+      "translatedBody": "在 @latentspace，我们喜欢推荐像 @Pragmatic_Eng 这样的新兴创作者，支持小人物的感觉真好，希望他的 Substack 能发展顺利。https://t.co/Pases8EYEc",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/amasad/status/2137584473013453165",
-      "publishedAt": "2026-12-28T16:20:27.000Z",
-      "score": 65.49,
+      "sourceUrl": "https://x.com/swyx/status/2138074809145917542",
+      "publishedAt": "2026-12-30T00:48:52.000Z",
+      "score": 122.4,
       "engagement": {
-        "likes": 1860,
-        "retweets": 178,
-        "replies": 100
-      },
-      "matchedFocusAreas": [
-        "Product Ships"
-      ],
-      "sourceType": "x"
-    },
-    {
-      "id": "2137770912275718454",
-      "type": "tweet",
-      "builder": "Nan Yu",
-      "title": "跳伞是最好的反拖延症工具。",
-      "summary": "Nan Yu 的最新观点聚焦在可执行的一线经验：skydive is the greatest anti-procrastination tool. whatever stupid computer-based admin you were putting off, just as…",
-      "whyItMatters": "Nan Yu 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "skydive is the greatest anti-procrastination tool.",
-      "originalBody": "skydive is the greatest anti-procrastination tool. whatever stupid computer-based admin you were putting off, just ask skydive to do it",
-      "translatedTitle": "跳伞是最好的反拖延症工具。",
-      "translatedBody": "跳伞是最好的反拖延工具。不管你之前在拖延什么愚蠢的电脑行政工作，直接让跳伞来帮你搞定就行了。",
-      "translationProvider": "google",
-      "translationStatus": "fallback_google",
-      "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/thenanyu/status/2137770912275718454",
-      "publishedAt": "2026-12-29T04:41:18.000Z",
-      "score": 22.03,
-      "engagement": {
-        "likes": 60,
+        "likes": 50,
         "retweets": 0,
-        "replies": 5
+        "replies": 15
       },
       "matchedFocusAreas": [],
       "sourceType": "x"
     },
     {
-      "id": "2137782433961726059",
+      "id": "2138036358736392320",
       "type": "tweet",
-      "builder": "Zara Zhang",
-      "title": "哇，@catherineee_md 制作了这个漂亮的网站，可以让你打印出你的 2…",
-      "summary": "Zara Zhang 的最新观点聚焦在可执行的一线经验：Wow @catherineee_md made this beautiful website that allows you to print out your 2026 Wrapped as a receipt It has go…",
-      "whyItMatters": "Zara Zhang 仍然是高信号来源，值得保留在每日观察列表里。",
-      "originalTitle": "Wow @catherineee_md made this beautiful website that allows you to print out your 2…",
-      "originalBody": "Wow @catherineee_md made this beautiful website that allows you to print out your 2026 Wrapped as a receipt\n\nIt has gone viral on Instagram with 180k views!\n(made with Pomelo, link below) https://t.co/zKSvXgoQTD",
-      "translatedTitle": "哇，@catherineee_md 制作了这个漂亮的网站，可以让你打印出你的 2…",
-      "translatedBody": "哇！@catherineee_md 制作了这个超棒的网站，可以把你的 2026 年 Wrapped 打印成收据！\n\n它在 Instagram 上爆红，浏览量高达 18 万！\n\n（使用 Pomelo 制作，链接如下）https://t.co/zKSvXgoQTD",
+      "builder": "Garry Tan",
+      "title": "我的朋友 @alexandr_wang 心思很细腻，他会把那些让人不舒服的话说出来。",
+      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud. The quote is \"We're such retards…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.",
+      "originalBody": "My friend @alexandr_wang is thoughtful and he says the uncomfortable thing out loud.\n\nThe quote is \"We're such retards.\" We. He's including himself. The NYT headline leaves that out. This was clearly taken out of context. \n\nI disagree that AI makes founders obsolete. I think it makes way more of them.",
+      "translatedTitle": "我的朋友 @alexandr_wang 心思很细腻，他会把那些让人不舒服的话说出来。",
+      "translatedBody": "我的朋友 @alexandr_wang 是个很会思考的人，他把一些让人不舒服的话说了出来。\n\n他说的是“我们真是蠢透了”。“我们”指的是他自己。《纽约时报》的标题忽略了这一点。这显然是断章取义。\n\n我不同意人工智能会让创始人过时的说法。我认为它反而会让更多的创始人出现。",
       "translationProvider": "google",
       "translationStatus": "fallback_google",
       "sourcePreviewType": "full_text",
-      "sourceUrl": "https://x.com/zarazhangrui/status/2137782433961726059",
-      "publishedAt": "2026-12-29T05:27:04.000Z",
-      "score": 15.06,
+      "sourceUrl": "https://x.com/garrytan/status/2138036358736392320",
+      "publishedAt": "2026-12-29T22:16:05.000Z",
+      "score": 65.83,
       "engagement": {
-        "likes": 14,
+        "likes": 1949,
+        "retweets": 68,
+        "replies": 292
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2138039505995419876",
+      "type": "tweet",
+      "builder": "Garry Tan",
+      "title": "在公司建设的许多工作中，人工智能将比我们做得更好。",
+      "summary": "Garry Tan 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "AI will be better than us at a lot of the work of building a company.",
+      "originalBody": "AI will be better than us at a lot of the work of building a company. That's why there will be more founders. This is great news.\n\nThe scarcity of being able to bring together enough resources and intelligence was what stopped most people, and also what caused so many problems to persist. \n\nIf you care about a problem enough to start, you are suddenly so close to having it be fixed. And that's a hop skip from fixing it for others. That's a startup.",
+      "translatedTitle": "在公司建设的许多工作中，人工智能将比我们做得更好。",
+      "translatedBody": "人工智能在公司建设的许多方面都会比我们做得更好。这就是为什么会有更多人成为创始人的原因。这是个好消息。\n\n大多数人止步不前的原因在于，难以汇集足够的资源和智慧，这也导致许多问题长期存在。\n\n如果你足够关心某个问题并愿意着手解决，那么你就离解决问题近在咫尺。而从解决到为他人解决问题，也仅一步之遥。这就是创业。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/garrytan/status/2138039505995419876",
+      "publishedAt": "2026-12-29T22:28:35.000Z",
+      "score": 62.19,
+      "engagement": {
+        "likes": 830,
+        "retweets": 59,
+        "replies": 205
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2138035394331758634",
+      "type": "tweet",
+      "builder": "Peter Yang",
+      "title": "日本人对我的两个女儿都很好，除了她们不小心踩到人……",
+      "summary": "Peter Yang 的最新观点聚焦在可执行的一线经验，命中主题 Coding Agents：Folks in Japan are very nice to my 2 girls except when they accidentally step on wooden floors without taking off the…",
+      "whyItMatters": "这条文字动态直接覆盖你的关注主题：Coding Agents。",
+      "originalTitle": "Folks in Japan are very nice to my 2 girls except when they accidentally step on wo…",
+      "originalBody": "Folks in Japan are very nice to my 2 girls except when they accidentally step on wooden floors without taking off their shoes then some of older folks really get freaked out.\n\nLesson learned.",
+      "translatedTitle": "日本人对我的两个女儿都很好，除了她们不小心踩到人……",
+      "translatedBody": "日本人对我的两个女儿都很好，但有一次她们不小心踩到木地板上，没脱鞋，一些老人家就会很紧张。\n\n吸取教训。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/petergyang/status/2138035394331758634",
+      "publishedAt": "2026-12-29T22:12:15.000Z",
+      "score": 46.02,
+      "engagement": {
+        "likes": 39,
         "retweets": 0,
-        "replies": 2
+        "replies": 11
+      },
+      "matchedFocusAreas": [
+        "Coding Agents"
+      ],
+      "sourceType": "x"
+    },
+    {
+      "id": "2137916819474419864",
+      "type": "tweet",
+      "builder": "Matt Turck",
+      "title": "法国拥有最好的营销策略。",
+      "summary": "Matt Turck 的最新观点聚焦在可执行的一线经验：France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridiculing…",
+      "whyItMatters": "Matt Turck 仍然是高信号来源，值得保留在每日观察列表里。",
+      "originalTitle": "France has the best marketing strategy.",
+      "originalBody": "France has the best marketing strategy. The amount of time people on X spend disparaging it, praising it, ridiculing it, hating it, loving it, vacationing to it, and otherwise reacting to and interacting with it is wild, for a country that represents <1% of the world population.",
+      "translatedTitle": "法国拥有最好的营销策略。",
+      "translatedBody": "法国拥有最棒的营销策略。对于一个人口占世界人口不到1%的国家来说，人们在X网站上花费大量时间贬低它、赞扬它、嘲笑它、憎恨它、热爱它、去它度假，以及以其他方式与它互动，这简直令人难以置信。",
+      "translationProvider": "google",
+      "translationStatus": "fallback_google",
+      "sourcePreviewType": "full_text",
+      "sourceUrl": "https://x.com/mattturck/status/2137916819474419864",
+      "publishedAt": "2026-12-29T14:21:04.000Z",
+      "score": 37.54,
+      "engagement": {
+        "likes": 984,
+        "retweets": 99,
+        "replies": 107
       },
       "matchedFocusAreas": [],
       "sourceType": "x"
     }
   ],
   "stats": {
-    "upstreamGeneratedAt": "2026-12-29T06:28:18.122Z",
-    "totalCandidates": 24,
-    "textQualifiedCandidates": 8,
+    "upstreamGeneratedAt": "2026-12-30T06:28:51.476Z",
+    "totalCandidates": 23,
+    "textQualifiedCandidates": 9,
     "selectedTweets": 8
   }
 }
